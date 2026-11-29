@@ -157,6 +157,30 @@
       "why_it_matters": "La combinación de lluvia y drenaje vulnerable eleva el riesgo de interrupciones y daños."
     },
     {
+      "category": "alert",
+      "id": "f5faa769a1ca2b1fba63",
+      "priority": 85,
+      "published_at": "2026-11-29T17:52:54Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El jefe de Indeci exhorta a las autoridades de Piura a coordinar con el Ejecutivo el registro de afectados por lluvias.",
+      "title": "Jefe de Indeci exhorta a autoridades de Piura a coordinar acciones con el Ejecutivo para registro de afectados por lluvias",
+      "url": "https://rpp.pe/peru/actualidad/jefe-de-indeci-exhorta-a-autoridades-de-piura-a-coordinar-acciones-con-el-ejecutivo-para-registro-de-afectados-por-lluvias-noticia-1720391",
+      "why_it_matters": "Una correcta coordinación es vital para agilizar la entrega de ayuda humanitaria y la evaluación de daños en zonas afectadas."
+    },
+    {
+      "category": "services",
+      "id": "de03d9f2db8ab363c6bb",
+      "priority": 85,
+      "published_at": "2026-11-29T14:00:38Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Sedapal programó cortes de agua en diversos distritos de Lima para el 29 de noviembre, afectando el abastecimiento temporal.",
+      "title": "Corte de agua en Lima hoy 29 de noviembre: Distritos y horarios afectados",
+      "url": "https://rpp.pe/lima/obras/corte-de-agua-en-lima-hoy-29-de-noviembre-distritos-y-horarios-afectados-noticia-1720373",
+      "why_it_matters": "Afecta directamente la vida diaria y las actividades cotidianas de los residentes en las zonas involucradas de Lima."
+    },
+    {
       "category": "environment",
       "id": "cba39075c78aa3de46b1",
       "priority": 85,
@@ -551,6 +575,30 @@
       "title": "Gobierno anuncia reclasificación de internos y traslados a Challapalca",
       "url": "https://rpp.pe/peru/actualidad/keiko-fujimori-anuncia-reclasificacion-de-internos-y-traslado-de-los-mas-peligrosos-a-challapalca-noticia-1715637",
       "why_it_matters": "Anticipa cambios en política penitenciaria y abre preguntas sobre seguridad, capacidad y supervisión."
+    },
+    {
+      "category": "security",
+      "id": "5484055f2380b2f251ea",
+      "priority": 80,
+      "published_at": "2026-11-29T17:50:25Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "La Policía Nacional ha evacuado a cerca de 950 personas en Piura debido a las inundaciones causadas por intensas lluvias.",
+      "title": "Piura: así es la labor de los agentes de Salvataje de la PNP ante inundaciones en la región [VIDEO]",
+      "url": "https://rpp.pe/videos/actualidad/piura-conocemos-la-labor-de-los-agentes-de-salvataje-de-la-pnp-ante-inundaciones-noticia-1720404",
+      "why_it_matters": "Muestra la respuesta de las autoridades ante la emergencia climática y la asistencia a los ciudadanos en zonas anegadas."
+    },
+    {
+      "category": "security",
+      "id": "bbd31ab1c191d7c35d35",
+      "priority": 80,
+      "published_at": "2026-11-29T15:54:58Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El diputado Edwin Espinoza se\u0013ala la necesidad de reformar la Polic\u0013a Nacional ante el avance del crimen organizado.",
+      "title": "Diputado Edwin Espinoza dice que se requiere una reforma de la Policía Nacional: \"El crimen organizado ya no siente ninguna amenaza\"",
+      "url": "https://rpp.pe/politica/congreso/diputado-edwin-espinoza-dice-que-se-requiere-una-reforma-de-la-policia-nacional-el-crimen-organizado-ya-no-siente-ninguna-amenaza-noticia-1720380",
+      "why_it_matters": "La seguridad ciudadana es un problema cr\u0013tico en el pa\u0013s y requiere atenci\u0013n legislativa."
     },
     {
       "category": "security",
@@ -983,6 +1031,18 @@
       "title": "MEF y Congreso discrepan sobre puntos clave del Presupuesto 2027",
       "url": "https://rpp.pe/economia/economia/presupuesto-2027-canon-minero-freno-a-mas-universidades-y-candados-al-gasto-los-desacuerdos-entre-el-mef-y-congreso-noticia-1715599",
       "why_it_matters": ""
+    },
+    {
+      "category": "services",
+      "id": "211c0809eefa93a1034d",
+      "priority": 75,
+      "published_at": "2026-11-29T16:30:55Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Ministros supervisan trabajos de desagüe y descenso de inundaciones en Piura tras el uso de sistemas SARE.",
+      "title": "Ministros Vinelli y Arnillas supervisan desagüe en Piura: \"No nos vamos a retirar hasta que no saquemos todo el agua\"",
+      "url": "https://rpp.pe/politica/gobierno/ministros-vinelli-y-arnillas-supervisan-desague-en-piura-no-nos-vamos-a-retirar-hasta-que-no-saquemos-todo-el-agua-noticia-1720390",
+      "why_it_matters": "Afecta directamente la seguridad y salud de los habitantes de la zona afectada por inundaciones."
     },
     {
       "category": "alert",
@@ -1499,6 +1559,30 @@
       "title": "Usuarios retiran US$3,600 millones de Binance tras un gran hackeo",
       "url": "https://www.bbc.co.uk/news/articles/cwj34gdmnly4o",
       "why_it_matters": ""
+    },
+    {
+      "category": "politics",
+      "id": "253eed0ed5bac2ce3204",
+      "priority": 70,
+      "published_at": "2026-11-29T18:56:32.349978Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "España celebra elecciones generales anticipadas con una participación histórica en democracia, con candidatos como Pedro Sánchez, Alberto Núñez Feijóo y Santiago Abascal.",
+      "title": "España vota en unas elecciones en las que se está registrando la mayor participación de la historia en democracia",
+      "url": "https://www.bbc.co.uk/mundo/live/ckregnpv7g02t?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Define el futuro político de España y el posible ingreso de la extrema derecha al gobierno, lo cual impacta en la geopolítica europea e hispanoamericana."
+    },
+    {
+      "category": "security",
+      "id": "1593a3527f16173d5bae",
+      "priority": 70,
+      "published_at": "2026-11-29T13:12:25Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Los hutíes avanzan hacia Aden, poniendo en riesgo otra línea de ayuda para Yemen.",
+      "title": "As Houthis advance on Aden, another aid lifeline for Yemen is at risk",
+      "url": "https://www.aljazeera.com/news/2026/11/29/as-houthis-advance-on-aden-another-aid-lifeline-for-yemen-is-at-risk?traffic_source=rss",
+      "why_it_matters": "La situación en Yemen es crítica y la ayuda humanitaria es esencial."
     },
     {
       "category": "alert",
@@ -2077,6 +2161,18 @@
       "why_it_matters": ""
     },
     {
+      "category": "politics",
+      "id": "551a699f6803ceb8a67e",
+      "priority": 65,
+      "published_at": "2026-11-29T14:05:05Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Los ciudadanos españoles acuden a las urnas en un contexto de polarización política, donde Pedro Sánchez busca mantenerse en el poder.",
+      "title": "Una España dividida acude a las urnas este domingo en unas elecciones en las que Pedro Sánchez busca una vez más ser el gran sobreviviente",
+      "url": "https://www.bbc.com/mundo/articles/cmq8lzgqjyv5o?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Es crucial para entender los cambios en el panorama político español y la posible entrada de la extrema derecha por primera vez en la democracia moderna."
+    },
+    {
       "category": "security",
       "id": "79a82383ab4d48928f14",
       "priority": 65,
@@ -2207,6 +2303,54 @@
       "title": "Alerta nuclear falsa tras hackeo de una aplicación en Ucrania",
       "url": "https://www.bbc.co.uk/news/articles/cwx28mngxz8do",
       "why_it_matters": ""
+    },
+    {
+      "category": "politics",
+      "id": "9a20006200daedc26d96",
+      "priority": 60,
+      "published_at": "2026-11-29T18:27:24Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Millones de votantes participan en las elecciones generales anticipadas en España entre Pedro Sánchez y Alberto Núñez Feijóo.",
+      "title": "Spain election results live: Exit polls soon as Sanchez, Feijoo in PM race",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-election-results-live-exit-polls-soon-as-sanchez-feijoo-in-pm-race?traffic_source=rss",
+      "why_it_matters": "Define el futuro político y económico de España, un socio clave para la región y la comunidad hispanohablante."
+    },
+    {
+      "category": "politics",
+      "id": "f98a8703e2783b3a0ad2",
+      "priority": 60,
+      "published_at": "2026-11-29T13:40:35Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "La coalición liderada por Arabia Saudita urge a los rebeldes a unirse al plan de la ONU.",
+      "title": "‘War can end tomorrow’: Saudi-led coalition urges Houthis to join UN plan",
+      "url": "https://www.aljazeera.com/news/2026/11/29/war-can-end-tomorrow-saudi-led-coalition-urges-houthis-to-join-un-plan?traffic_source=rss",
+      "why_it_matters": "La solución política puede poner fin a la guerra en Yemen."
+    },
+    {
+      "category": "security",
+      "id": "1f12be55053a0a8d4099",
+      "priority": 60,
+      "published_at": "2026-11-29T12:55:00Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Un barco se incendia cerca del estrecho de Ormuz.",
+      "title": "Flames rise from burning ship near Strait of Hormuz",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/flames-rise-from-burning-ship-near-strait-of-hormuz?traffic_source=rss",
+      "why_it_matters": "El incidente puede afectar la seguridad marítima en la región."
+    },
+    {
+      "category": "environment",
+      "id": "2a6303253795d65210a5",
+      "priority": 60,
+      "published_at": "2026-11-29T09:00:45Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El SENAMHI presenta el pronóstico oficial del clima y la temperatura para Lima y diversas ciudades del Perú.",
+      "title": "SENAMHI: Pronóstico del clima hoy domingo 29 de noviembre 2026",
+      "url": "https://rpp.pe/peru/actualidad/senamhi-pronostico-del-clima-hoy-domingo-29-de-noviembre-2026-noticia-1720362",
+      "why_it_matters": "Permite a los ciudadanos planificar sus actividades diarias y estar informados sobre las condiciones meteorológicas."
     },
     {
       "category": "other",
@@ -3061,6 +3205,66 @@
       "why_it_matters": ""
     },
     {
+      "category": "security",
+      "id": "7e9142752dfc25b6a04c",
+      "priority": 50,
+      "published_at": "2026-11-29T16:25:26Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Nayib Bukele exige la devolución de militares salvadoreños desaparecidos en Haití y advierte a las pandillas.",
+      "title": "Bukele califica de cobardes a las pandillas de Haití y les ofrece soltar las armas y huir",
+      "url": "https://rpp.pe/mundo/actualidad/bukele-califica-de-cobardes-a-las-pandillas-de-haiti-y-les-ofrece-soltar-las-armas-y-huir-noticia-1720392",
+      "why_it_matters": "Muestra tensiones internacionales y la postura de seguridad de El Salvador en el extranjero."
+    },
+    {
+      "category": "other",
+      "id": "30e4572ad33a3a5c0b70",
+      "priority": 50,
+      "published_at": "2026-11-29T15:13:09Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Más de 6,000 muertes por ébola en la peor epidemia de la RDC.",
+      "title": "Ebola deaths surpass 6,000 in DR Congo’s worst outbreak",
+      "url": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak?traffic_source=rss",
+      "why_it_matters": "La lucha contra el ébola es crucial para la salud global."
+    },
+    {
+      "category": "economy",
+      "id": "641e71d819da1e8c3f24",
+      "priority": 50,
+      "published_at": "2026-11-29T14:40:04Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Francia entra en recesión con una contracción del 0.2 por ciento.",
+      "title": "France slips into recession: What next for ailing economy as elections loom",
+      "url": "https://www.aljazeera.com/news/2026/11/29/france-slips-into-recession-what-next-for-ailing-economy-as-elections-loom?traffic_source=rss",
+      "why_it_matters": "La recesión puede afectar las elecciones y la economía global."
+    },
+    {
+      "category": "economy",
+      "id": "cbe22f52a3453bb2d524",
+      "priority": 50,
+      "published_at": "2026-11-29T13:45:06Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "La moneda de Irán alcanza un mínimo histórico de 3 millones de riales por dólar.",
+      "title": "Iran’s currency hits grim new milestone of 3 million rials to the dollar",
+      "url": "https://www.aljazeera.com/economy/2026/11/29/irans-currency-hits-new-grim-milestone-of-3-million-rials-to-the-dollar?traffic_source=rss",
+      "why_it_matters": "La crisis económica en Irán puede tener implicaciones regionales."
+    },
+    {
+      "category": "politics",
+      "id": "46bbefe6ba06c584cfe9",
+      "priority": 50,
+      "published_at": "2026-11-28T19:30:47Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Francesca Albanese llegó a México tras negársele la entrada en Costa Rica para hablar sobre Palestina.",
+      "title": "\"Estoy aquí para hablar de Palestina, si la noticia soy yo no habré tenido éxito\": Francesca Albanese llega a México tras serle negado el ingreso a Costa Rica",
+      "url": "https://www.bbc.com/mundo/articles/cqwy4wwde8l4o?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Refleja tensiones diplomáticas y la postura de diversos países respecto al conflicto palestino."
+    },
+    {
       "category": "politics",
       "id": "328045be054eb5336c4c",
       "priority": 50,
@@ -3794,6 +3998,18 @@
     },
     {
       "category": "politics",
+      "id": "dd50030197cb4559fee6",
+      "priority": 45,
+      "published_at": "2026-11-29T17:10:25Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "El primer ministro interino de Israel, Benjamín Netanyahu, propuso una jefatura de gobierno rotativa.",
+      "title": "Jerusalem Daily: Netanyahu offers to rotate Israeli premiership",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/jerusalem-daily-netanyahu-offers-to-rotate-israeli-premiership?traffic_source=rss",
+      "why_it_matters": "Podría modificar el panorama político actual en Israel y la formación de gobierno."
+    },
+    {
+      "category": "politics",
       "id": "4f9e51d66f21f986acea",
       "priority": 45,
       "published_at": "2026-11-28T13:38:45Z",
@@ -3935,6 +4151,90 @@
       "title": "Quiénes son los 7 fundadores de Anthropic que están a punto de convertirse en multimillonarios",
       "url": "https://www.bbc.com/mundo/articles/cm98x39221yro?at_medium=RSS&at_campaign=rss",
       "why_it_matters": "Destaca el crecimiento financiero y el impacto global de la industria de la inteligencia artificial."
+    },
+    {
+      "category": "other",
+      "id": "660c7762b735e6d4437b",
+      "priority": 40,
+      "published_at": "2026-11-29T17:45:21Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Universitario y Sport Huancayo disputan el partido de ida por las semifinales de la Liga1 2026.",
+      "title": "Universitario vs Sport Huancayo EN VIVO: ¿a qué hora juegan y dónde hoy ver la semifinal ida de la Liga1 2026?",
+      "url": "https://rpp.pe/futbol/descentralizado/universitario-vs-sport-huancayo-en-vivo-a-que-hora-juegan-y-donde-ver-canal-tv-semifinal-ida-liga1-2026-via-l1-max-partidos-de-hoy-noticia-1720104",
+      "why_it_matters": "Es un evento deportivo de interés nacional para los seguidores del fútbol peruano."
+    },
+    {
+      "category": "politics",
+      "id": "efe9b4f65612f76419a2",
+      "priority": 40,
+      "published_at": "2026-11-29T17:20:51Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Un político israelí prometió construir un templo judío en la Mezquita de Al-Aqsa.",
+      "title": "Israeli politician vows to build Jewish temple at Al-Aqsa",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/israeli-politician-vows-to-build-jewish-temple-at-al-aqsa?traffic_source=rss",
+      "why_it_matters": "Aumenta las tensiones religiosas y políticas en Jerusalén Este."
+    },
+    {
+      "category": "other",
+      "id": "279235b3c1d0d8f5ebf7",
+      "priority": 40,
+      "published_at": "2026-11-29T17:09:16Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El equipo peruano de Copa Davis, liderado por Ignacio Buse y capitaneado por Luis Horna, enfrentará a Gran Bretaña como visitante entre el 5 y 8 de febrero.",
+      "title": "Cuatro top 100 y dos figuras del dobles: así es Gran Bretaña, rival de Perú en Copa Davis",
+      "url": "https://rpp.pe/tenis/copa-davis/cuatro-top-100-y-dos-figuras-del-dobles-asi-es-gran-bretana-rival-de-peru-con-ignacio-buse-juan-pablo-varillas-noticia-1720394",
+      "why_it_matters": "Es un evento deportivo internacional relevante para seguir el desempeño de los tenistas peruanos."
+    },
+    {
+      "category": "other",
+      "id": "f2117e5d2988a054f8e2",
+      "priority": 40,
+      "published_at": "2026-11-29T16:03:51Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "El arquero alemán Manuel Neuer anunció su retiro del fútbol profesional a los 40 años al finalizar la temporada.",
+      "title": "Adiós de una leyenda: Manuel Neuer anunció su retiro del fútbol a los 40 años",
+      "url": "https://rpp.pe/futbol/futbol-mundial/manuel-neuer-anuncio-su-retiro-del-futbol-a-final-de-temporada-noticia-1720388",
+      "why_it_matters": "Marca el fin de la carrera de una de las figuras más emblemáticas del fútbol internacional."
+    },
+    {
+      "category": "other",
+      "id": "f996182c217dd3281a33",
+      "priority": 40,
+      "published_at": "2026-11-29T15:28:25Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Sport Huancayo y Universitario se enfrentan en el partido de ida de las semifinales de la Liga 1 2026 en Huancayo.",
+      "title": "Sport Huancayo vs Universitario EN DIRECTO: sigue la transmisión de la semifinal de ida de la Liga 1 2026",
+      "url": "https://rpp.pe/futbol/descentralizado/sport-huancayo-vs-universitario-en-directo-sigue-la-transmision-de-la-semifinal-de-ida-de-la-liga-1-2026-live-3736",
+      "why_it_matters": "Es un encuentro decisivo del fútbol nacional que atrae la atención de los aficionados deportivos peruanos."
+    },
+    {
+      "category": "politics",
+      "id": "71a58385d1d924e18bc3",
+      "priority": 40,
+      "published_at": "2026-11-29T14:57:25Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "El líder de la extrema derecha española pide votar sin miedo.",
+      "title": "Spanish far-right leader tells people to ‘vote without fear’",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spanish-far-right-leader-tells-people-to-vote-without?traffic_source=rss",
+      "why_it_matters": "La política española puede tener un impacto en la Unión Europea."
+    },
+    {
+      "category": "other",
+      "id": "62d687a19194c076da25",
+      "priority": 40,
+      "published_at": "2026-11-29T11:56:15Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Millones de mujeres alrededor del mundo sufren complicaciones de salud a largo plazo tras el parto, desde incontinencia hasta dolor crónico.",
+      "title": "\"Espero que otras mujeres se sientan más empoderadas para defenderse\": las complicaciones del parto que nunca desaparecen",
+      "url": "https://www.bbc.com/mundo/articles/cq78219yxeryo?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Visibiliza problemas de salud pública y bienestar femenino que a menudo son ignorados tras el nacimiento de los hijos."
     },
     {
       "category": "politics",
@@ -5462,6 +5762,114 @@
     },
     {
       "category": "other",
+      "id": "16e28f7f72b575f93efc",
+      "priority": 30,
+      "published_at": "2026-11-29T18:08:22Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "El campeón mundial Antonelli ganó el Gran Premio de Qatar tras un incidente con escombros que afectó a George Russell.",
+      "title": "F1 champ Antonelli wins dramatic Qatar GP as debris dashes Russell’s hopes",
+      "url": "https://www.aljazeera.com/sports/2026/11/29/f1-champ-antonelli-wins-dramatic-qatar-gp-as-debris-dashes-russells-hopes?traffic_source=rss",
+      "why_it_matters": "Es de interés para los seguidores del automovilismo y el campeonato de Fórmula 1."
+    },
+    {
+      "category": "other",
+      "id": "3045dd7ff67ceea405e1",
+      "priority": 30,
+      "published_at": "2026-11-29T17:48:03Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Flor Bertotti se presenta hoy en Lima en el recinto Costa 21 como parte de su gira.",
+      "title": "Flor Bertotti en Lima HOY: horarios, accesos, setlist y todo sobre su concierto en Costa 21",
+      "url": "https://rpp.pe/musica/conciertos/flor-bertotti-en-lima-hoy-horarios-accesos-setlist-y-todo-sobre-su-concierto-en-costa-21-noticia-1720401",
+      "why_it_matters": "Informa sobre horarios, accesos y recomendaciones para asistentes al concierto en la capital."
+    },
+    {
+      "category": "other",
+      "id": "33df86a25c57cd467223",
+      "priority": 30,
+      "published_at": "2026-11-29T17:00:13Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El entrenador de Alianza Lima, Alejandro Schneider, analizó el próximo clásico ante Universitario por la Liga Peruana de Vóley.",
+      "title": "Entrenador de Alianza Lima calienta el clásico ante Universitario por la Liga Peruana de Vóley",
+      "url": "https://rpp.pe/voley/mas-voley/alianza-lima-alejandro-schneider-hablo-de-duelo-ante-universitario-en-la-liga-peruana-de-voley-noticia-1720393",
+      "why_it_matters": "Interesa a los seguidores del voleibol nacional y a los hinchas de ambos clubes deportivos."
+    },
+    {
+      "category": "politics",
+      "id": "8ee485d6b4b9a61e02d3",
+      "priority": 30,
+      "published_at": "2026-11-29T16:51:23Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Los votantes en Madrid acuden a las urnas para las elecciones generales de España.",
+      "title": "What voters in Madrid say they want from Spain’s election",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/what-voters-in-madrid-say-they-want-from-spains-election?traffic_source=rss",
+      "why_it_matters": "Define el futuro liderazgo político y las prioridades de gobierno en España."
+    },
+    {
+      "category": "security",
+      "id": "96e8d83f137ffa09e389",
+      "priority": 30,
+      "published_at": "2026-11-29T16:45:48Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Familiares de desaparecidos en México buscan respuestas en prisiones ante la crisis de más de 130,000 ausentes.",
+      "title": "Why the families of Mexico’s disappeared search its prisons for answers",
+      "url": "https://www.aljazeera.com/news/longform/2026/11/29/why-the-families-of-mexicos-disappeared-search-its-prisons-for-answers?traffic_source=rss",
+      "why_it_matters": "Muestra la persistente crisis humanitaria y de seguridad en México, relevante para entender la región latinoamericana."
+    },
+    {
+      "category": "other",
+      "id": "2b91b1ad3426cbf26ebf",
+      "priority": 30,
+      "published_at": "2026-11-29T16:07:56Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Se lanzó un nuevo avance de la película 'Shrek 5' que muestra el aspecto de la dragona.",
+      "title": "Lanzan nuevo avance de ‘Shrek 5’: así lucirá la dragona en la nueva entrega de la saga",
+      "url": "https://rpp.pe/cine/internacional/lanzan-nuevo-avance-de-shrek-5-asi-lucira-la-dragona-en-la-nueva-entrega-de-la-saga-noticia-1720291",
+      "why_it_matters": "Es relevante para los seguidores de la popular saga animada de cine."
+    },
+    {
+      "category": "other",
+      "id": "473e3e058c3834931237",
+      "priority": 30,
+      "published_at": "2026-11-29T15:40:39Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Universitario y G\u0013minis se enfrentan por la Liga Peruana de V\u0013ley 2026-2027.",
+      "title": "Universitario vs Géminis: a qué hora juegan y en qué canal de TV ver la Liga Peruana de Vóley 2026-2027?",
+      "url": "https://rpp.pe/voley/mas-voley/universitario-vs-geminis-en-vivo-a-que-hora-juegan-y-donde-ver-fecha-7-fase-1-liga-peruana-de-voley-2026-2027-via-latina-y-youtube-voley-noticia-1720302",
+      "why_it_matters": "Informa sobre la agenda deportiva local para los aficionados al v\u0013ley nacional."
+    },
+    {
+      "category": "services",
+      "id": "de99377868d4492912e2",
+      "priority": 30,
+      "published_at": "2026-11-29T15:00:15Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Movistar presentó su campaña navideña a su fuerza de ventas con la propuesta de más servicios y beneficios.",
+      "title": "Movistar presentó su campaña navideña ante más de 700 representantes de su fuerza de ventas",
+      "url": "https://rpp.pe/campanas/publirreportaje/movistar-presento-su-campana-navidena-ante-mas-de-700-representantes-de-su-fuerza-de-ventas-noticia-1720140",
+      "why_it_matters": "Destaca novedades comerciales de un operador de telecomunicaciones relevante en el mercado peruano."
+    },
+    {
+      "category": "politics",
+      "id": "b514f61c3ab37af881b2",
+      "priority": 30,
+      "published_at": "2026-11-29T14:48:38Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "La India aumentará los escaños en el Lok Sabha en un 50%.",
+      "title": "India to increase Lok Sabha seats by 50 percent: What are the implications?",
+      "url": "https://www.aljazeera.com/news/2026/11/29/india-to-increase-lok-sabha-seats-by-50-percent-what-are-the-implications?traffic_source=rss",
+      "why_it_matters": "El cambio puede afectar la distribución del poder en la India."
+    },
+    {
+      "category": "other",
       "id": "e0e1e21d19a63372d753",
       "priority": 30,
       "published_at": "2026-11-28T16:22:29Z",
@@ -6361,6 +6769,18 @@
       "why_it_matters": "Destaca el avance de la exploración espacial y la durabilidad de la tecnología humana."
     },
     {
+      "category": "security",
+      "id": "52597992918257fa5e70",
+      "priority": 25,
+      "published_at": "2026-11-29T15:58:52Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Colonos israelíes agredieron a un periodista español en Jericó mientras soldados observaban.",
+      "title": "Israeli settlers assault Spanish journalist as troops stand by",
+      "url": "https://www.aljazeera.com/news/2026/11/29/israeli-settlers-assault-spanish-journalist-as-troops-stand-by?traffic_source=rss",
+      "why_it_matters": "Evidencia violaciones a la libertad de prensa y tensiones en el conflicto de Medio Oriente."
+    },
+    {
       "category": "other",
       "id": "f745a6246a697772be29",
       "priority": 25,
@@ -6410,6 +6830,90 @@
     },
     {
       "category": "other",
+      "id": "79a1b7168b3048bfbd4b",
+      "priority": 20,
+      "published_at": "2026-11-29T17:20:04Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Resumen del partido de LaLiga EA Sports donde el Barcelona goleó 5-1 al Deportivo con tres goles de Raphinha.",
+      "title": "LaLiga EA Sports: Con triplete y gran actuación de Raphinha, Barcelona goleó 5-1 a Deportivo",
+      "url": "https://rpp.pe/futbol/ligas-internacionales/laliga-ea-sports-barcelona-necesita-sumar-de-a-3-puntos-para-mantenerse-en-la-cima-noticia-1720240",
+      "why_it_matters": "Detalla las incidencias de un encuentro de fútbol internacional de seguimiento mediático."
+    },
+    {
+      "category": "other",
+      "id": "bcb55c5a478587182af8",
+      "priority": 20,
+      "published_at": "2026-11-29T17:17:00Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Barcelona venció 5-1 a Deportivo en LaLiga con una destacada actuación y triplete de Raphinha.",
+      "title": "Goleada azulgrana y \"hat-trick\" de Raphinha: Barcelona venció 5-1 a Deportivo por LaLiga [VIDEO]",
+      "url": "https://rpp.pe/futbol/futbol-mundial/barcelona-vs-deportivo-la-coruna-en-vivo-a-que-hora-y-donde-ver-en-directo-fecha-14-laliga-2026-via-espn-disney-partidos-de-hoy-noticia-1720285",
+      "why_it_matters": "Informa sobre los resultados del fútbol internacional de interés para los aficionados deportivos."
+    },
+    {
+      "category": "economy",
+      "id": "323c320c60391af9a850",
+      "priority": 20,
+      "published_at": "2026-11-29T16:04:53Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "El ministro de Finanzas de Canadá afirma que el país fortalece sus alianzas internacionales en medio de tensiones comerciales.",
+      "title": "Canadian FM: We’re entering this new world in a position of strength",
+      "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/11/29/canadian-fm-were-entering-this-new-world-in-a-position-of-strength?traffic_source=rss",
+      "why_it_matters": "Ilumina la dinámica comercial global y las estrategias frente a presiones arancelarias de Estados Unidos."
+    },
+    {
+      "category": "other",
+      "id": "73373053f8f88be296ba",
+      "priority": 20,
+      "published_at": "2026-11-29T16:04:48Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Entrevista a los directores de la película de Disney 'Hechizo: Bienvenidos a Hexe' sobre su proceso creativo.",
+      "title": "'Hechizo: Bienvenidos a Hexe': cómo Disney transforma a las brujas en heroínas (y el guiño a 'La Sirenita') [ENTREVISTA]",
+      "url": "https://rpp.pe/cine/internacional/hechizo-bienvenidos-a-hexe-como-disney-transforma-a-las-brujas-en-heroinas-y-el-guino-a-la-sirenita-entrevista-noticia-1719860",
+      "why_it_matters": "Ofrece detalles sobre la producción y las inspiraciones detrás de la nueva película animada."
+    },
+    {
+      "category": "other",
+      "id": "7be26f74ff6d58c414bb",
+      "priority": 20,
+      "published_at": "2026-11-29T16:00:05Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Sassuolo y Napoli empataron sin goles en partido de la Serie A de Italia.",
+      "title": "Serie A: Sassuolo y Napoli no se hicieron daño y empataron sin goles",
+      "url": "https://rpp.pe/futbol/ligas-internacionales/serie-a-sassuolo-luchara-por-vencer-su-racha-negativa-frente-a-napoli-noticia-1720236",
+      "why_it_matters": "Es un resultado del f\u0013tbol internacional de inter\u0013s deportivo general pero menor relevancia pol\u0013tica local."
+    },
+    {
+      "category": "alert",
+      "id": "935807d30ac701d2a094",
+      "priority": 20,
+      "published_at": "2026-11-29T13:09:45Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "El Centro Sismológico Nacional de Chile (CSN) registró información sobre un temblor en territorio chileno.",
+      "title": "Temblor en Chile hoy 29 de noviembre: Epicentro del sismo según CSN",
+      "url": "https://rpp.pe/mundo/chile/temblor-en-chile-hoy-29-de-noviembre-epicentro-del-sismo-segun-csn-live-3735",
+      "why_it_matters": "Mantiene informados sobre la actividad sísmica en la región vecina."
+    },
+    {
+      "category": "other",
+      "id": "155e7db279b246070572",
+      "priority": 20,
+      "published_at": "2026-11-29T07:31:01Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Falleció a los 85 años Mike Love, cofundador y vocalista de la icónica banda estadounidense The Beach Boys.",
+      "title": "Muere Mike Love, cofundador y cantante de The Beach Boys, a los 85 años",
+      "url": "https://www.bbc.com/mundo/articles/c68j4m2w8e7xo?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Representa la pérdida de una figura clave en la historia de la música popular y el rock clásico mundial."
+    },
+    {
+      "category": "other",
       "id": "b4b8ba7f1ff62024bb30",
       "priority": 20,
       "published_at": "2026-11-28T18:20:06Z",
@@ -6443,6 +6947,18 @@
       "title": "Cómo \"Los viajes de Gulliver\" han logrado encantar tanto a niños como adultos por 300 años, a pesar de retratar lo peor de la humanidad",
       "url": "https://www.bbc.com/mundo/articles/c6y49n3xvqlpo?at_medium=RSS&at_campaign=rss",
       "why_it_matters": "Examina la permanencia cultural y literaria de una obra clásica que mezcla sátira y fantasía."
+    },
+    {
+      "category": "environment",
+      "id": "3cf7488cf6137293fc22",
+      "priority": 20,
+      "published_at": "2026-11-28T05:00:35Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Reporte de los últimos temblores en México registrados por el Servicio Sismológico Nacional el 29 de noviembre.",
+      "title": "Cúal fue el último temblor en México hoy 29 de noviembre según SSN",
+      "url": "https://rpp.pe/mundo/mexico/cual-fue-el-ultimo-temblor-en-mexico-hoy-28-de-noviembre-segun-ssn-live-3733",
+      "why_it_matters": "Es información internacional sobre actividad sísmica de interés general pero ajena al contexto directo del Perú."
     },
     {
       "category": "other",
@@ -6890,6 +7406,18 @@
     },
     {
       "category": "other",
+      "id": "b9b9027fa135f3146801",
+      "priority": 15,
+      "published_at": "2026-11-29T18:35:03Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Arsenal y Manchester City empataron 2 a 2 en un encuentro de la Premier League de Inglaterra.",
+      "title": "Premier League: Arsenal y Manchester City igualaron 2 a 2",
+      "url": "https://rpp.pe/futbol/ligas-internacionales/premier-league-arsenal-enfrenta-a-manchester-city-buscando-seguir-en-la-cima-de-la-tabla-noticia-1720244",
+      "why_it_matters": "Trata sobre resultados del fútbol internacional de ligas europeas."
+    },
+    {
+      "category": "other",
       "id": "14e0880c361af732aecb",
       "priority": 15,
       "published_at": "2026-11-26T19:45:05Z",
@@ -6947,6 +7475,78 @@
       "title": "Estrenos de Películas hoy 19 de noviembre del 2026",
       "url": "https://rpp.pe/cine/cartelera/estrenos-de-peliculas-hoy-19-de-noviembre-del-2026-noticia-1718521",
       "why_it_matters": "Informa al público sobre las nuevas opciones de entretenimiento en streaming en el país."
+    },
+    {
+      "category": "other",
+      "id": "2dbf02919d4fa045b99d",
+      "priority": 10,
+      "published_at": "2026-11-29T18:30:04Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Stade Rennes cayó derrotado ante el Toulouse en la Primera División de Francia a pesar del doblete de Esteban Lepaul.",
+      "title": "Liga de Francia: Derrota de Stade Rennes ante Toulouse a pesar del doblete de Esteban Lepaul",
+      "url": "https://rpp.pe/futbol/ligas-internacionales/liga-de-francia-stade-rennes-visita-a-toulouse-por-la-fecha-12-noticia-1720243",
+      "why_it_matters": "Informa sobre partidos y resultados del fútbol francés."
+    },
+    {
+      "category": "other",
+      "id": "245667d692f33d4ec224",
+      "priority": 10,
+      "published_at": "2026-11-29T16:15:02Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Tottenham venció 2-0 a Sunderland con dos goles de James Maddison en la Premier League.",
+      "title": "Premier League: Tottenham superó 2-0 a Sunderland con dos tantos de James Maddison",
+      "url": "https://rpp.pe/futbol/ligas-internacionales/premier-league-sunderland-se-enfrenta-ante-la-visita-tottenham-por-la-fecha-12-noticia-1720238",
+      "why_it_matters": "Es información deportiva internacional de interés general para aficionados al fútbol."
+    },
+    {
+      "category": "other",
+      "id": "ce511366c0e7288f60ec",
+      "priority": 10,
+      "published_at": "2026-11-29T16:10:03Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Newcastle United venció por la mínima a Brighton and Hove con un gol de penal en la Premier League.",
+      "title": "Premier League: A Newcastle United no le sobró nada, pero venció a Brighton and Hove por 1 a 0 con un penal",
+      "url": "https://rpp.pe/futbol/ligas-internacionales/premier-league-por-la-fecha-12-se-enfrentaran-brighton-and-hove-y-newcastle-united-noticia-1720235",
+      "why_it_matters": "Actualidad de los partidos del fútbol europeo de primera división."
+    },
+    {
+      "category": "other",
+      "id": "9008b716ad1dc7455245",
+      "priority": 10,
+      "published_at": "2026-11-29T16:10:02Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Hull City derrotó 3-2 a Crystal Palace en un emocionante encuentro de la Premier League.",
+      "title": "Premier League: Emocionante victoria de Hull City sobre Crystal Palace con un 3 a 2",
+      "url": "https://rpp.pe/futbol/ligas-internacionales/premier-league-crystal-palace-busca-dejar-el-fondo-de-la-tabla-ante-hull-city-noticia-1720237",
+      "why_it_matters": "Resultado del fútbol internacional relevante para los seguidores de la liga inglesa."
+    },
+    {
+      "category": "other",
+      "id": "33ab4d157b4bc16f3c4b",
+      "priority": 10,
+      "published_at": "2026-11-29T11:03:53Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "La historia real de supervivencia de Hugh Glass, inmortalizada por Leonardo DiCaprio en el cine, continúa atrayendo el interés de los historiadores.",
+      "title": "Por qué Hugh Glass, el cazador que fue brutalmente atacado por un oso e inmortalizado en el cine por DiCaprio, fascina a los historiadores",
+      "url": "https://www.bbc.com/mundo/articles/c0jy9ywewxdo?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Ofrece una perspectiva cultural e histórica sobre relatos legendarios de supervivencia que trascienden el cine."
+    },
+    {
+      "category": "other",
+      "id": "8321439e62e39f32d1e7",
+      "priority": 10,
+      "published_at": "2026-11-29T09:59:50Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Un experimento científico llevado a cabo al finalizar la Segunda Guerra Mundial con el fin de crear un perro con capacidades extraordinarias terminó en fracaso.",
+      "title": "El experimento con el que se intentó crear un superperro (y por qué fracasó)",
+      "url": "https://www.bbc.com/mundo/articles/ckq6n2yrvvd0o?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Ilumina antecedentes históricos poco conocidos sobre la experimentación científica en el siglo pasado."
     },
     {
       "category": "other",
@@ -7129,7 +7729,7 @@
       "why_it_matters": "Ofrece una perspectiva humana sobre condiciones médicas poco habladas y la salud mental."
     }
   ],
-  "generated_at": "2026-11-28T18:36:27.029844Z",
+  "generated_at": "2026-11-29T18:57:30.970385Z",
   "schema_version": 1,
   "source_failures": []
 }
