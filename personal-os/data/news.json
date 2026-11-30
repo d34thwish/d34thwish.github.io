@@ -25,6 +25,18 @@
       "why_it_matters": "El ataque contra infraestructura de ayuda agrava el costo civil y reduce las señales de desescalada."
     },
     {
+      "category": "politics",
+      "id": "04394f16ae2238b0b88a",
+      "priority": 90,
+      "published_at": "2026-11-30T21:13:05Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Más de 12 millones de peruanos votarán este 6 de diciembre en la segunda vuelta regional; ya se puede consultar el local de votación.",
+      "title": "Segunda vuelta regional 2026: consulta con tu DNI dónde te toca votar este domingo 6 de diciembre",
+      "url": "https://rpp.pe/politica/elecciones/segunda-vuelta-regional-2026-consulta-con-tu-dni-donde-te-toca-votar-este-domingo-6-de-diciembre-noticia-1720579",
+      "why_it_matters": "Es un proceso electoral clave para definir autoridades regionales y cumplir con el deber cívico en el país."
+    },
+    {
       "category": "security",
       "id": "d7060e2d73866e0f0aac",
       "priority": 90,
@@ -155,6 +167,30 @@
       "title": "Senamhi advierte aumento de lluvias intensas y cambios de temperatura",
       "url": "https://rpp.pe/peru/actualidad/senamhi-lluvias-intensas-se-incrementaran-en-el-norte-del-pais-noticia-1715605",
       "why_it_matters": "La combinación de lluvia y drenaje vulnerable eleva el riesgo de interrupciones y daños."
+    },
+    {
+      "category": "economy",
+      "id": "0f810697e5513966e172",
+      "priority": 85,
+      "published_at": "2026-11-30T21:15:10Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Los accionistas aprobaron la venta del 100% de las acciones de Entel Perú y Americatel Perú a Millicom por más de 1.700 millones de dólares.",
+      "title": "Accionistas aprueban venta de Entel Perú: “Podría ser la mejor alternativa para capturar todo el valor creado en más de 10 años”",
+      "url": "https://rpp.pe/economia/economia/accionistas-aprueban-venta-de-entel-peru-podria-ser-la-mejor-alternativa-para-capturar-todo-el-valor-creado-en-mas-de-10-anos-noticia-1720547",
+      "why_it_matters": "Representa una de las transacciones corporativas y de telecomunicaciones más importantes del mercado peruano reciente."
+    },
+    {
+      "category": "services",
+      "id": "c9f3cc9b082be1713818",
+      "priority": 85,
+      "published_at": "2026-11-30T10:00:38Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Sedapal programó cortes de agua para hoy en diversos distritos de Lima. Se detallan las zonas y horarios afectados.",
+      "title": "Corte de agua en Lima hoy 30 de noviembre: Distritos y horarios afectados",
+      "url": "https://rpp.pe/lima/obras/corte-de-agua-en-lima-hoy-30-de-noviembre-distritos-y-horarios-afectados-noticia-1720455",
+      "why_it_matters": "Es fundamental para que los residentes afectados en Lima puedan tomar precauciones y abastecerse del recurso hídrico."
     },
     {
       "category": "alert",
@@ -575,6 +611,66 @@
       "title": "Gobierno anuncia reclasificación de internos y traslados a Challapalca",
       "url": "https://rpp.pe/peru/actualidad/keiko-fujimori-anuncia-reclasificacion-de-internos-y-traslado-de-los-mas-peligrosos-a-challapalca-noticia-1715637",
       "why_it_matters": "Anticipa cambios en política penitenciaria y abre preguntas sobre seguridad, capacidad y supervisión."
+    },
+    {
+      "category": "environment",
+      "id": "28543770a4dcff703c00",
+      "priority": 80,
+      "published_at": "2026-11-30T23:05:04Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El ENFEN prevé lluvias intensas y récords de temperatura hasta el verano de 2027 debido al fenómeno El Niño.",
+      "title": "ENFEN prevé lluvias de fuerte intensidad con récords de temperatura hasta el verano de 2027",
+      "url": "https://rpp.pe/peru/actualidad/enfen-preve-lluvias-de-fuerte-intensidad-con-records-de-temperatura-hasta-el-verano-de-2027-noticia-1720586",
+      "why_it_matters": "Permite a las autoridades y ciudadanos tomar precauciones ante posibles desastres naturales y efectos en la pesca."
+    },
+    {
+      "category": "security",
+      "id": "dcb474692857e7405c91",
+      "priority": 80,
+      "published_at": "2026-11-30T21:07:11Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Nueve naciones firman una carta para el primer banco de defensa global.",
+      "title": "Nine nations sign charter for world’s first global defence bank",
+      "url": "https://www.aljazeera.com/news/2026/11/30/nine-nations-sign-charter-for-worlds-first-global-defence-bank?traffic_source=rss",
+      "why_it_matters": "Podría fortalecer la cooperación en defensa entre los países miembros."
+    },
+    {
+      "category": "services",
+      "id": "b1a39b2ebf5f5649a736",
+      "priority": 80,
+      "published_at": "2026-11-30T19:58:54Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El ministro de Vivienda, Mauricio Arnillas, justificó la demora de 28 horas en el uso de motobombas para drenar inundaciones en Piura causadas por lluvias intensas.",
+      "title": "\"La cantidad de agua superó su capacidad\": ministro de Vivienda respondió sobre demora de motobombas en Piura ante inundación",
+      "url": "https://rpp.pe/peru/actualidad/ministro-de-vivienda-sobre-demora-de-motobombas-en-piura-ante-inundacion-por-las-lluvias-la-cantidad-de-agua-supero-su-capacidad-noticia-1720539",
+      "why_it_matters": "Evidencia la capacidad de respuesta y la gestión gubernamental ante emergencias climáticas en el norte del país."
+    },
+    {
+      "category": "economy",
+      "id": "21743ecea73e676191b6",
+      "priority": 80,
+      "published_at": "2026-11-30T17:00:02Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "La SBS tipificó como infracción grave que los bancos oculten ciberataques que perjudiquen a sus clientes.",
+      "title": "SBS endurece control a bancos: ocultar ataques cibernéticos que afecten a clientes será infracción grave",
+      "url": "https://rpp.pe/economia/economia/sbs-endurece-control-a-bancos-ocultar-ataques-ciberneticos-que-afecten-a-clientes-sera-infraccion-grave-noticia-1720503",
+      "why_it_matters": "Fortalece la ciberseguridad financiera y protege los datos y fondos de los usuarios en el sistema peruano."
+    },
+    {
+      "category": "economy",
+      "id": "40ef7568c7ecffb84e40",
+      "priority": 80,
+      "published_at": "2026-11-30T11:05:39Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El tipo de cambio del dólar en el Perú se sitúa en S/3.47 según el Banco Central de Reserva.",
+      "title": "Precio del dólar Perú y tipo de cambio hoy 30 de noviembre del 2026",
+      "url": "https://rpp.pe/economia/economia/precio-del-dolar-peru-y-tipo-de-cambio-hoy-30-de-noviembre-del-2026-noticia-1720459",
+      "why_it_matters": "Es información clave para la economía diaria, transacciones y finanzas personales en el país."
     },
     {
       "category": "security",
@@ -1033,6 +1129,18 @@
       "why_it_matters": ""
     },
     {
+      "category": "environment",
+      "id": "7fb5c6157a568edcf93c",
+      "priority": 75,
+      "published_at": "2026-11-30T15:58:28Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Una lluvia intensa en el distrito de Zorritos, Tumbes, provocó el colapso de un coliseo y activó la quebrada Los Pozos, generando preocupación en los vecinos.",
+      "title": "Tumbes: lluvia intensa provoca el colapso de un coliseo en el distrito de Zorritos",
+      "url": "https://rpp.pe/rotafono/emergencias/tumbes-lluvia-intensa-provoca-el-colapso-de-un-coliseo-en-el-distrito-de-zorritos-noticia-1720506",
+      "why_it_matters": "Afecta la infraestructura local y pone en riesgo a la población ante posibles desbordes."
+    },
+    {
       "category": "services",
       "id": "211c0809eefa93a1034d",
       "priority": 75,
@@ -1235,6 +1343,18 @@
       "title": "Precio del dólar Perú y tipo de cambio hoy 25 de noviembre del 2026",
       "url": "https://rpp.pe/economia/economia/precio-del-dolar-peru-y-tipo-de-cambio-hoy-25-de-noviembre-del-2026-noticia-1719650",
       "why_it_matters": "Afecta las transacciones comerciales, precios de importaciones y la economía diaria de los ciudadanos."
+    },
+    {
+      "category": "services",
+      "id": "1e6168f557e14bcf7d1f",
+      "priority": 75,
+      "published_at": "2026-11-24T20:00:57Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Osinergmin entrega recomendaciones y canales de reporte para prevenir accidentes eléctricos ante lluvias intensas.",
+      "title": "Lluvias intensas: Osinergmin brinda recomendaciones para prevenir accidentes eléctricos",
+      "url": "https://rpp.pe/campanas/publirreportaje/lluvias-intensas-osinergmin-brinda-recomendaciones-para-prevenir-accidentes-electricos-noticia-1719590",
+      "why_it_matters": "Ayuda a proteger a las familias peruanas de riesgos eléctricos durante la temporada de precipitaciones."
     },
     {
       "category": "politics",
@@ -1559,6 +1679,66 @@
       "title": "Usuarios retiran US$3,600 millones de Binance tras un gran hackeo",
       "url": "https://www.bbc.co.uk/news/articles/cwj34gdmnly4o",
       "why_it_matters": ""
+    },
+    {
+      "category": "security",
+      "id": "6b7180f3aab8f4317887",
+      "priority": 70,
+      "published_at": "2026-11-30T23:33:53Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Irán advirtió a Estados Unidos y a sus aliados sobre una potencial crisis económica global si se reanuda el conflicto, mientras se prepara para romper el bloqueo marítimo en su contra.",
+      "title": "Irán advierte a EE. UU. y a sus aliados de que provocará la \"mayor crisis económica del siglo\" si Washington reanuda la guerra",
+      "url": "https://rpp.pe/mundo/actualidad/iran-advierte-a-ee-uu-y-a-sus-aliados-de-que-provocara-la-mayor-crisis-economica-del-siglo-si-washington-reanuda-la-guerra-noticia-1720589",
+      "why_it_matters": "Las tensiones geopolíticas en Medio Oriente y las rutas marítimas pueden impactar la estabilidad económica y energética a nivel internacional."
+    },
+    {
+      "category": "economy",
+      "id": "5c1a27ca6df147a4e3d2",
+      "priority": 70,
+      "published_at": "2026-11-30T22:10:16Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "EE.UU. advierte sobre el deterioro de la inversión en China.",
+      "title": "US warns of ‘significant deterioration in China’s investment climate’",
+      "url": "https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate?traffic_source=rss",
+      "why_it_matters": "Puede afectar a las empresas que operan en el país."
+    },
+    {
+      "category": "services",
+      "id": "7a1f5f1278c1a4c169f6",
+      "priority": 70,
+      "published_at": "2026-11-30T21:41:38Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "La ATU instaló ductos de ventilación en los techos de los buses del Metropolitano para mitigar el calor en las unidades.",
+      "title": "ATU instala ductos de ventilación en techos de buses del Metropolitano para mitigar el calor",
+      "url": "https://rpp.pe/lima/actualidad/mtc-atu-instala-ductos-de-ventilacion-en-techos-de-buses-del-metropolitano-para-mitigar-calor-noticia-1720560",
+      "why_it_matters": "Mejora las condiciones de viaje de los usuarios del transporte público en Lima ante las altas temperaturas."
+    },
+    {
+      "category": "economy",
+      "id": "a5d3de7ac3902dd7b4e5",
+      "priority": 70,
+      "published_at": "2026-11-30T21:35:07Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Las líneas móviles pospago y control en el Perú superaron el 53% del mercado al cierre de setiembre de 2026, alcanzando 39,8 millones de líneas activas totales según Osiptel.",
+      "title": "Más de la mitad de líneas móviles en Perú son pospago o control: planes con renta mensual superan el 53% del mercado, según Osiptel",
+      "url": "https://rpp.pe/economia/economia/mas-de-la-mitad-de-lineas-moviles-en-peru-son-pospago-o-control-planes-con-renta-mensual-superan-el-53-del-mercado-segun-osiptel-noticia-1720574",
+      "why_it_matters": "Refleja la evolución del consumo en telecomunicaciones y la formalización o preferencia por planes de renta mensual en el mercado peruano."
+    },
+    {
+      "category": "economy",
+      "id": "2951348b1845642453dd",
+      "priority": 70,
+      "published_at": "2026-11-30T20:57:28Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "A partir del 1 de enero de 2027, las entradas a Machu Picchu subirán hasta S/11 para extranjeros y S/5 para nacionales.",
+      "title": "Cusco: costo de entradas a Machu Picchu tendrá un incremento desde el 2027 por convenio con Sernanp",
+      "url": "https://rpp.pe/peru/cusco/cusco-costo-de-entradas-a-machu-picchu-tendra-un-incremento-desde-el-2027-por-convenio-con-sernanp-noticia-1720556",
+      "why_it_matters": "Impacta directamente en el presupuesto de los turistas nacionales y extranjeros que planean visitar el principal destino arqueológico del país."
     },
     {
       "category": "politics",
@@ -2162,6 +2342,18 @@
     },
     {
       "category": "politics",
+      "id": "78e47d63af7c40408c6f",
+      "priority": 65,
+      "published_at": "2026-11-30T22:00:23Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "La Comisi\u0015ón de Energ\u0015ía y Minas plantea ampliar el Reinfo hasta junio de 2029.",
+      "title": "Reinfo: Comisión de Energía y Minas modifica proyecto de ley Mape del Gobierno y plantea ampliar el registro hasta junio de 2029",
+      "url": "https://rpp.pe/economia/economia/reinfo-hasta-diciembre-de-2028-comision-de-energia-y-minas-plantea-extender-su-vigencia-con-una-prorroga-de-seis-meses-por-fuerza-mayor-noticia-1720483",
+      "why_it_matters": "Afecta directamente la formalizaci\u0015ón minera y la regulaci\u0015ón del sector en el pa\u0015ís."
+    },
+    {
+      "category": "politics",
       "id": "551a699f6803ceb8a67e",
       "priority": 65,
       "published_at": "2026-11-29T14:05:05Z",
@@ -2303,6 +2495,42 @@
       "title": "Alerta nuclear falsa tras hackeo de una aplicación en Ucrania",
       "url": "https://www.bbc.co.uk/news/articles/cwx28mngxz8do",
       "why_it_matters": ""
+    },
+    {
+      "category": "economy",
+      "id": "03c17a647735ce7056d4",
+      "priority": 60,
+      "published_at": "2026-11-30T23:18:44Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Se proyecta que los peruanos consuman más de 35 millones de panetones este año, diversificando su producción con insumos nacionales y extendiendo sus ventas más allá de la temporada navideña.",
+      "title": "Peruanos consumirán más de 35 millones de panetones este año: ventas ya no se concentran solo en Navidad",
+      "url": "https://rpp.pe/economia/economia/peruanos-consumiran-mas-de-35-millones-de-panetones-este-ano-ventas-ya-no-se-concentran-solo-en-navidad-noticia-1720591",
+      "why_it_matters": "Refleja el dinamismo del sector panadero y la evolución del consumo estacional en el mercado peruano."
+    },
+    {
+      "category": "security",
+      "id": "b7a95a0177b117d86e54",
+      "priority": 60,
+      "published_at": "2026-11-30T21:27:35Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Una madre de familia solicita ayuda para ubicar a su hijo desaparecido tras ser visto por última vez en Carabayllo.",
+      "title": "Carabayllo: comerciante ambulante busca a hijo que vendía chocotejas",
+      "url": "https://rpp.pe/rotafono/servicios-a-la-comunidad/carabayllo-comerciante-ambulante-busca-a-hijo-que-vendia-chocotejas-noticia-1720562",
+      "why_it_matters": "Refleja la problemática local de personas desaparecidas y moviliza la solidaridad ciudadana."
+    },
+    {
+      "category": "other",
+      "id": "68de133832c4e3464bb0",
+      "priority": 60,
+      "published_at": "2026-11-30T17:29:05Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El papa León XIV emiti3 mensajes tras su visita a Sudamérica y al Perú, analizados por expertos locales.",
+      "title": "Conoce los mensajes del papa León XIV después de su visita a Sudamérica y al Perú",
+      "url": "https://rpp.pe/columnistas/ursuladelgado/conoce-los-mensajes-del-papa-leon-xiv-despues-de-su-visita-a-sudamerica-y-al-peru-noticia-1720524",
+      "why_it_matters": "Tiene relevancia cultural y religiosa significativa para la feligresía peruana."
     },
     {
       "category": "politics",
@@ -3205,6 +3433,78 @@
       "why_it_matters": ""
     },
     {
+      "category": "other",
+      "id": "68d28cecc158b23ab720",
+      "priority": 50,
+      "published_at": "2026-11-30T22:21:39Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Un estadio de la Copa Mundial se transformó en un nuevo lugar.",
+      "title": "See how World Cup stadium was transformed into a new venue",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/see-how-world-cup-stadium-was-transformed-into-a-new-venue?traffic_source=rss",
+      "why_it_matters": "Es un ejemplo de cómo los estadios pueden ser reutilizados."
+    },
+    {
+      "category": "other",
+      "id": "20d25d938d253fda39ee",
+      "priority": 50,
+      "published_at": "2026-11-30T21:58:57Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Falleció Enrique Niquín Castillo, investigador de la cultura colli que transformó su propia casa en un museo en Comas.",
+      "title": "Murió Enrique Niquín Castillo, investigador de la cultura colli que hizo de su casa un museo",
+      "url": "https://rpp.pe/lima/actualidad/murio-enrique-niquin-castillo-investigador-de-la-cultura-colli-que-hizo-de-su-casa-un-museo-noticia-1720561",
+      "why_it_matters": "Destaca la pérdida de una figura clave para la preservación histórica y la identidad cultural local en Lima."
+    },
+    {
+      "category": "services",
+      "id": "3666a3fef142fd05b3da",
+      "priority": 50,
+      "published_at": "2026-11-30T21:41:19Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Se explican los requisitos esenciales y la estrategia necesaria para presentar una demanda por alimentos en beneficio de los menores.",
+      "title": "Conozca los requisitos para presentar una demanda por alimentos",
+      "url": "https://rpp.pe/lima/actualidad/conozca-los-requisitos-para-presentar-una-demanda-por-alimentos-noticia-1720563",
+      "why_it_matters": "Es de gran utilidad legal para los ciudadanos peruanos que buscan asegurar una pensión justa de manera oportuna."
+    },
+    {
+      "category": "security",
+      "id": "01ed7c50f641998813fc",
+      "priority": 50,
+      "published_at": "2026-11-30T17:50:11Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "La prolongada guerra en Sudán genera un trauma psicológico severo y aumenta la desesperación y los pensamientos suicidas entre los sobrevivientes.",
+      "title": "War-scarred Sudan grapples with silent crisis of suicide and trauma",
+      "url": "https://www.aljazeera.com/features/2026/11/30/war-scarred-sudan-grapples-with-silent-crisis-of-suicide-and-trauma?traffic_source=rss",
+      "why_it_matters": "Evidencia la crisis de salud mental oculta y las secuelas humanitarias a largo plazo de los conflictos armados."
+    },
+    {
+      "category": "security",
+      "id": "a63173c0652b95f06780",
+      "priority": 50,
+      "published_at": "2026-11-30T17:19:48Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Estonia se prepara para cerrar cruces fronterizos con Rusia tras un presunto intento de sabotaje atribuido a Moscú.",
+      "title": "Estonia prepares to close Russian border crossings, deepening rift",
+      "url": "https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift?traffic_source=rss",
+      "why_it_matters": "Evidencia el incremento de las tensiones de seguridad en el flanco oriental de Europa."
+    },
+    {
+      "category": "politics",
+      "id": "bd15ac78f32d273e287e",
+      "priority": 50,
+      "published_at": "2026-11-30T16:37:54Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Entrevista reciente al presidente ucraniano Volodymyr Zelenskyy genera interrogantes sobre la posible cercanía de un acuerdo entre Rusia y Ucrania.",
+      "title": "Is Russia-Ukraine deal closer after Zelenskyy’s Al Jazeera interview?",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/is-russia-ukraine-deal-closer-after-zelenskyys-al-jazeera-interview?traffic_source=rss",
+      "why_it_matters": "El conflicto en Ucrania tiene repercusiones económicas y políticas globales."
+    },
+    {
       "category": "security",
       "id": "7e9142752dfc25b6a04c",
       "priority": 50,
@@ -3998,6 +4298,66 @@
     },
     {
       "category": "politics",
+      "id": "d0c4dafae2b742cbe0b6",
+      "priority": 45,
+      "published_at": "2026-11-30T20:51:35Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Un juez de Estados Unidos dictaminó que el académico pro-palestino Badar Khan Suri puede ser deportado en medio de desafíos legales impulsados por la administración.",
+      "title": "US judge rules pro-Palestinian scholar Badar Khan Suri can be deported",
+      "url": "https://www.aljazeera.com/news/2026/11/30/us-judge-rules-pro-palestinian-scholar-badar-khan-suri-can-be-deported?traffic_source=rss",
+      "why_it_matters": "Ilumina temas sensibles sobre la libertad de expresión, los derechos de los inmigrantes y las políticas de deportación en EE. UU."
+    },
+    {
+      "category": "politics",
+      "id": "ee31af8be33a88c8923d",
+      "priority": 45,
+      "published_at": "2026-11-30T17:58:57Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "El presidente de Ucrania, Volodímir Zelenski, afirma estar dispuesto a negociar un compromiso, pero acusa a Vladímir Putin de rechazarlo.",
+      "title": "Ukraine says it is ready to compromise, but Russia’s Putin is not",
+      "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/11/30/ukraine-says-it-is-ready-to-compromise-but-russias-putin-is-not?traffic_source=rss",
+      "why_it_matters": "Evidencia el estancamiento diplomático en la búsqueda de una solución al conflicto ruso-ucraniano."
+    },
+    {
+      "category": "economy",
+      "id": "c1051ec6ff7d522af4f3",
+      "priority": 45,
+      "published_at": "2026-11-30T17:36:41Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Nvidia destaca nuevos controles de exportación mientras su director ejecutivo se prepara para comparecer ante el Congreso de EE. UU.",
+      "title": "Nvidia touts new export control as Huang readies for US Congress hearings",
+      "url": "https://www.aljazeera.com/news/2026/11/30/nvidia-touts-new-export-control-as-huang-readies-for-us-congress-hearings?traffic_source=rss",
+      "why_it_matters": "Involucra a un gigante tecnológico global y temas de seguridad nacional y regulaciones comerciales en Estados Unidos."
+    },
+    {
+      "category": "security",
+      "id": "f74d14bda3b921786b12",
+      "priority": 45,
+      "published_at": "2026-11-30T16:49:35Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Líbano arresta al excomandante militar sirio Bassam al-Hassan tras una solicitud judicial francesa relacionada con ataques químicos en 2013.",
+      "title": "Lebanon detains Syrian general wanted over 2013 Ghouta chemical attacks",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks-2?traffic_source=rss",
+      "why_it_matters": "Muestra avances en la rendición de cuentas internacional por crímenes de guerra pasados."
+    },
+    {
+      "category": "politics",
+      "id": "e0b8eebe80c1a9a4ccd6",
+      "priority": 45,
+      "published_at": "2026-11-30T01:22:40Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Análisis sobre la victoria de la derecha en España y la necesidad de pactar con Vox para formar gobierno.",
+      "title": "Las claves de la victoria de la derecha en las elecciones de España (y qué puede cambiar si Vox entra en el gobierno)",
+      "url": "https://www.bbc.com/mundo/articles/cx8dve3p7918o?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Muestra los cambios políticos esperados en España en áreas como inmigración, impuestos y vivienda."
+    },
+    {
+      "category": "politics",
       "id": "dd50030197cb4559fee6",
       "priority": 45,
       "published_at": "2026-11-29T17:10:25Z",
@@ -4151,6 +4511,198 @@
       "title": "Quiénes son los 7 fundadores de Anthropic que están a punto de convertirse en multimillonarios",
       "url": "https://www.bbc.com/mundo/articles/cm98x39221yro?at_medium=RSS&at_campaign=rss",
       "why_it_matters": "Destaca el crecimiento financiero y el impacto global de la industria de la inteligencia artificial."
+    },
+    {
+      "category": "environment",
+      "id": "6f2a6afb1077fa2b01ac",
+      "priority": 40,
+      "published_at": "2026-11-30T23:16:51Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Trabajadores hallaron entierros de más de mil años de la cultura Chancay en Puente Piedra durante obras de gas natural.",
+      "title": "Puente Piedra: entierros hallados en óvalo Zapallal tienen más de mil años y pertenecen a cultura Chancay [FOTOS]",
+      "url": "https://rpp.pe/lima/actualidad/puente-piedra-entierros-hallados-en-ovalo-zapallal-tienen-mas-de-mil-anos-y-pertenecen-a-cultura-chancay-fotos-noticia-1720588",
+      "why_it_matters": "Es un descubrimiento arqueológico importante que aporta a la historia local y requiere preservación."
+    },
+    {
+      "category": "other",
+      "id": "5aedc754bfe0720ce7d6",
+      "priority": 40,
+      "published_at": "2026-11-30T22:33:48Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Se anunció el inicio de la venta de entradas para el partido amistoso entre la selección peruana y Panamá en la ciudad de Cusco.",
+      "title": "Perú anunció el inicio de la venta de entradas para el amistoso ante Panamá en Cusco",
+      "url": "https://rpp.pe/futbol/seleccion-peruana/peru-vs-panama-venta-y-precio-de-las-entradas-para-el-amistoso-internacional-en-cuso-noticia-1720558",
+      "why_it_matters": "Informa sobre un evento deportivo de interés público local."
+    },
+    {
+      "category": "other",
+      "id": "cb00fcbd6ffa28975a41",
+      "priority": 40,
+      "published_at": "2026-11-30T22:33:16Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Sporting Cristal anunci3 que Cristian Benavente no continuar3 en el club para la temporada 2027.",
+      "title": "Se terminó un ciclo: Sporting Cristal anunció la no continuidad de Cristian Benavente",
+      "url": "https://rpp.pe/futbol/descentralizado/sporting-cristal-anuncio-la-no-continuidad-de-cristian-benavente-liga-1-noticia-1720583",
+      "why_it_matters": "Es de inter3s para los seguidores del fútbol nacional y del club celeste."
+    },
+    {
+      "category": "economy",
+      "id": "16a6a402ec0f390a3811",
+      "priority": 40,
+      "published_at": "2026-11-30T22:01:20Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "La demanda de vehículos híbridos en Estados Unidos aumenta debido al encarecimiento de los combustibles, optando por mayor eficiencia.",
+      "title": "Aumenta la demanda de vehículos híbridos ante el encarecimiento de los combustibles",
+      "url": "https://rpp.pe/mundo/actualidad/aumenta-la-demanda-de-vehiculos-hibridos-ante-el-encarecimiento-de-los-combustibles-noticia-1720565",
+      "why_it_matters": "Muestra tendencias globales en el mercado automotriz y energético ante la variación de precios de los combustibles."
+    },
+    {
+      "category": "other",
+      "id": "59b7ba4f49a2f0b6b1ae",
+      "priority": 40,
+      "published_at": "2026-11-30T21:57:03Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Reflexión sobre la importancia del pensamiento crítico y su aplicación práctica frente al avance de la inteligencia artificial.",
+      "title": "La revalorización del pensamiento crítico en tiempos de IA",
+      "url": "https://rpp.pe/columnistas/oswaldomorales/la-revalorizacion-del-pensamiento-critico-en-tiempos-de-ia-noticia-1720582",
+      "why_it_matters": "Promueve la capacidad analítica necesaria en la sociedad actual para evaluar información y tomar mejores decisiones."
+    },
+    {
+      "category": "politics",
+      "id": "f674624515bf85182390",
+      "priority": 40,
+      "published_at": "2026-11-30T21:22:12Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "María Corina Machado destacó la participación en las elecciones de España y afirmó que un futuro gobierno será aliado de Venezuela.",
+      "title": "¿España será el gran aliado de Venezuela? La reacción de María Corina Machado tras las elecciones",
+      "url": "https://rpp.pe/mundo/actualidad/espana-sera-el-gran-aliado-de-venezuela-la-reaccion-de-maria-corina-machado-tras-las-elecciones-noticia-1720557",
+      "why_it_matters": "Muestra la postura de la oposición venezolana sobre el respaldo internacional de cara a la transición política."
+    },
+    {
+      "category": "politics",
+      "id": "f13e42ae88ed447152f4",
+      "priority": 40,
+      "published_at": "2026-11-30T20:54:48Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "El presidente de Polonia bloqueó proyectos de ley para flexibilizar las restricciones sobre el aborto, los cuales habrían permitido el procedimiento en casos de anormalidades fetales.",
+      "title": "Poland’s president blocks bid to ease restrictions on abortion",
+      "url": "https://www.aljazeera.com/news/2026/11/30/polands-president-blocks-bid-to-ease-restrictions-on-abortion?traffic_source=rss",
+      "why_it_matters": "Refleja el continuo debate político y legal sobre los derechos reproductivos en Europa central."
+    },
+    {
+      "category": "politics",
+      "id": "fbf9a251a75a9ff049b2",
+      "priority": 40,
+      "published_at": "2026-11-30T20:29:34Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "El líder norcoreano Kim Jong-un realizará una visita oficial a China invitado por Xi Jinping para fortalecer lazos bilaterales.",
+      "title": "Pekín y Pyongyang confirman la próxima visita de Kim Jong-un a China",
+      "url": "https://rpp.pe/mundo/actualidad/pekin-y-pyongyang-confirman-la-proxima-visita-de-kim-jong-un-a-china-noticia-1720553",
+      "why_it_matters": "Permite entender la geopolítica actual de Asia oriental y las alianzas estratégicas entre potencias de la región."
+    },
+    {
+      "category": "politics",
+      "id": "f538b53e5d687adae027",
+      "priority": 40,
+      "published_at": "2026-11-30T18:13:33Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Funcionarios de la Junta de Paz informarán a Trump sobre la fuerza de estabilización en Gaza y el despliegue aprobado por Israel.",
+      "title": "Board of Peace officials due to brief Trump on Gaza stabilization force",
+      "url": "https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force?traffic_source=rss",
+      "why_it_matters": "Muestra avances en la gestión internacional del conflicto en Medio Oriente."
+    },
+    {
+      "category": "politics",
+      "id": "717ee23dd8f30e70698a",
+      "priority": 40,
+      "published_at": "2026-11-30T17:44:09Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "El líder de la oposición israelí, Naftali Bennett, visitó Abu Dabi ante la posibilidad de que los EAU respalden un gobierno de unidad con Netanyahu.",
+      "title": "Israeli opposition leader Bennett ‘visited UAE’ amid government talks",
+      "url": "https://www.aljazeera.com/news/2026/11/30/israeli-opposition-leader-bennett-visited-uae-amid-government-talks-report?traffic_source=rss",
+      "why_it_matters": "Muestra movimientos diplomáticos y políticos clave en el Medio Oriente que podrían reconfigurar el gobierno de Israel."
+    },
+    {
+      "category": "politics",
+      "id": "5c56a33a9560a3eaab0f",
+      "priority": 40,
+      "published_at": "2026-11-30T17:32:01Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "La eurodiputada franco-palestina Rima Hassan recibió una condena de seis meses de prisión suspendida por apología del terrorismo en una publicación en redes sociales.",
+      "title": "MEP Rima Hassan convicted of glorifying ‘terrorism’ in social media post",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/mep-rima-hassan-convicted-of-glorifying-terrorism-in-social-media-post?traffic_source=rss",
+      "why_it_matters": "Refleja las tensiones legales y políticas en Europa respecto a la libertad de expresión y el conflicto en Medio Oriente."
+    },
+    {
+      "category": "security",
+      "id": "95ed4cb4b982a6109404",
+      "priority": 40,
+      "published_at": "2026-11-30T17:14:24Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Un analista israelí cuestiona el momento de la aprobación por parte de Israel de la Fuerza de Estabilización Internacional.",
+      "title": "Did Netanyahu avoid clearing the International Stabilization Force?",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/did-netanyahu-avoid-clearing-international-stabilization-force?traffic_source=rss",
+      "why_it_matters": "Aporta contexto sobre la dinámica geopolítica en Oriente Medio y las decisiones militares de Israel."
+    },
+    {
+      "category": "politics",
+      "id": "21133e238a2641e80c59",
+      "priority": 40,
+      "published_at": "2026-11-30T16:35:04Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Alberto Núñez Feijóo se perfila como nuevo presidente de España tras finalizar el mandato de Pedro Sánchez.",
+      "title": "Quiénes son los grandes ganadores y perdedores de las elecciones en España",
+      "url": "https://www.bbc.com/mundo/articles/ckjwj99ewqvjo?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Permite conocer los cambios políticos y el panorama de liderazgo en una nación iberoamericana relevante."
+    },
+    {
+      "category": "politics",
+      "id": "f28b1f30ae8011f0189a",
+      "priority": 40,
+      "published_at": "2026-11-30T13:23:41Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "El Partido Popular ganó las elecciones en España con participación histórica, marcando el fin del gobierno del PSOE.",
+      "title": "Los gráficos que muestran la magnitud de la victoria de la derecha en las elecciones en España",
+      "url": "https://www.bbc.com/mundo/articles/cmvg2vje348qo?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Define un cambio importante en el panorama político español y europeo."
+    },
+    {
+      "category": "politics",
+      "id": "3fab17beb3955fc2841e",
+      "priority": 40,
+      "published_at": "2026-11-30T13:13:43Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Pedro Sánchez renunció al liderazgo del PSOE y a su acta de diputado tras perder las elecciones generales en España.",
+      "title": "Pedro Sánchez renuncia al liderazgo del PSOE y a su acta de diputado tras perder las elecciones generales en España",
+      "url": "https://www.bbc.com/mundo/articles/c9143p78m07yo?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Marca el fin de una era de gobierno socialista en España y reconfigura el panorama político europeo."
+    },
+    {
+      "category": "politics",
+      "id": "7e976ca22507905be9bd",
+      "priority": 40,
+      "published_at": "2026-11-30T01:00:12Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Perfil de Santiago Abascal y su rol en la transformación de Vox para influir en el gobierno de España.",
+      "title": "Quién es Santiago Abascal y cómo transformó a Vox de partido marginal a una fuerza decisiva para que la derecha gobierne en España",
+      "url": "https://www.bbc.com/mundo/articles/cmpdw2vx67d6o?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Permite entender el panorama político actual en España y el auge de los partidos de derecha."
     },
     {
       "category": "other",
@@ -5689,6 +6241,42 @@
       "why_it_matters": "Refleja el debate ético global sobre el uso de la tecnología militar y la inteligencia artificial en conflictos modernos."
     },
     {
+      "category": "environment",
+      "id": "db884f1e0b76ea6dfbe1",
+      "priority": 35,
+      "published_at": "2026-11-30T20:38:40Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Un conservacionista en Kenia fue arrestado tras el hallazgo de armas, colmillos y pieles, lo que llevó al director ejecutivo Justin Heath a dejar su cargo.",
+      "title": "Kenyan conservationist arrested after search reveals guns, tusks and skins",
+      "url": "https://www.aljazeera.com/news/2026/11/30/kenyan-conservationist-arrested-after-search-reveals-guns-tusks-and-skins?traffic_source=rss",
+      "why_it_matters": "Destaca la lucha contra la caza furtiva y los delitos ambientales en reservas naturales de África."
+    },
+    {
+      "category": "politics",
+      "id": "a9c46c280ad67e53ad76",
+      "priority": 35,
+      "published_at": "2026-11-30T10:39:12Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Analizan los retos del Partido Popular español para formar gobierno y su posible acuerdo con Vox a nivel nacional.",
+      "title": "Análisis de la BBC: el Partido Popular español celebra su victoria electoral, pero ¿logrará llegar a un acuerdo para gobernar con Vox?",
+      "url": "https://www.bbc.com/mundo/articles/ckz74pl1n50wo?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Muestra la gobernabilidad futura y las alianzas de la derecha en España."
+    },
+    {
+      "category": "politics",
+      "id": "1f309855a3f553b5accb",
+      "priority": 35,
+      "published_at": "2026-11-29T22:50:15Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Alberto Núñez Feijóo ganó las elecciones en España y necesita el apoyo de Vox para alcanzar la presidencia.",
+      "title": "Alberto Núñez Feijóo, el político moderado que ganó las elecciones en España y necesita a la ultraderecha de Vox para ser presidente del gobierno",
+      "url": "https://www.bbc.com/mundo/articles/cw772z4vde0yo?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Define el futuro gobierno español y la posible entrada de la ultraderecha al poder ejecutivo."
+    },
+    {
       "category": "other",
       "id": "8e2d88194090360fe181",
       "priority": 35,
@@ -5759,6 +6347,114 @@
       "title": "‘Expel invaders’: The dangerous promises of Spain’s far-right Vox party",
       "url": "https://www.aljazeera.com/news/2026/11/20/what-is-vox-and-how-did-spains-far-right-party-rise-to-prominence?traffic_source=rss",
       "why_it_matters": "Refleja el auge de los movimientos de extrema derecha y su discurso sobre inmigración en la política europea actual."
+    },
+    {
+      "category": "other",
+      "id": "cf261c4bfec3e61662b3",
+      "priority": 30,
+      "published_at": "2026-11-30T23:32:24Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Camila Domínguez, hija de figuras públicas peruanas, ganó el certamen Miss Teen Supreme International 2026 en Bogotá y recibió el premio especial Beauty Face.",
+      "title": "Camila Domínguez, hija de Christian Domínguez y Melanie Martínez, se corona Miss Teen Supreme International 2026",
+      "url": "https://rpp.pe/famosos/farandula/camila-dominguez-hija-de-christian-dominguez-y-melanie-martinez-se-corona-miss-teen-supreme-international-2026-noticia-1720587",
+      "why_it_matters": "Es de interés para la farándula nacional y el seguimiento de personalidades públicas peruanas en el extranjero."
+    },
+    {
+      "category": "services",
+      "id": "8d60cb55b3c9f433003d",
+      "priority": 30,
+      "published_at": "2026-11-30T22:37:10Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "La Universidad Andina del Cusco logr3 acreditaciones y reacreditaciones de ICACIT en ingenierías.",
+      "title": "Universidad Andina del Cusco consolida su calidad académica con acreditación y reacreditación de ICACIT",
+      "url": "https://rpp.pe/campanas/publirreportaje/universidad-andina-del-cusco-consolida-su-calidad-academica-con-acreditacion-y-reacreditacion-de-icacit-noticia-1720584",
+      "why_it_matters": "Destaca la calidad educativa superior en el sur del Perú."
+    },
+    {
+      "category": "other",
+      "id": "1e86e5d2658180e6ebab",
+      "priority": 30,
+      "published_at": "2026-11-30T22:20:25Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El vocalista de Grupo R\u0015ío, Pocho Prieto, atraviesa un problema de salud y es atendido por especialistas.",
+      "title": "Grupo Río informa que su vocalista Pocho Prieto atraviesa un problema de salud: \"Pedimos que lo tengan en sus oraciones\"",
+      "url": "https://rpp.pe/famosos/farandula/pocho-prieto-vocalista-de-grupo-rio-atraviesa-delicado-estado-de-salud-noticia-1720581",
+      "why_it_matters": "Es de inter\u0015és para los seguidores de la agrupaci\u0015ón musical peruana."
+    },
+    {
+      "category": "environment",
+      "id": "1563a2a2055d58406624",
+      "priority": 30,
+      "published_at": "2026-11-30T17:56:51Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Catorce atletas franceses fueron detenidos en Chile por la presunta profanación del sitio arqueológico Gigante de Tarapacá.",
+      "title": "Los 14 atletas franceses detenidos en Chile por la presunta profanación de un sitio arqueológico",
+      "url": "https://www.bbc.com/mundo/articles/cmgj3dnw3zyjo?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Involucra la afectación al patrimonio cultural protegido en la región suramericana."
+    },
+    {
+      "category": "politics",
+      "id": "69be59ff7cf765ab73f6",
+      "priority": 30,
+      "published_at": "2026-11-30T17:19:22Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "El gobierno de Irlanda propone reformas a su sistema de triple candado para misiones de paz, generando debate sobre su neutralidad militar.",
+      "title": "What is Ireland’s ‘triple lock’ on military neutrality?",
+      "url": "https://www.aljazeera.com/news/2026/11/30/what-is-irelands-triple-lock-on-military-neutrality?traffic_source=rss",
+      "why_it_matters": "Muestra los cambios en las políticas de defensa y participación internacional de países tradicionalmente neutrales."
+    },
+    {
+      "category": "economy",
+      "id": "8bc20476074d43fd3063",
+      "priority": 30,
+      "published_at": "2026-11-30T12:15:28Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Los autos pequeños de velocidad limitada están ganando popularidad entre el público joven en Europa.",
+      "title": "La creciente moda en Europa de los autos pequeños que no circulan a más de 45km/h",
+      "url": "https://www.bbc.com/mundo/articles/ckqx52y1r85xo?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Muestra tendencias de movilidad urbana en mercados internacionales, aunque de impacto limitado para el lector en Perú."
+    },
+    {
+      "category": "economy",
+      "id": "b0dc83a4b8e9a2e43647",
+      "priority": 30,
+      "published_at": "2026-11-30T10:59:39Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "La cotización del dólar blue en Argentina se ubica en 1660 para la compra y 1680 para la venta este lunes 30 de noviembre.",
+      "title": "Argentina: dólar blue hoy a cuánto cotiza este lunes 30 de noviembre",
+      "url": "https://rpp.pe/mundo/argentina/argentina-dolar-blue-hoy-a-cuanto-cotiza-este-lunes-30-de-noviembre-noticia-1720458",
+      "why_it_matters": "Informa sobre la situación cambiaria en un mercado latinoamericano relevante para la economía regional."
+    },
+    {
+      "category": "environment",
+      "id": "a00c82e11836ae38cff3",
+      "priority": 30,
+      "published_at": "2026-11-30T09:00:45Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Senamhi emitió el pronóstico del clima para Lima y diversas ciudades del Perú para el 30 de noviembre de 2026.",
+      "title": "SENAMHI: Pronóstico del clima hoy lunes 30 de noviembre 2026",
+      "url": "https://rpp.pe/peru/actualidad/senamhi-pronostico-del-clima-hoy-lunes-30-de-noviembre-2026-noticia-1720454",
+      "why_it_matters": "Información útil para la planificación diaria de los ciudadanos respecto a temperatura y radiación UV."
+    },
+    {
+      "category": "politics",
+      "id": "12392442102c15851146",
+      "priority": 30,
+      "published_at": "2026-11-30T00:13:52Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Analizan las razones de la derrota electoral de Pedro Sánchez tras ocho años de gobierno en España.",
+      "title": "Por qué a Pedro Sánchez no le bastó con su capacidad de resistencia y qué llevó a su derrota tras 8 años de gobierno socialista en España",
+      "url": "https://www.bbc.com/mundo/articles/cqy7rekekpr2o?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Explica el cambio de ciclo político en una de las principales naciones de habla hispana."
     },
     {
       "category": "other",
@@ -6769,6 +7465,30 @@
       "why_it_matters": "Destaca el avance de la exploración espacial y la durabilidad de la tecnología humana."
     },
     {
+      "category": "politics",
+      "id": "49f2c61ebac9b60d0bd6",
+      "priority": 25,
+      "published_at": "2026-11-30T22:27:06Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Se detallan los plazos legales y las fechas clave para la investidura y formación de un nuevo gobierno en España tras las elecciones.",
+      "title": "Cuándo tendrá España un nuevo presidente y otras fechas clave tras las elecciones generales",
+      "url": "https://www.bbc.com/mundo/articles/ck8794lwld28o?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Informa sobre el proceso político español, de interés general pero sin impacto directo en la política peruana."
+    },
+    {
+      "category": "politics",
+      "id": "89d8be998edfd2e60b1c",
+      "priority": 25,
+      "published_at": "2026-11-30T20:28:39Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Análisis sobre las claves del triunfo de la derecha en España y el posible impacto de la entrada de Vox en el gobierno.",
+      "title": "Las claves de la victoria de la derecha en España (y qué puede cambiar si Vox entra en el gobierno)",
+      "url": "https://www.bbc.com/mundo/watch/c6y80vg1l540o?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Explica cambios políticos en España, aunque su relevancia para la audiencia de Perú es baja."
+    },
+    {
       "category": "security",
       "id": "52597992918257fa5e70",
       "priority": 25,
@@ -6827,6 +7547,18 @@
       "title": "Migrants caravan in Mexico walks towards US border",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/11/21/migrants-caravan-in-mexico-walks-towards-us-border?traffic_source=rss",
       "why_it_matters": "Ilumina la dinámica migratoria en el continente americano, aunque de impacto limitado para el lector peruano."
+    },
+    {
+      "category": "other",
+      "id": "3fa95ea0f10371ef4f22",
+      "priority": 20,
+      "published_at": "2026-11-30T21:50:03Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "El Milan venció al Cagliari en un partido correspondiente a la Serie A de Italia gracias a un gol de Adrien Rabiot.",
+      "title": "Serie A: Adrien Rabiot le dio la victoria a Milan ante Cagliari",
+      "url": "https://rpp.pe/futbol/ligas-internacionales/serie-a-milan-quiere-sumar-para-estirar-su-racha-de-victorias-consecutivas-noticia-1720379",
+      "why_it_matters": "Informa sobre los resultados del fútbol internacional para los seguidores de este deporte."
     },
     {
       "category": "other",
@@ -7729,7 +8461,7 @@
       "why_it_matters": "Ofrece una perspectiva humana sobre condiciones médicas poco habladas y la salud mental."
     }
   ],
-  "generated_at": "2026-11-29T18:57:30.970385Z",
+  "generated_at": "2026-11-30T23:50:21.761233Z",
   "schema_version": 1,
   "source_failures": []
 }
