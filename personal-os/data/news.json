@@ -1,6 +1,18 @@
 {
   "articles": [
     {
+      "category": "politics",
+      "id": "d2f8e1761810638647af",
+      "priority": 95,
+      "published_at": "2026-12-06T11:17:54Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Más de 12 millones de peruanos acuden a las urnas en la segunda vuelta regional de 2026 para elegir gobernadores.",
+      "title": "Segunda vuelta regional 2026: 15 regiones eligen este domingo a sus gobernadores",
+      "url": "https://rpp.pe/politica/elecciones/segunda-vuelta-regional-2026-15-regiones-eligen-este-domingo-a-sus-gobernadores-live-3746",
+      "why_it_matters": "Define las autoridades políticas y la gestión administrativa de 15 regiones del país para el periodo 2027-2030."
+    },
+    {
       "category": "alert",
       "id": "b796311c9a9682a25e67",
       "priority": 95,
@@ -155,6 +167,54 @@
       "title": "Corte de agua en Lima hoy 20 de noviembre: Distritos y horarios afectados",
       "url": "https://rpp.pe/lima/obras/corte-de-agua-en-lima-hoy-20-de-noviembre-distritos-y-horarios-afectados-noticia-1718717",
       "why_it_matters": "Es fundamental para que los ciudadanos de las zonas afectadas tomen precauciones y almacenen agua."
+    },
+    {
+      "category": "economy",
+      "id": "364988d876f08d0544bc",
+      "priority": 85,
+      "published_at": "2026-12-06T17:46:27Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Las exportaciones peruanas superaron en diez meses el total de 2025, impulsadas fuertemente por el sector minero.",
+      "title": "Exportaciones peruanas baten récord en 2026: en solo 10 meses superaron todo lo enviado al exterior durante el 2025",
+      "url": "https://rpp.pe/economia/economia/exportaciones-peruanas-baten-record-en-2026-en-solo-10-meses-superaron-todo-lo-enviado-al-exterior-durante-el-2025-noticia-1721544",
+      "why_it_matters": "Evidencia un fuerte crecimiento económico nacional y el dinamismo del comercio exterior peruano."
+    },
+    {
+      "category": "alert",
+      "id": "6060c1075aeaf3ad04b7",
+      "priority": 85,
+      "published_at": "2026-12-06T17:45:38Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Fuertes lluvias y la crecida de ríos en Tambogrande, Piura, dificultan el traslado de los vecinos hacia los locales de votación.",
+      "title": "Piura: vecinos tienen dificultades para ir a votar tras fuertes lluvias en Tambogrande",
+      "url": "https://rpp.pe/rotafono/servicios-publicos/piura-vecinos-tienen-dificultades-para-ir-a-votar-tras-fuertes-lluvias-en-tambogrande-noticia-1721545",
+      "why_it_matters": "Afecta directamente el desarrollo de las elecciones regionales y la seguridad de los ciudadanos."
+    },
+    {
+      "category": "other",
+      "id": "3ccf5d8e7796be40e333",
+      "priority": 85,
+      "published_at": "2026-12-06T17:04:19Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Universitario y Alianza Lima se enfrentan en el partido de ida de la final de la Liga1.",
+      "title": "Universitario vs Alianza Lima EN VIVO: ¿a qué hora juegan y dónde ver la primera final de la Liga1?",
+      "url": "https://rpp.pe/futbol/descentralizado/universitario-vs-alianza-lima-en-vivo-a-que-hora-juegan-y-donde-ver-la-final-ida-de-la-liga-1-2026-via-l1max-partidos-de-hoy-noticia-1721537",
+      "why_it_matters": "El clásico del fútbol peruano genera gran expectativa y atención en el ámbito deportivo nacional."
+    },
+    {
+      "category": "security",
+      "id": "002f6046b8ef140c264c",
+      "priority": 85,
+      "published_at": "2026-12-06T15:50:26Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Disturbios e incendio en la comisaría de Oxapampa dejaron un fallecido, un adolescente grave y ocho heridos tras un conflicto por presuntos implicados en un homicidio.",
+      "title": "Oxapampa: un fallecido, un adolescente grave y ocho heridos tras disturbios e incendio en comisaría",
+      "url": "https://rpp.pe/peru/actualidad/oxapampa-un-fallecido-un-adolescente-grave-y-ocho-heridos-tras-disturbios-e-incendio-en-comisaria-noticia-1721525",
+      "why_it_matters": "Es un grave hecho de violencia social y seguridad ciudadana que requiere atenci n de las autoridades."
     },
     {
       "category": "environment",
@@ -743,6 +803,42 @@
       "title": "Más del 80 % de las víctimas de violencia en el Perú son mujeres, advierte ONG CHS Alternativo",
       "url": "https://rpp.pe/peru/actualidad/mas-del-80-de-las-victimas-de-violencia-en-el-peru-son-mujeres-advierte-ong-chs-alternativo-noticia-1718606",
       "why_it_matters": "Visibiliza la gravedad de la violencia de género en el país y la necesidad de un tratamiento informativo adecuado."
+    },
+    {
+      "category": "security",
+      "id": "73c989409770234bdb61",
+      "priority": 80,
+      "published_at": "2026-12-06T16:31:45Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Un muerto y 28 heridos en enfrentamientos en Somalia entre fuerzas respaldadas por el gobierno y combatientes leales al ex presidente Abdiaziz Hassan Mohamed Laftagareen.",
+      "title": "One killed, 28 wounded in Somalia clashes",
+      "url": "https://www.aljazeera.com/news/2026/12/6/one-killed-28-wounded-in-somalia-clashes?traffic_source=rss",
+      "why_it_matters": "La escalada de violencia en Somalia puede afectar la estabilidad regional y las rutas marítimas de comercio, con implicaciones para la seguridad internacional."
+    },
+    {
+      "category": "politics",
+      "id": "ec72ecfa92125d36e4df",
+      "priority": 80,
+      "published_at": "2026-12-06T14:53:49Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "El gobierno de Robert Mugabe negó durante años la masacre en Matabeleland; se investigó el genocidio de Gukurahundi.",
+      "title": "Mugabe’s Secret Genocide | True Crime Reports",
+      "url": "https://www.aljazeera.com/video/true-crime-reports/2026/12/6/mugabes-secret-genocide-true-crime-reports?traffic_source=rss",
+      "why_it_matters": "Revela la historia de violaciones de derechos humanos y su impacto en la región."
+    },
+    {
+      "category": "security",
+      "id": "ed82bb04a3421e5ece2c",
+      "priority": 80,
+      "published_at": "2026-12-06T13:40:49Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "El F‑16 de EE. UU. derribado sobre el Golfo de Hormuz: ¿Irán o fuego amigo?",
+      "title": "What brought down the US F-16 over Hormuz: Iran or friendly fire?",
+      "url": "https://www.aljazeera.com/news/2026/12/6/what-brought-down-the-us-f-16-over-hormuz-iran-or-friendly-fire?traffic_source=rss",
+      "why_it_matters": "El incidente afecta la seguridad aérea y las relaciones EE. UU.–Irán."
     },
     {
       "category": "security",
@@ -1403,6 +1499,30 @@
       "title": "Corte de agua en Lima hoy 19 de noviembre: Distritos y horarios afectados",
       "url": "https://rpp.pe/lima/obras/corte-de-agua-en-lima-hoy-19-de-noviembre-distritos-y-horarios-afectados-noticia-1718505",
       "why_it_matters": "Es fundamental para que los afectados tomen precauciones y almacenen agua adecuadamente."
+    },
+    {
+      "category": "economy",
+      "id": "90eb4d3499c5266a8e8b",
+      "priority": 75,
+      "published_at": "2026-12-06T17:35:12Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El exministro de Economía y Finanzas, David Tuesta, criticó la propuesta de un nuevo retiro de fondos de AFP frente al Fenómeno El Niño, señalando que carece de sustento.",
+      "title": "David Tuesta cuestiona nuevo retiro de AFP por Fenómeno El Niño: “Carece completamente de sustento”",
+      "url": "https://rpp.pe/economia/economia/david-tuesta-cuestiona-nuevo-retiro-de-afp-por-fenomeno-el-nino-carece-completamente-de-sustento-noticia-1721538",
+      "why_it_matters": "Plantea un debate clave sobre las políticas previsionales y el impacto económico ante emergencias climáticas en el país."
+    },
+    {
+      "category": "politics",
+      "id": "cbf17c268f39d374df1e",
+      "priority": 75,
+      "published_at": "2026-12-06T16:25:10Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Pobladores de comunidades nativas en Puerto Galilea, Amazonas, esperan la instalación de mesas de sufragio tras un largo viaje.",
+      "title": "Amazonas: nativos esperan instalación de mesas de sufragio en Puerto Galilea",
+      "url": "https://rpp.pe/rotafono/servicios-publicos/amazonas-nativos-esperan-instalacion-de-mesas-de-sufragio-de-puerto-galilea-noticia-1721533",
+      "why_it_matters": "Afecta el derecho al voto y la participación democrática de los ciudadanos en zonas alejadas del país."
     },
     {
       "category": "services",
@@ -2159,6 +2279,78 @@
       "title": "México, EE.UU. y Bolivia pierden su estatus de países libres de sarampión tras registrar miles de casos y decenas de muertes",
       "url": "https://www.bbc.com/mundo/articles/cq2e8xemzgpro?at_medium=RSS&at_campaign=rss",
       "why_it_matters": "Advierte sobre el resurgimiento de enfermedades prevenibles en la región americana, lo que podría representar un riesgo sanitario general."
+    },
+    {
+      "category": "politics",
+      "id": "51940dc42cf0f4bb662d",
+      "priority": 70,
+      "published_at": "2026-12-06T18:08:37Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Diputados de Obras y Buen Gobierno expresaron posturas distintas tras la aprobación del dictamen en minoría sobre la Ley MAPE.",
+      "title": "Ley MAPE: diputados de Obras y Buen Gobierno expresan posturas distintas tras aprobación del dictamen en minoría",
+      "url": "https://rpp.pe/politica/congreso/ley-mape-diputados-de-obras-y-buen-gobierno-expresan-posturas-distintas-tras-aprobacion-del-dictamen-en-minoria-noticia-1721529",
+      "why_it_matters": "Muestra las diferentes posturas políticas frente a una ley relevante que ahora pasará al Senado."
+    },
+    {
+      "category": "politics",
+      "id": "75b3d0f6b70d174f62dd",
+      "priority": 70,
+      "published_at": "2026-12-06T16:06:46Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Gadi Eisenkot busca reemplazar a Benjamin Netanyahu y necesita el apoyo del Knesset para formar gobierno.",
+      "title": "Jerusalem Daily: Eisenkot poised to announce government",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/jerusalem-daily-eisenkot-poised-to-announce-government?traffic_source=rss",
+      "why_it_matters": "El cambio de liderazgo en Israel influye en la política regional y las negociaciones de paz, con repercusiones para la estabilidad del Medio Oriente."
+    },
+    {
+      "category": "politics",
+      "id": "463b3c67646235b09c45",
+      "priority": 70,
+      "published_at": "2026-12-06T15:49:09Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "El ministro de Relaciones Exteriores de Irán, Abbas Araghchi, afirma que el bloqueo y las sanciones son el precio a pagar por la soberanía del país.",
+      "title": "Iran’s FM: Blockade and sanctions are cost to pay for our sovereignty",
+      "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/6/irans-fm-blockade-and-sanctions-are-cost-to-pay-for-our-sovereignty?traffic_source=rss",
+      "why_it_matters": "Las sanciones y bloqueos afectan el comercio internacional y pueden influir en las relaciones económicas y políticas de la región."
+    },
+    {
+      "category": "politics",
+      "id": "40238924c752ff2bd7b9",
+      "priority": 70,
+      "published_at": "2026-12-06T15:39:18Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "El presidente ucraniano Volodymyr Zelenskyy asistió al desfile del Día del Ejército en Kiev.",
+      "title": "Zelenskyy attends Ukraine’s Army Day in Kyiv",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/zelenskyy-attends-ukraines-army-day-in-kyiv?traffic_source=rss",
+      "why_it_matters": "Refuerza la posición de Ucrania ante la guerra y su apoyo internacional."
+    },
+    {
+      "category": "security",
+      "id": "8c10f64a4fcb13127d3d",
+      "priority": 70,
+      "published_at": "2026-12-06T14:03:59Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "El exembajador de EE. UU. en Yemen afirma que EE. UU. debe desempeñar un papel más activo en la crisis.",
+      "title": "Former envoy to Yemen says US should be more involved",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/former-envoy-to-yemen-says-us-should-be-more-involved?traffic_source=rss",
+      "why_it_matters": "La postura de EE. UU. influye en la estabilidad regional y en la política internacional."
+    },
+    {
+      "category": "politics",
+      "id": "d577c3d500525d975755",
+      "priority": 70,
+      "published_at": "2026-12-06T13:05:09Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "El primer ministro griego Mitsotakis afirma que Trump tenía razón al instar a Europa a asumir su propia seguridad.",
+      "title": "Greek PM: ‘Trump was right’ to tell Europe to pay for own security",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/greek-pm-trump-was-right-to-tell-europe-to-pay-for-own-security?traffic_source=rss",
+      "why_it_matters": "Refleja la postura de Grecia sobre la defensa europea y la relación con EE. UU."
     },
     {
       "category": "security",
@@ -3263,6 +3455,78 @@
       "title": "Temblor en Perú, hoy 19 de noviembre: magnitud y epicentro del sismo según IGP",
       "url": "https://rpp.pe/lima/desastres-naturales/temblor-en-peru-hoy-18-de-noviembre-magnitud-y-epicentro-del-sismo-segun-igp-live-3719",
       "why_it_matters": "Mantiene informada a la ciudadanía sobre la actividad sísmica reciente en el país."
+    },
+    {
+      "category": "environment",
+      "id": "e50191fd4f2078191635",
+      "priority": 60,
+      "published_at": "2026-12-06T17:34:40Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Numerosos bañistas acudieron a la playa Agua Dulce en Chorrillos debido al intenso calor, a pesar de estar izada la bandera de precaución y los riesgos recientes en el mar.",
+      "title": "Chorrillos: bañistas llegan a playa Agua Dulce ante intenso calor pese a bandera de precaución",
+      "url": "https://rpp.pe/videos/actualidad/chorrillos-banistas-llegan-a-playa-agua-dulce-ante-intenso-calor-pese-a-bandera-de-precaucion-noticia-1721541",
+      "why_it_matters": "Evidencia la necesidad de precaución ciudadana ante las altas temperaturas y las advertencias de seguridad en la costa."
+    },
+    {
+      "category": "security",
+      "id": "cbf93639f0a12f0d71c9",
+      "priority": 60,
+      "published_at": "2026-12-06T15:59:19Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Una oleada de ataques armados en el estado de Plateau, Nigeria, dejó al menos 80 muertos y cientos de heridos.",
+      "title": "Al menos 80 muertos y cientos de heridos deja en una oleada de ataques de individuos armados en Nigeria",
+      "url": "https://rpp.pe/mundo/africa/nigeria-ascienden-a-80-los-muertos-en-una-oleada-de-ataques-de-individuos-armados-en-el-centro-del-pais-noticia-1721528",
+      "why_it_matters": "Amnistía Internacional ha exigido una investigación independiente sobre esta grave masacre."
+    },
+    {
+      "category": "security",
+      "id": "486e6b6b1e058e5bd513",
+      "priority": 60,
+      "published_at": "2026-12-06T15:22:04Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Los australianos conmemoran a las víctimas de Bondi un año después del tiroteo masivo.",
+      "title": "Australians honour Bondi victims one year since mass shooting",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/australians-honour-bondi-victims-one-year-since-mass-shooting?traffic_source=rss",
+      "why_it_matters": "Conmemora la tragedia y destaca la necesidad de seguridad y prevención."
+    },
+    {
+      "category": "politics",
+      "id": "d875a97b45c13f872ed8",
+      "priority": 60,
+      "published_at": "2026-12-06T13:56:54Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Le Pen visita Roma para reunirse con Meloni antes de las elecciones en Francia e Italia.",
+      "title": "Le Pen to meet Meloni: Can Europe’s far right unite?",
+      "url": "https://www.aljazeera.com/news/2026/12/6/le-pen-to-meet-meloni-can-europes-far-right-unite?traffic_source=rss",
+      "why_it_matters": "La reunión puede afectar la dinámica política europea y las alianzas de derecha."
+    },
+    {
+      "category": "alert",
+      "id": "a9e8e154db0889b0354c",
+      "priority": 60,
+      "published_at": "2026-12-06T13:02:54Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Australia conmemora a las víctimas del tiroteo en Bondi, casi un año después.",
+      "title": "Australia remembers Bondi shooting victims, almost one year on",
+      "url": "https://www.aljazeera.com/news/2026/12/6/australia-remembers-bondi-shooting-victims-almost-one-year-on?traffic_source=rss",
+      "why_it_matters": "Conmemora la tragedia y alerta sobre el riesgo de ataques similares."
+    },
+    {
+      "category": "economy",
+      "id": "083f627054d382e32534",
+      "priority": 60,
+      "published_at": "2026-12-05T23:06:24Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Análisis gráfico del rápido ascenso de Nvidia hasta convertirse en una empresa valorada en billones de dólares.",
+      "title": "Los gráficos que muestran cómo Nvidia se convirtió en una máquina de hacer dinero valorada en billones de dólares",
+      "url": "https://www.bbc.com/mundo/articles/ckwy9w7z3yrqo?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Muestra el impacto y la transformación del mercado tecnológico global actual."
     },
     {
       "category": "politics",
@@ -4441,6 +4705,90 @@
       "why_it_matters": "Analiza las dinámicas de poder global entre las principales potencias mundiales."
     },
     {
+      "category": "politics",
+      "id": "d876bf8b93081bc02efc",
+      "priority": 50,
+      "published_at": "2026-12-06T17:20:36Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Berlín albergará una cumbre internacional en diciembre con varios países para buscar soluciones diplomáticas a las guerras de Irán y Ucrania.",
+      "title": "Berlín acogerá en diciembre una cumbre para poner fin a las guerras de Irán y Ucrania",
+      "url": "https://rpp.pe/mundo/europa/berlin-acogera-en-diciembre-una-cumbre-para-poner-fin-a-las-guerras-de-iran-y-ucrania-noticia-1721536",
+      "why_it_matters": "Involucra esfuerzos diplomáticos globales de alta relevancia para la geopolítica internacional."
+    },
+    {
+      "category": "other",
+      "id": "b6943e545f3633f99a6a",
+      "priority": 50,
+      "published_at": "2026-12-06T16:43:23Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "La Premier League publica la decisión completa de la comisión tras hallar al club culpable de 114 infracciones financieras.",
+      "title": "Commission says Manchester City officials misled inquiry into club finances",
+      "url": "https://www.aljazeera.com/sports/2026/12/6/commission-says-manchester-city-officials-misled-inquiry-into-club-finances?traffic_source=rss",
+      "why_it_matters": "Importancia de la transparencia financiera en el fútbol."
+    },
+    {
+      "category": "services",
+      "id": "d28c77539845404f4fd3",
+      "priority": 50,
+      "published_at": "2026-12-06T16:40:45Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "A solo 40 minutos en teleférico de Teherán, los esquiadores llegan a pistas casi a 4,000 metros sobre el nivel del mar.",
+      "title": "Iran’s ski resort where you can hit the slopes before work",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/irans-ski-resort-where-you-can-hit-the-slopes-before-work?traffic_source=rss",
+      "why_it_matters": "Interés turístico y de salud para los visitantes."
+    },
+    {
+      "category": "politics",
+      "id": "848b8286cfc694d5413d",
+      "priority": 50,
+      "published_at": "2026-12-06T16:35:09Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "El primer ministro y ministro de Relaciones Exteriores de Qatar afirmó que la alianza con EE. UU. no justifica los ataques iraníes.",
+      "title": "Qatar’s PM says partnership with US can’t justify Iranian attacks",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-partnership-with-us-cant-justify-iranian-attacks?traffic_source=rss",
+      "why_it_matters": "Impacto en las relaciones internacionales y la seguridad regional."
+    },
+    {
+      "category": "services",
+      "id": "dbf0f34b9d008e30035b",
+      "priority": 50,
+      "published_at": "2026-12-06T16:18:48Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Un pediatra del Instituto Nacional de Salud del Ni o advierte sobre las señales de alerta y prevenci n del golpe de calor en menores durante el verano.",
+      "title": "Golpe de calor en niños: ¿cuáles son las señales de alerta y cómo prevenirlo durante el verano? Pediatra responde",
+      "url": "https://rpp.pe/videos/actualidad/calor-extremo-en-peru-como-proteger-a-los-ninos-de-un-golpe-de-calor-esto-recomienda-un-pediatra-noticia-1721532",
+      "why_it_matters": "Brinda orientaci n vital para la salud y el bienestar de los ni os ante las altas temperaturas estacionales."
+    },
+    {
+      "category": "security",
+      "id": "0bdc871cf9b530e503b5",
+      "priority": 50,
+      "published_at": "2026-12-06T13:05:38Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Israel abatió a un quinto comandante de Hamás, evidenciando las complejidades del cese al fuego en Gaza.",
+      "title": "Israel kills fifth Hamas commander, highlighting Gaza’s ‘ceasefire trap’",
+      "url": "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone?traffic_source=rss",
+      "why_it_matters": "Es un acontecimiento geopolítico de alto impacto en el conflicto internacional actual."
+    },
+    {
+      "category": "security",
+      "id": "e6592c18541dfd6e5dad",
+      "priority": 50,
+      "published_at": "2026-12-05T20:44:07Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Nidal Hasan fue ejecutado por un pelotón de fusilamiento en Texas tras ser condenado por el ataque de 2009 en Fort Hood.",
+      "title": "Ejecutan a Nidal Hasan, el primer militar ajusticiado en EE.UU. con pelotón de fusilamiento desde la II Guerra Mundial",
+      "url": "https://www.bbc.com/mundo/articles/cmgrez1dkq4po?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Marca la primera ejecución militar con pelotón de fusilamiento en Estados Unidos desde la Segunda Guerra Mundial."
+    },
+    {
       "category": "security",
       "id": "42331309abd15b030302",
       "priority": 50,
@@ -4511,6 +4859,18 @@
       "title": "SENAMHI: Pronóstico del clima hoy sábado 05 de diciembre 2026",
       "url": "https://rpp.pe/peru/actualidad/senamhi-pronostico-del-clima-hoy-sabado-05-de-diciembre-2026-noticia-1721380",
       "why_it_matters": "Permite a la ciudadanía tomar precauciones ante las condiciones climáticas y niveles de radiación actuales."
+    },
+    {
+      "category": "politics",
+      "id": "868816aaf6b462a7f3c0",
+      "priority": 50,
+      "published_at": "2026-12-04T11:28:33Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Entrevista a Francesca Albanese, relatora de la ONU para los territorios palestinos ocupados, tras su paso por México.",
+      "title": "\"Yo no tengo nada contra nadie, más allá de querer que termine la matanza\": Francesca Albanese, relatora de la ONU para los territorios palestinos ocupados en entrevista con BBC Mundo",
+      "url": "https://www.bbc.com/mundo/articles/cm4gn4pqxx45o?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Ofrece perspectiva geopolítica sobre conflictos internacionales y la diplomacia en torno a derechos humanos."
     },
     {
       "category": "alert",
@@ -5473,6 +5833,18 @@
       "why_it_matters": "Muestra las tensiones sociales actuales en Europa que afectan a la comunidad de la región en el extranjero."
     },
     {
+      "category": "security",
+      "id": "a5d01d3010ac350b0f43",
+      "priority": 45,
+      "published_at": "2026-12-06T10:31:34Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Australia conmemora el primer aniversario del tiroteo masivo ocurrido en Bondi Beach durante la festividad de Hanukkah en 2025.",
+      "title": "Australia conmemora el primer aniversario del tiroteo masivo en Bondi Beach durante una celebración de Hanukkah",
+      "url": "https://www.bbc.com/mundo/articles/cm93rwrgn2eno?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Recuerda uno de los peores ataques armados en la historia reciente de Australia y su impacto en la seguridad y las comunidades."
+    },
+    {
       "category": "politics",
       "id": "1827e6d08375032a39de",
       "priority": 45,
@@ -5737,6 +6109,126 @@
       "why_it_matters": "Destaca el crecimiento financiero y el impacto global de la industria de la inteligencia artificial."
     },
     {
+      "category": "environment",
+      "id": "bc160cc63ed3a67d771d",
+      "priority": 40,
+      "published_at": "2026-12-06T18:48:24Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Inundaciones repentinas y deslizamientos de tierra afectaron nuevamente la provincia de Aceh en Indonesia, un año después de desastres similares en Sumatra.",
+      "title": "Flash floods tear through villages in Indonesia’s Aceh",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/flash-floods-tear-through-villages-in-indonesias-aceh?traffic_source=rss",
+      "why_it_matters": "Evidencia la vulnerabilidad continua de la región ante eventos climáticos extremos."
+    },
+    {
+      "category": "politics",
+      "id": "0371f825b4eb12b2c295",
+      "priority": 40,
+      "published_at": "2026-12-06T18:25:05Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Los partidos de derecha aumentan su porcentaje de votos en toda la Union Europea.",
+      "title": "Why are right-wing parties winning more votes in Europe?",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/6/why-are-right-wing-parties-winning-more-votes-in-europe?traffic_source=rss",
+      "why_it_matters": "Muestra un cambio importante en el panorama politico europeo con posibles repercusiones internacionales."
+    },
+    {
+      "category": "politics",
+      "id": "635c629c055267d17fb5",
+      "priority": 40,
+      "published_at": "2026-12-06T17:46:49Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Irán permitirá a las mujeres conducir motocicletas bajo la condición obligatoria de usar hiyab.",
+      "title": "Irán permitirá a las mujeres conducir motocicletas, solo si usan hiyab",
+      "url": "https://www.bbc.com/mundo/articles/c6x294ljjz57o?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Refleja los cambios normativos sobre los derechos y restricciones de las mujeres en dicho país."
+    },
+    {
+      "category": "other",
+      "id": "f3ea86d8283705f033c4",
+      "priority": 40,
+      "published_at": "2026-12-06T17:45:59Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "La Universidad San Martín goleó 4-1 a ADA Jaén y aseguró su ascenso a la Liga1 2027.",
+      "title": "¡La Muelita es de Primera! San Martín goleó 4-1 a ADA Jaén y disputará la Liga1 2027",
+      "url": "https://rpp.pe/futbol/segunda-division/san-martin-vs-ada-jaen-en-vivo-a-que-hora-juegan-y-donde-la-final-vuelta-de-la-liga-2-link-bicolor-youtube-gratis-partidos-de-hoy-noticia-1721462",
+      "why_it_matters": "Es de interés para los seguidores del fútbol peruano y el desarrollo de la segunda división."
+    },
+    {
+      "category": "other",
+      "id": "4179f3bc1673fb618133",
+      "priority": 40,
+      "published_at": "2026-12-06T17:15:05Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Se dio a conocer la programación de los partidos correspondientes a la fecha 8 de la Fase 1 de la Liga Peruana de Vóley, destacando el encuentro entre Alianza Lima y Universitario.",
+      "title": "Con el Alianza Lima vs Universitario: conoce la programación de la fecha 8 de la Fase 1 de la Liga Peruana de Vóley",
+      "url": "https://rpp.pe/voley/mas-voley/programacion-de-la-fecha-8-de-la-etapa-1-de-liga-peruana-de-voley-2026-2027-en-vivo-partidos-fechas-y-horarios-alianza-lima-vs-universitario-san-martin-regatas-lima-noticia-1720441",
+      "why_it_matters": "Mantiene informados a los seguidores del voleibol nacional sobre el calendario deportivo local."
+    },
+    {
+      "category": "other",
+      "id": "b44ca504a363fdb26400",
+      "priority": 40,
+      "published_at": "2026-12-06T15:50:29Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Artistas, instituciones y admiradores han comenzado a colaborar con el actor peruano Carlos Gassols tras un pedido de ayuda de su hija debido a la demencia que padece.",
+      "title": "Carlos Gassols recibe las primeras muestras de solidaridad tras pedido de ayuda de su hija [VIDEO]",
+      "url": "https://rpp.pe/famosos/farandula/carlos-gassols-recibe-las-primeras-muestras-de-solidaridad-tras-pedido-de-ayuda-de-su-hija-video-noticia-1721456",
+      "why_it_matters": "Muestra la solidaridad de la comunidad artística y el público hacia una figura reconocida del entretenimiento nacional que requiere apoyo."
+    },
+    {
+      "category": "security",
+      "id": "cb5e23bc8b0a7e5e1f50",
+      "priority": 40,
+      "published_at": "2026-12-06T13:08:52Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Líbano se encuentra en tensión mientras Hezbolá continúa con protestas consideradas existenciales.",
+      "title": "Lebanon on edge as Hezbollah continues ‘existential’ protests",
+      "url": "https://www.aljazeera.com/features/2026/12/6/existential-protests-continue-in-beirut-over-hezbollah-explosives-case?traffic_source=rss",
+      "why_it_matters": "Mantiene informados a los lectores sobre la estabilidad en Medio Oriente."
+    },
+    {
+      "category": "economy",
+      "id": "01cc1760c3f6900c1f49",
+      "priority": 40,
+      "published_at": "2026-12-06T10:55:27Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Lecciones financieras y de inversión a largo plazo de Warren Buffett tras acumular una gran fortuna.",
+      "title": "7 lecciones de Warren Buffett, el magnate que comenzó a invertir a los 11 años y se retiró con una fortuna de más de US$150 mil millones",
+      "url": "https://www.bbc.com/mundo/articles/ck879lwv4g08o?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Ofrece principios de gestión de riqueza aplicables para inversores y personas interesadas en las finanzas personales."
+    },
+    {
+      "category": "environment",
+      "id": "9b42beb30e26f5fab5f7",
+      "priority": 40,
+      "published_at": "2026-12-06T09:00:45Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "SENAMHI presenta el pronóstico del clima para Lima y diversas ciudades del Perú, incluyendo temperatura y radiación UV.",
+      "title": "SENAMHI: Pronóstico del clima hoy domingo 06 de diciembre 2026",
+      "url": "https://rpp.pe/peru/actualidad/senamhi-pronostico-del-clima-hoy-domingo-06-de-diciembre-2026-noticia-1721504",
+      "why_it_matters": "Es útil para la planificación diaria de los ciudadanos y conocer las condiciones meteorológicas del país."
+    },
+    {
+      "category": "environment",
+      "id": "97d4f7a15b5debdbc3fa",
+      "priority": 40,
+      "published_at": "2026-12-06T04:17:25Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Un estudio basado en datos satelitales revela que ciudades en África como Lagos y Alejandría se están hundiendo a un ritmo mayor al estimado.",
+      "title": "Los datos satelitales que muestran la rapidez con la que se están hundiendo algunas ciudades de África",
+      "url": "https://www.bbc.com/mundo/articles/cwp9d84x93v0o?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Ilustra los riesgos globales del cambio climático y la subsidencia urbana en zonas costeras densamente pobladas."
+    },
+    {
       "category": "other",
       "id": "2753b193abf1de80c544",
       "priority": 40,
@@ -5831,6 +6323,18 @@
       "title": "Costs are high for Sudan’s voluntary food kitchens, but a lifeline for many",
       "url": "https://www.aljazeera.com/features/2026/12/5/costs-are-high-for-sudans-voluntary-food-kitchens-but-a-lifeline-for-many?traffic_source=rss",
       "why_it_matters": "Refleja la crisis alimentaria y el impacto de la disminución del apoyo humanitario en zonas de conflicto."
+    },
+    {
+      "category": "economy",
+      "id": "0f5e52ee3076f46e59f9",
+      "priority": 40,
+      "published_at": "2026-12-05T05:01:20Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "La proliferación de nuevos restaurantes de parrillada evidencia el auge de la clase consumidora en Corea del Norte.",
+      "title": "Qué hay detrás del auge de los restaurantes de carnes a la parrilla en Corea del Norte de los que se regodea el hermético régimen",
+      "url": "https://www.bbc.com/mundo/articles/c3pw4v8ql1eko?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Permite entender las dinámicas económicas internas de un régimen altamente hermético."
     },
     {
       "category": "security",
@@ -7910,6 +8414,18 @@
     },
     {
       "category": "politics",
+      "id": "8948fbf4d99db653eb57",
+      "priority": 35,
+      "published_at": "2026-12-06T16:49:47Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "El senador estadounidense Chuck Schumer anuncia que se retirara tras las elecciones de 2028.",
+      "title": "US Senator Chuck Schumer announces his retirement after 2028 election",
+      "url": "https://www.aljazeera.com/news/2026/12/6/us-senator-chuck-schumer-announces-his-retirement-in-2029?traffic_source=rss",
+      "why_it_matters": "Representa el fin de una prolongada carrera en el liderazgo del Partido Democrata en Estados Unidos."
+    },
+    {
+      "category": "politics",
       "id": "f8ee8e2ec807de788178",
       "priority": 35,
       "published_at": "2026-12-05T12:13:19Z",
@@ -8039,6 +8555,114 @@
       "title": "‘Expel invaders’: The dangerous promises of Spain’s far-right Vox party",
       "url": "https://www.aljazeera.com/news/2026/11/20/what-is-vox-and-how-did-spains-far-right-party-rise-to-prominence?traffic_source=rss",
       "why_it_matters": "Refleja el auge de los movimientos de extrema derecha y su discurso sobre inmigración en la política europea actual."
+    },
+    {
+      "category": "economy",
+      "id": "3dd98dbe9d5c636129cd",
+      "priority": 30,
+      "published_at": "2026-12-06T18:11:34Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Un fallo de la Premier League señala que directivos del Manchester City ocultaron irregularidades financieras y financiación encubierta.",
+      "title": "La Premier señala al Manchester City: fallo acusa a directivos del club de ocultar irregularidades financieras",
+      "url": "https://rpp.pe/futbol/futbol-mundial/manchester-city-fallo-acusa-a-directivos-del-club-de-ocultar-irregularidades-financieras-entre-2009-y-2018-noticia-1721542",
+      "why_it_matters": "Muestra la regulación financiera y los controles estrictos en el fútbol europeo de élite, de interés para seguidores del deporte global."
+    },
+    {
+      "category": "other",
+      "id": "c633458fd0e45a2b1083",
+      "priority": 30,
+      "published_at": "2026-12-06T18:00:11Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Iran comienza a otorgar licencias de conducir de motocicletas para mujeres bajo la condicion del uso del hiyab.",
+      "title": "Iran grants women motorcycle licences, requires hijab",
+      "url": "https://www.aljazeera.com/news/2026/12/6/iran-grants-women-motorcycle-licences-requires-hijab?traffic_source=rss",
+      "why_it_matters": "Refleja modificaciones en las normativas locales sobre los derechos de las mujeres en dicho pais."
+    },
+    {
+      "category": "other",
+      "id": "2b97047ea16ed83e3dbc",
+      "priority": 30,
+      "published_at": "2026-12-06T17:27:12Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El director técnico de Alianza Lima valoró el triunfo por 3-0 ante Universitario en la Liga Peruana de Vóley.",
+      "title": "\"Merecíamos un triunfo así\": DT de Alianza y su valoración por la victoria ante la 'U' en la Liga Peruana de Vóley",
+      "url": "https://rpp.pe/multideportes/mas-deportes/alianza-lima-en-liga-peruana-de-voley-mereciamos-un-triunfo-asi-dijo-tecnico-alejandro-schneider-tras-3-0-ante-universitario-noticia-1721535",
+      "why_it_matters": "Es de interés para los seguidores del voleibol nacional y la actualidad deportiva local."
+    },
+    {
+      "category": "other",
+      "id": "bc14a5651075694d06d0",
+      "priority": 30,
+      "published_at": "2026-12-06T17:14:44Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Falleció a los 48 años la actriz Marlyne Barrett, conocida por su papel en la serie 'Chicago Med', tras una breve enfermedad.",
+      "title": "Muere Marlyne Barrett, actriz de 'Chicago Med', a los 48 años",
+      "url": "https://rpp.pe/famosos/celebridades/muere-marlyne-barrett-actriz-de-chicago-med-a-los-48-anos-noticia-1721530",
+      "why_it_matters": "Es una noticia de interés cultural y de entretenimiento internacional para los seguidores de la serie."
+    },
+    {
+      "category": "other",
+      "id": "1615ced03d45688888be",
+      "priority": 30,
+      "published_at": "2026-12-06T16:30:25Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Panam  present  su lista de convocados para enfrentar en un partido amistoso a la Selecci n Peruana en la ciudad de Cusco.",
+      "title": "Los elegidos: Panamá presentó su lista de convocados para el amistoso contra Perú en Cusco",
+      "url": "https://rpp.pe/futbol/futbol-mundial/peru-vs-panama-amistoso-canaleros-dieron-lista-de-convocados-por-partido-2026-en-cusco-noticia-1721527",
+      "why_it_matters": "Es de inter s deportivo para los seguidores del f tbol peruano y la selecci n nacional."
+    },
+    {
+      "category": "other",
+      "id": "a2d242c4c4d2b58fdaf7",
+      "priority": 30,
+      "published_at": "2026-12-06T15:48:35Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "La película 'La Odisea' de Christopher Nolan lidera las nominaciones a los Critics Choice Awards 2027 logrando un récord histórico.",
+      "title": "'La Odisea' lidera las nominaciones a los Critics Choice Awards 2027: conoce la lista completa",
+      "url": "https://rpp.pe/cine/internacional/critics-choice-awards-2027-conoce-la-lista-de-todos-los-nominados-noticia-1721300",
+      "why_it_matters": "Destaca los hitos y producciones más relevantes de la industria cinematográfica internacional actual."
+    },
+    {
+      "category": "other",
+      "id": "b39e1d60e152df6c70d1",
+      "priority": 30,
+      "published_at": "2026-12-06T15:35:10Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El actor Nicolás Galindo habla sobre su trabajo junto a Alberto Ísola en la obra 'La mujer de Negro' y el éxito de la película 'La tribu'.",
+      "title": "Nicolás Galindo: Alberto Ísola, 'La mujer de Negro' y \"uno de los más grandes retos actorales de su vida\" [ENTREVISTA]",
+      "url": "https://rpp.pe/cultura/teatro/nicolas-galindo-alberto-isola-la-mujer-de-negro-y-uno-de-los-mas-grandes-retos-actorales-de-su-vida-entrevista-noticia-1721155",
+      "why_it_matters": "Ofrece una perspectiva sobre el desarrollo y la recepción del teatro y cine peruano."
+    },
+    {
+      "category": "other",
+      "id": "a9abab8cec1ddd2f5886",
+      "priority": 30,
+      "published_at": "2026-12-06T15:29:18Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El futbolista Pedri se pierde el partido del Barcelona ante el Manchester City debido a una lesión.",
+      "title": "Una baja más en el Barcelona: Pedri se pierde el partido ante Manchester City por lesión",
+      "url": "https://rpp.pe/futbol/champions-league/barcelona-vs-manchester-city-pedri-tambien-es-baja-para-partido-por-fase-liga-champions-league-2026-noticia-1721523",
+      "why_it_matters": "Informa sobre la actualidad deportiva internacional de interés para los seguidores del fútbol en el país."
+    },
+    {
+      "category": "other",
+      "id": "8f47d39cb5bf04adf778",
+      "priority": 30,
+      "published_at": "2026-12-06T15:12:35Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El actor peruano Diego Pérez reflexiona sobre las dificultades del teatro independiente y su participación en cine.",
+      "title": "Diego Pérez: 'Sueño', el teatro independiente y la vulnerabilidad que llevó al cine con 'La tribu' [ENTREVISTA]",
+      "url": "https://rpp.pe/cultura/teatro/diego-perez-sueno-el-teatro-independiente-y-la-vulnerabilidad-que-llevo-al-cine-con-la-tribu-entrevista-noticia-1721149",
+      "why_it_matters": "Destaca la situación del arte y la cultura independiente en el contexto local."
     },
     {
       "category": "other",
@@ -9445,6 +10069,42 @@
       "why_it_matters": "Destaca el avance de la exploración espacial y la durabilidad de la tecnología humana."
     },
     {
+      "category": "other",
+      "id": "ab19645a41706abc4353",
+      "priority": 25,
+      "published_at": "2026-12-06T17:20:04Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "El Athletic Bilbao empató jugando como local ante el Real Madrid en un partido correspondiente a LaLiga EA Sports de España.",
+      "title": "LaLiga EA Sports: Athletic Bilbao logró sacar el empate de local frente a Real Madrid",
+      "url": "https://rpp.pe/futbol/ligas-internacionales/laliga-ea-sports-real-madrid-se-enfrentara-a-athletic-bilbao-por-la-fecha-15-noticia-1721386",
+      "why_it_matters": "Informa sobre los resultados del fútbol internacional de primera división."
+    },
+    {
+      "category": "economy",
+      "id": "ec8dade632ff8820ad81",
+      "priority": 25,
+      "published_at": "2026-12-06T16:04:06Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "El destino turístico de Tulum en México enfrenta una fuerte crisis y busca renovarse tras el desplome de visitantes.",
+      "title": "\"Del eco-turismo al ego-turismo\": el desplome de visitantes en Tulum y cómo este paraíso mexicano busca renovarse en plena crisis",
+      "url": "https://www.bbc.com/mundo/articles/cj5y1xkyny3vo?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Muestra los desafíos económicos y de sostenibilidad en el sector turístico internacional."
+    },
+    {
+      "category": "other",
+      "id": "39a0488c72a83c3bb411",
+      "priority": 25,
+      "published_at": "2026-12-06T15:49:28Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Emma Watson y Macaulay Culkin rindieron homenaje al director y productor estadounidense Chris Columbus tras recibir su estrella en el Paseo de la Fama de Hollywood.",
+      "title": "Emma Watson y Macaulay Culkin rinden homenaje a Chris Columbus, director de 'Harry Potter' y 'Mi Pobre Angelito'",
+      "url": "https://rpp.pe/famosos/celebridades/emma-watson-y-macaulay-culkin-rinden-homenajea-chris-columbus-director-de-harry-potter-y-mi-pobre-angelito-noticia-1721170",
+      "why_it_matters": "Es de interés para los seguidores del cine internacional y de las películas dirigidas por Columbus como 'Harry Potter'."
+    },
+    {
       "category": "politics",
       "id": "f68e4c84eb2430eccde6",
       "priority": 25,
@@ -9566,6 +10226,30 @@
     },
     {
       "category": "other",
+      "id": "add89cb971f203411c27",
+      "priority": 20,
+      "published_at": "2026-12-06T17:25:24Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "El Real Madrid empató 1-1 contra el Athletic Club en San Mamés por LaLiga, con una expulsión de Aurélien Tchouaméni.",
+      "title": "Real Madrid se aleja de la punta: empató 1-1 con Athletic Club en San Mamés por la fecha 15 de LaLiga",
+      "url": "https://rpp.pe/futbol/futbol-mundial/real-madrid-vs-athletic-en-vivo-a-que-hora-y-donde-ver-en-directo-fecha-15-de-laliga-2026-via-directv-dgo-partidos-de-hoy-noticia-1721469",
+      "why_it_matters": "Informa sobre los resultados del fútbol internacional de interés deportivo general."
+    },
+    {
+      "category": "other",
+      "id": "32d8a88930917c248309",
+      "priority": 20,
+      "published_at": "2026-12-06T15:44:07Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Sylvester Stallone recibirá el máximo galardón honorífico en los Globos de Oro 2027 por su destacada trayectoria cinematográfica.",
+      "title": "Sylvester Stallone recibirá el máximo galardón honorífico en los Globos de Oro 2027",
+      "url": "https://rpp.pe/famosos/celebridades/globos-de-oro-2027-sylvester-stallone-sera-reconocido-por-su-trayectoria-en-el-cine-noticia-1721363",
+      "why_it_matters": "Es un reconocimiento importante en la industria del entretenimiento internacional."
+    },
+    {
+      "category": "other",
       "id": "79494efd9b415168edcf",
       "priority": 20,
       "published_at": "2026-12-05T18:45:08Z",
@@ -9623,6 +10307,18 @@
       "title": "Gol de la ilusión: Gustavo Martins de Gremio anotó ante Mirassol para evitar el descenso [VIDEO]",
       "url": "https://rpp.pe/futbol/peruanos-en-el-mundo/ver-gol-gremio-vs-mirassol-gustavo-martins-anoto-el-gol-de-la-ilusion-para-evitar-el-descenso-noticia-1721000",
       "why_it_matters": "Es de interés deportivo internacional, aunque menor para la audiencia general de Perú."
+    },
+    {
+      "category": "other",
+      "id": "b5ff45ad893a4fbd3527",
+      "priority": 20,
+      "published_at": "2026-12-02T12:09:46Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Un repaso a diez de los mayores fracasos cinematográficos del año 2026, incluyendo producciones de gran presupuesto que no cumplieron las expectativas de taquilla.",
+      "title": "De \"Digger\" a \"Supergirl\": 10 de los mayores fracasos cinematográficos de 2026",
+      "url": "https://www.bbc.com/mundo/articles/crx205p4ed5vo?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Ofrece una perspectiva sobre las tendencias y tropiezos de la industria del cine global en 2026."
     },
     {
       "category": "other",
@@ -10250,6 +10946,18 @@
     },
     {
       "category": "other",
+      "id": "ca6d346bddf7f52cb052",
+      "priority": 15,
+      "published_at": "2026-12-06T18:38:57Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "El Arsenal empató 1-1 contra el Tottenham gracias a un gol de cabeza de Gabriel, tras un tanto inicial de Mohammed Kudus.",
+      "title": "Gabriel salvages point at Tottenham as Arsenal stumble again in title race",
+      "url": "https://www.aljazeera.com/sports/2026/12/6/gabriel-salvages-point-at-tottenham-as-arsenal-stumble-again-in-title-race?traffic_source=rss",
+      "why_it_matters": "Muestra el desarrollo actual de la competición de fútbol en la Premier League."
+    },
+    {
+      "category": "other",
       "id": "b9b9027fa135f3146801",
       "priority": 15,
       "published_at": "2026-11-29T18:35:03Z",
@@ -10597,7 +11305,7 @@
       "why_it_matters": "Ofrece una perspectiva humana sobre condiciones médicas poco habladas y la salud mental."
     }
   ],
-  "generated_at": "2026-12-05T19:01:07.738442Z",
+  "generated_at": "2026-12-06T18:58:32.953649Z",
   "schema_version": 1,
   "source_failures": []
 }
