@@ -25,6 +25,18 @@
       "why_it_matters": "Mantiene informada a la población sobre eventos sísmicos recientes y zonas afectadas."
     },
     {
+      "category": "security",
+      "id": "7f1cc0ab7cc29f1efe2a",
+      "priority": 90,
+      "published_at": "2026-12-08T19:30:18Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Una madre de familia que trabajaba como costurera en Gamarra fue asesinada a pocos metros de su vivienda en San Juan de Miraflores, dejando a dos menores en la orfandad.",
+      "title": "SJM: madre de familia fue asesinada a pocos metros de su casa",
+      "url": "https://rpp.pe/lima/policiales/sjm-madre-de-familia-fue-asesinada-a-pocos-metros-de-su-casa-noticia-1721850",
+      "why_it_matters": "Evidencia la grave problemática de inseguridad ciudadana y delincuencia que afecta a la capital."
+    },
+    {
       "category": "economy",
       "id": "953224f995ba6b90d0e7",
       "priority": 90,
@@ -179,6 +191,54 @@
       "title": "Corte de agua en Lima hoy 20 de noviembre: Distritos y horarios afectados",
       "url": "https://rpp.pe/lima/obras/corte-de-agua-en-lima-hoy-20-de-noviembre-distritos-y-horarios-afectados-noticia-1718717",
       "why_it_matters": "Es fundamental para que los ciudadanos de las zonas afectadas tomen precauciones y almacenen agua."
+    },
+    {
+      "category": "alert",
+      "id": "fdc2e1465b65dc709e5e",
+      "priority": 85,
+      "published_at": "2026-12-08T19:45:55Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Pasajeros varados se enfrentaron a mineros artesanales que bloquean la vía Interoceánica en Lucanas, exigiendo la ampliación del Reinfo y la salida del ministro de Energía y Minas.",
+      "title": "Lucanas: pasajeros varados se enfrentan a mineros artesanales que bloquean la vía Interoceánica [VIDEO]",
+      "url": "https://rpp.pe/peru/ayacucho/lucanas-pasajeros-varados-se-enfrentan-a-mineros-artesanales-que-bloquean-la-via-interoceanica-video-noticia-1721854",
+      "why_it_matters": "Afecta el libre tránsito, la seguridad vial y refleja la conflictividad social vinculada a la minería informal en el país."
+    },
+    {
+      "category": "politics",
+      "id": "3dd5b7f7d54e7ae75d8f",
+      "priority": 85,
+      "published_at": "2026-12-08T19:14:02Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "La Cámara de Diputados remitió el dictamen de la Ley Mapea al Senado para evaluar medidas sobre el plazo del Reinfo.",
+      "title": "La Cámara de Diputados remitió el dictamen de la Ley Mapea al Senado",
+      "url": "https://rpp.pe/politica/congreso/camara-de-diputados-remitio-el-dictamen-de-la-ley-mapea-al-senado-noticia-1721848",
+      "why_it_matters": "Afecta directamente la formalización minera y el orden interno del país ante el inminente cierre de la legislatura."
+    },
+    {
+      "category": "security",
+      "id": "74868cf7b368f5996bf3",
+      "priority": 85,
+      "published_at": "2026-12-08T14:19:33Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Una investigación de la BBC demostró que varios chatbots de inteligencia artificial explicaron cómo construir y detonar una bomba.",
+      "title": "Investigación de la BBC cuestiona la seguridad de la IA: chatbots explican cómo construir y detonar una bomba",
+      "url": "https://www.bbc.com/mundo/articles/c6n0lpd5v507o?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Expone fallas críticas de seguridad en sistemas de IA que podrían ser explotadas para crear riesgos graves."
+    },
+    {
+      "category": "economy",
+      "id": "b235bd804978405b8c72",
+      "priority": 85,
+      "published_at": "2026-12-08T11:05:39Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El tipo de cambio del dólar en el Perú se sitúa en S/ 3.47 de acuerdo con el Banco Central de Reserva del Perú.",
+      "title": "Precio del dólar Perú y tipo de cambio hoy 08 de diciembre del 2026",
+      "url": "https://rpp.pe/economia/economia/precio-del-dolar-peru-y-tipo-de-cambio-hoy-08-de-diciembre-del-2026-noticia-1721777",
+      "why_it_matters": "El valor del dólar impacta directamente en la economía nacional, precios locales y transacciones financieras."
     },
     {
       "category": "environment",
@@ -1609,6 +1669,18 @@
       "why_it_matters": "Es fundamental para que los afectados tomen precauciones y almacenen agua adecuadamente."
     },
     {
+      "category": "security",
+      "id": "9ef9294021dff832015a",
+      "priority": 75,
+      "published_at": "2026-12-08T10:40:42Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "EE.UU., China, Rusia, India y otros países desarrollan sistemas y pruebas de contramedidas espaciales antisatélite.",
+      "title": "Qué consecuencias puede tener para la humanidad la carrera armamentística que se está desarrollando en el espacio",
+      "url": "https://www.bbc.com/mundo/articles/cqm2j57pgv1no?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Incrementa la tensión geopolítica y el riesgo de proliferación de desechos espaciales peligrosos para la humanidad."
+    },
+    {
       "category": "economy",
       "id": "f4fa481e09fe60dc8c3e",
       "priority": 75,
@@ -2459,6 +2531,30 @@
       "title": "México, EE.UU. y Bolivia pierden su estatus de países libres de sarampión tras registrar miles de casos y decenas de muertes",
       "url": "https://www.bbc.com/mundo/articles/cq2e8xemzgpro?at_medium=RSS&at_campaign=rss",
       "why_it_matters": "Advierte sobre el resurgimiento de enfermedades prevenibles en la región americana, lo que podría representar un riesgo sanitario general."
+    },
+    {
+      "category": "security",
+      "id": "ed683e43a8abf6a68768",
+      "priority": 70,
+      "published_at": "2026-12-08T20:27:47Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El Comando Unificado recuperó más de 200 celulares de dudosa procedencia durante una intervención en la zona de Las Malvinas.",
+      "title": "Golpe al mercado negro: Comando Unificado recupera más de 200 celulares en Las Malvinas [VIDEO]",
+      "url": "https://rpp.pe/videos/la-rotativa-del-aire/golpe-al-mercado-negro-comando-unificado-recupera-mas-de-200-celulares-en-las-malvinas-noticia-1721858",
+      "why_it_matters": "Afecta directamente a la seguridad ciudadana y al combate contra el mercado negro de celulares robados en el país."
+    },
+    {
+      "category": "security",
+      "id": "c14bdbfa9b04e388fe13",
+      "priority": 70,
+      "published_at": "2026-12-08T19:20:20Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Nuevas leyes estipulan que relaciones con menores de 16 años serán consideradas violación independientemente del consentimiento a partir de marzo.",
+      "title": "¿Cómo pudo el hombre acusado de violarme alegar que consentí mantener relaciones sexuales si yo tenía 14 años?",
+      "url": "https://www.bbc.com/mundo/articles/cxe89pv46rr2o?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Modifica los estándares legales sobre el consentimiento y la protección de menores frente abusos."
     },
     {
       "category": "politics",
@@ -3577,6 +3673,18 @@
       "why_it_matters": "Define el reordenamiento geopolítico global y las relaciones de poder entre las principales superpotencias."
     },
     {
+      "category": "environment",
+      "id": "8755edfd2c41e65ec09b",
+      "priority": 65,
+      "published_at": "2026-12-08T18:45:40Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Investigadores en Brasil descubrieron el bosque tropical submarino más grande del mundo frente a sus costas.",
+      "title": "El extraordinario descubrimiento del bosque tropical submarino más grande del mundo frente a las costas de Brasil",
+      "url": "https://www.bbc.com/mundo/watch/cm3eg2v45nx8o?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Este ecosistema ayuda a mitigar el aumento global de la temperatura del planeta."
+    },
+    {
       "category": "politics",
       "id": "1bdf99fa4d2e7f1b15ec",
       "priority": 65,
@@ -3755,6 +3863,90 @@
       "title": "Temblor en Perú, hoy 19 de noviembre: magnitud y epicentro del sismo según IGP",
       "url": "https://rpp.pe/lima/desastres-naturales/temblor-en-peru-hoy-18-de-noviembre-magnitud-y-epicentro-del-sismo-segun-igp-live-3719",
       "why_it_matters": "Mantiene informada a la ciudadanía sobre la actividad sísmica reciente en el país."
+    },
+    {
+      "category": "environment",
+      "id": "064d925088184e7ad418",
+      "priority": 60,
+      "published_at": "2026-12-08T21:00:29Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Se restringe el ingreso a los nevados de la Cordillera Blanca en \u0013ncash para actividades de montaña desde el 14 de diciembre de 2026 hasta el 31 de marzo de 2027.",
+      "title": "Áncash: restringen ingreso a nevados de la Cordillera Blanca para actividades de montaña",
+      "url": "https://rpp.pe/peru/ancash/ancash-restringen-ingreso-a-nevados-de-la-cordillera-blanca-para-actividades-de-montana-noticia-1721865",
+      "why_it_matters": "Afecta al turismo de montaña y a la seguridad de los visitantes en la regi\u0011n."
+    },
+    {
+      "category": "other",
+      "id": "1016f7f6a7cdb936f5c5",
+      "priority": 60,
+      "published_at": "2026-12-08T20:59:35Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Se disputa la primera final de la Liga1 entre Universitario y Alianza Lima para definir al nuevo campeón del fútbol peruano.",
+      "title": "¿Hay diferencia de goles en la final? Esto es lo que dice el reglamento de la Liga1",
+      "url": "https://rpp.pe/futbol/descentralizado/universitario-vs-alianza-lima-hay-diferencia-de-goles-en-la-final-esto-es-lo-que-dice-el-reglamento-de-la-liga1-noticia-1721859",
+      "why_it_matters": "Es de interés para los seguidores del fútbol nacional al tratarse del partido definitivo por el título peruano."
+    },
+    {
+      "category": "other",
+      "id": "8da62c802fa3ab3a5114",
+      "priority": 60,
+      "published_at": "2026-12-08T19:10:41Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "La selección peruana dirigida por Mano Menezes se enfrenta a Panamá en un partido amistoso internacional.",
+      "title": "Perú vs. Panamá en vivo: cómo ver el amistoso internacional en el Inca Garcilaso de la Vega",
+      "url": "https://rpp.pe/futbol/seleccion-peruana/peru-vs-panama-en-vivo-america-como-ver-desde-el-celular-amistoso-internacional-2026-partidos-de-hoy-noticia-1721843",
+      "why_it_matters": "Importante para los aficionados al fútbol y el seguimiento de la selección nacional."
+    },
+    {
+      "category": "politics",
+      "id": "f1b1a368102adfb7d997",
+      "priority": 60,
+      "published_at": "2026-12-08T18:21:33Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "El partido ultraderechista AfD asume el poder en un estado alemán por primera vez desde la Segunda Guerra Mundial.",
+      "title": "Germany’s far-right AfD takes power in a state, a first since WWII",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/germanys-far-right-afd-takes-power-in-a-state-a-first-since-wwii?traffic_source=rss",
+      "why_it_matters": "Marca un hito histórico y político significativo en la política europea actual."
+    },
+    {
+      "category": "other",
+      "id": "2d66c6f3119aa347541f",
+      "priority": 60,
+      "published_at": "2026-12-08T14:10:29Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Universitario y Alianza Lima se enfrentan en el Estadio Monumental por la final de ida de la Liga1 2026.",
+      "title": "Universitario vs Alianza Lima EN DIRECTO: sigue el Clásico en el Monumental por la final ida de la Liga1 2026",
+      "url": "https://rpp.pe/futbol/descentralizado/universitario-vs-alianza-lima-en-vivo-ver-transmision-en-directo-hoy-l1-max-en-estadio-monumental-minuto-a-minuto-por-final-ida-liga1-2026-live-3750",
+      "why_it_matters": "Es el partido de fútbol más importante del torneo local, de gran interés para la afición peruana."
+    },
+    {
+      "category": "politics",
+      "id": "58de54cc8043c82fbbad",
+      "priority": 60,
+      "published_at": "2026-12-08T12:51:34Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "La extrema derecha gobernará por primera vez un estado en Alemania desde la Segunda Guerra Mundial, tras la elección de Ulrich Siegmund como primer ministro en Sajonia-Anhalt.",
+      "title": "La extrema derecha gobernará en un estado de Alemania por primera vez desde el fin de la Segunda Guerra Mundial",
+      "url": "https://www.bbc.com/mundo/articles/cm4gn07gwwpzo?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Marca un hito político histórico en Europa y el ascenso institucional de partidos de extrema derecha."
+    },
+    {
+      "category": "environment",
+      "id": "7bfc9dec411f0f1fa3f7",
+      "priority": 60,
+      "published_at": "2026-12-08T09:00:45Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El SENAMHI presenta el pronóstico oficial del clima para Lima y diversas ciudades del Perú, incluyendo temperatura y radiación UV.",
+      "title": "SENAMHI: Pronóstico del clima hoy martes 08 de diciembre 2026",
+      "url": "https://rpp.pe/peru/actualidad/senamhi-pronostico-del-clima-hoy-martes-08-de-diciembre-2026-noticia-1721768",
+      "why_it_matters": "Permite a la ciudadanía planificar sus actividades diarias con base en las condiciones meteorológicas actualizadas."
     },
     {
       "category": "politics",
@@ -5005,6 +5197,18 @@
       "why_it_matters": "Ilustra las tragedias humanas y las dificultades de identificación tras desastres naturales graves en la región."
     },
     {
+      "category": "security",
+      "id": "8ed32173ffaa36b06866",
+      "priority": 55,
+      "published_at": "2026-12-08T04:51:40Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Exgenerales israelíes actúan como voluntarios para proteger a palestinos de Cisjordania frente a los ataques de colonos durante la cosecha de aceitunas.",
+      "title": "\"El gobierno está apoyando el terrorismo judío\": los exgenerales israelíes que protegen a los palestinos en Cisjordania de los ataques de colonos",
+      "url": "https://www.bbc.com/mundo/articles/cxzd9gpg204qo?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Evidencia las tensiones internas y la protección civil en medio del incremento de la violencia en la región."
+    },
+    {
       "category": "politics",
       "id": "1d99eb481fff41dfe61d",
       "priority": 55,
@@ -5087,6 +5291,54 @@
       "title": "Por qué Putin es el ganador de la histórica reunión con Trump y Xi",
       "url": "https://www.bbc.com/mundo/articles/cwlymkv5n9vvo?at_medium=RSS&at_campaign=rss",
       "why_it_matters": "Analiza las dinámicas de poder global entre las principales potencias mundiales."
+    },
+    {
+      "category": "environment",
+      "id": "3bbb9f75c361daade019",
+      "priority": 50,
+      "published_at": "2026-12-08T21:08:07Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Vecinos reportan contaminación ambiental tras la quema de basura acumulada en la avenida El Sol, en Chorrillos.",
+      "title": "Chorrillos: reportan contaminación tras quema de cúmulos de basura en la avenida El Sol",
+      "url": "https://rpp.pe/rotafono/servicios-publicos/chorrillos-reportan-contaminacion-tras-quema-de-cumulos-de-basura-en-la-avenida-el-sol-noticia-1721863",
+      "why_it_matters": "Evidencia problemas graves de gestión de residuos y riesgos para la salud pública en Lima."
+    },
+    {
+      "category": "economy",
+      "id": "0a6332cf55a9818618e7",
+      "priority": 50,
+      "published_at": "2026-12-08T18:20:45Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "El Departamento de Justicia de EE. UU. acusa a empresarios de desviar chips de inteligencia artificial de Nvidia hacia China eludiendo controles de exportaci3n.",
+      "title": "US government accuses executive of diverting Nvidia AI chips to China",
+      "url": "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china?traffic_source=rss",
+      "why_it_matters": "Afecta el comercio global de tecnolog3a y la seguridad geopol3tica entre potencias."
+    },
+    {
+      "category": "alert",
+      "id": "9b06b72ce9fab1e07891",
+      "priority": 50,
+      "published_at": "2026-12-08T16:53:12Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "La OMS advierte que el brote de Ébola en la República Democrática del Congo podría empeorar debido a los combates.",
+      "title": "Ebola outbreak set to worsen in DRC amid ongoing clashes, WHO warns",
+      "url": "https://www.aljazeera.com/news/2026/12/8/ebola-outbreak-set-to-worsen-in-drc-amid-ongoing-clashes-who-warns?traffic_source=rss",
+      "why_it_matters": "Muestra el impacto crítico de los conflictos armados en las crisis de salud pública internacionales."
+    },
+    {
+      "category": "environment",
+      "id": "4ae2f2e84a3a849c8c54",
+      "priority": 50,
+      "published_at": "2026-12-08T16:08:45Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "El presidente de Francia, Emmanuel Macron, anunció la construcción de hasta 20 nuevos reactores nucleares como parte de una expansión energética.",
+      "title": "France’s Macron announces major nuclear energy expansion",
+      "url": "https://www.aljazeera.com/news/2026/12/8/frances-macron-announces-major-nuclear-energy-expansion?traffic_source=rss",
+      "why_it_matters": "Muestra las estrategias a gran escala de las potencias mundiales en la transición hacia nuevas fuentes de energía."
     },
     {
       "category": "other",
@@ -6314,6 +6566,66 @@
     },
     {
       "category": "politics",
+      "id": "492d61470916da68b865",
+      "priority": 45,
+      "published_at": "2026-12-08T21:10:21Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Perfil de Ulrich Siegmund, el primer político de extrema derecha en asumir el gobierno de un estado alemán desde 1945.",
+      "title": "Quién es Ulrich Siegmund, el primer político de extrema derecha en gobernar un estado alemán desde 1945",
+      "url": "https://www.bbc.com/mundo/articles/cmedqp2we1v4o?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Permite entender el trasfondo y el perfil del líder que encabeza este cambio político en Alemania."
+    },
+    {
+      "category": "environment",
+      "id": "d97eb2402ab8f6ccc2f2",
+      "priority": 45,
+      "published_at": "2026-12-08T21:09:23Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Francia invierte miles de millones en energía nuclear para reducir su dependencia de los combustibles fósiles en medio de la crisis energética.",
+      "title": "Why France is betting billions on nuclear power amid Europe’s energy crisis",
+      "url": "https://www.aljazeera.com/news/2026/12/8/why-france-is-betting-billions-on-nuclear-power-amid-europes-energy-crisis?traffic_source=rss",
+      "why_it_matters": "Muestra las estrategias energéticas a largo plazo de las potencias europeas frente a la crisis."
+    },
+    {
+      "category": "security",
+      "id": "6bcf93d2edccfb2b0e21",
+      "priority": 45,
+      "published_at": "2026-12-08T20:32:03Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Analistas cuestionan si Catar podrá continuar mediando tras el ataque de Irán a un buque de gas natural licuado catarí.",
+      "title": "Can Qatar still mediate after Iran’s attack on its LNG carrier?",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/can-qatar-still-mediate-after-irans-attack-on-its-lng-carrier?traffic_source=rss",
+      "why_it_matters": "Afecta la seguridad energética global y los esfuerzos de mediación diplomática en el Medio Oriente."
+    },
+    {
+      "category": "economy",
+      "id": "6d8b6d1cfdd3c0ad2c98",
+      "priority": 45,
+      "published_at": "2026-12-08T19:51:10Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "El alcalde de Nueva York, Zohran Mamdani, propuso aumentar los impuestos a millonarios y empresas para financiar programas públicos.",
+      "title": "NYC Mayor Zohran Mamdani unveils bold tax plan to fund public programmes",
+      "url": "https://www.aljazeera.com/economy/2026/12/8/nyc-mayor-zohran-mamdani-unveils-bold-tax-plan-to-fund-public-programmes?traffic_source=rss",
+      "why_it_matters": "Ilumina tendencias de políticas fiscales progresistas en grandes ciudades globales que pueden influir en el debate económico internacional."
+    },
+    {
+      "category": "security",
+      "id": "49633a5585d4ab48560a",
+      "priority": 45,
+      "published_at": "2026-12-08T17:06:10Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "China y Rusia acordaron estrechar lazos de seguridad en conversaciones en Pekín, oponiéndose al rearme de Japón.",
+      "title": "China and Russia pledge closer security ties at Beijing talks",
+      "url": "https://www.aljazeera.com/news/2026/12/8/china-and-russia-pledge-closer-security-ties-at-beijing-talks?traffic_source=rss",
+      "why_it_matters": "Afecta la geopolítica global y las relaciones diplomáticas entre potencias."
+    },
+    {
+      "category": "politics",
       "id": "ef12bfb5aa4985a96381",
       "priority": 45,
       "published_at": "2026-12-07T21:54:10Z",
@@ -6599,6 +6911,198 @@
       "title": "Quiénes son los 7 fundadores de Anthropic que están a punto de convertirse en multimillonarios",
       "url": "https://www.bbc.com/mundo/articles/cm98x39221yro?at_medium=RSS&at_campaign=rss",
       "why_it_matters": "Destaca el crecimiento financiero y el impacto global de la industria de la inteligencia artificial."
+    },
+    {
+      "category": "other",
+      "id": "d06e9b8957eb6e7d268c",
+      "priority": 40,
+      "published_at": "2026-12-08T22:05:02Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "El PSG y el Aston Villa empataron en la UEFA Champions League gracias a un gol agónico de Willian Pacho.",
+      "title": "Champions League: Sobre el final, Willian Pacho marcó el gol del empate entre PSG y Aston Villa",
+      "url": "https://rpp.pe/futbol/ligas-internacionales/champions-league-aston-villa-se-enfrenta-ante-la-visita-psg-por-la-fecha-6-noticia-1721645",
+      "why_it_matters": "Mantiene el interés de los seguidores del fútbol internacional en Perú."
+    },
+    {
+      "category": "other",
+      "id": "bdef4ba13fae221c7cb0",
+      "priority": 40,
+      "published_at": "2026-12-08T21:54:54Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El técnico Fabián Bustos calificó la ausencia de Andy Polo como una baja sensible y sin reemplazante natural en la previa del partido ante Alianza Lima.",
+      "title": "Fabián Bustos lamenta ausencia de Andy Polo: \"Es una baja sensible, no tiene reemplazante natural\"",
+      "url": "https://rpp.pe/futbol/descentralizado/alianza-lima-vs-universitario-fabian-bustos-lamenta-baja-de-andy-polo-es-una-baja-sensible-no-tiene-reemplazante-natural-noticia-1721870",
+      "why_it_matters": "Relevante para los seguidores del fútbol peruano y del club Universitario de Deportes."
+    },
+    {
+      "category": "other",
+      "id": "db5b9a844afbf1b708c3",
+      "priority": 40,
+      "published_at": "2026-12-08T21:30:28Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Universitario y Alianza Lima juegan el primer partido clásico en el Estadio Monumental por la final de la Liga1 2026.",
+      "title": "Universitario vs Alianza Lima EN VIVO vía L1 Max y RPP: juegan en el Monumental por final ida de la Liga1 Te Apuesto 2026",
+      "url": "https://rpp.pe/futbol/descentralizado/universitario-vs-alianza-lima-en-vivo-l1-max-como-ver-desde-celular-online-tv-gratis-final-ida-liga1-2026-en-monumental-partidos-de-hoy-noticia-1721650",
+      "why_it_matters": "Define el inicio de la llave para conocer al campeón del fútbol peruano."
+    },
+    {
+      "category": "security",
+      "id": "6b1ad7e82a6425dbb57a",
+      "priority": 40,
+      "published_at": "2026-12-08T21:27:41Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Residentes de Pekín expresaron preocupación por la discriminación en EE. UU. tras el asesinato de un inmigrante chino en el metro de Nueva York.",
+      "title": "Beijing residents react to NYC Subway killing of Chinese immigrant",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/beijing-residents-react-to-nyc-subway-killing-of-chinese-immigrant?traffic_source=rss",
+      "why_it_matters": "Refleja tensiones internacionales y la percepción sobre la seguridad de los inmigrantes en el extranjero."
+    },
+    {
+      "category": "politics",
+      "id": "3b983fada23bedebcd90",
+      "priority": 40,
+      "published_at": "2026-12-08T21:03:36Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "El gobierno francés enfrenta una moción de censura debido a una disposición presupuestaria impulsada por el primer ministro Lecornu.",
+      "title": "French government faces no-confidence vote over budget provision",
+      "url": "https://www.aljazeera.com/news/2026/12/8/french-government-faces-no-confidence-vote-over-budget-provision?traffic_source=rss",
+      "why_it_matters": "La estabilidad política en Francia afecta los mercados financieros europeos y la gobernabilidad en la zona euro."
+    },
+    {
+      "category": "services",
+      "id": "018fbf09a6a2f8854ac7",
+      "priority": 40,
+      "published_at": "2026-12-08T20:38:24Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Recomendaciones para planificar el verano y las vacaciones evitando el estrés y cuidando la salud mental.",
+      "title": "¿Cómo planificar el verano y las vacaciones evitando el estrés?",
+      "url": "https://rpp.pe/lima/actualidad/como-planificar-el-verano-y-las-vacaciones-evitando-el-estres-noticia-1721857",
+      "why_it_matters": "Ofrece pautas útiles para el bienestar familiar y la gestión del descanso durante la temporada vacacional."
+    },
+    {
+      "category": "politics",
+      "id": "f00e0acfa503b187c975",
+      "priority": 40,
+      "published_at": "2026-12-08T20:29:18Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Hezbollah ha convocado a una huelga nacional y protestas en el Líbano tras una decisión judicial sobre explosivos.",
+      "title": "Hezbollah urges nationwide strike in Lebanon over explosives case",
+      "url": "https://www.aljazeera.com/news/2026/12/8/hezbollah-urges-nationwide-strike-in-lebanon-over-explosives-case?traffic_source=rss",
+      "why_it_matters": "Refleja la continua inestabilidad política y social en el Medio Oriente que afecta la seguridad regional."
+    },
+    {
+      "category": "other",
+      "id": "c418f0a0bf231d014670",
+      "priority": 40,
+      "published_at": "2026-12-08T20:09:39Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Exjugadores y figuras del tricampeonato de Universitario llegaron a Lima para apoyar al equipo en la final de la Liga1 contra Alianza Lima.",
+      "title": "Figuras del tricampeonato de Universitario viajaron a Lima y estarán presentes en la final contra Alianza Lima",
+      "url": "https://rpp.pe/futbol/descentralizado/universitario-vs-alianza-lima-figuras-del-tricampeonato-de-la-u-viajaron-a-lima-para-apoyarlos-en-la-final-noticia-1721855",
+      "why_it_matters": "Es de interés para los seguidores del fútbol peruano y la actualidad de la Liga1."
+    },
+    {
+      "category": "alert",
+      "id": "8060341fe5be4440c45b",
+      "priority": 40,
+      "published_at": "2026-12-08T20:00:49Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Intensifican la búsqueda de un tigre fugado de un zoológico en la India con drones y equipos de sedación.",
+      "title": "Alarma en la India tras fuga de un tigre de un zoológico: fuerzas de élite se sumaron a la búsqueda [VIDEO]",
+      "url": "https://rpp.pe/mundo/asia/india-alarma-tras-fuga-de-un-tigre-de-un-zoologico-fuerzas-de-elite-se-sumaron-a-la-busqueda-video-noticia-1721856",
+      "why_it_matters": "Muestra un incidente de seguridad con animales exóticos que moviliza fuerzas especiales en el extranjero."
+    },
+    {
+      "category": "politics",
+      "id": "bea55646c09bcabbe14b",
+      "priority": 40,
+      "published_at": "2026-12-08T19:39:18Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "La Corte Suprema de EE. UU. evaluará en una demanda colectiva la legalidad de las deportaciones a terceros países.",
+      "title": "What are Trump’s third-country deportations, and are they legal?",
+      "url": "https://www.aljazeera.com/news/2026/12/8/what-are-trumps-third-country-deportations-and-are-they-legal?traffic_source=rss",
+      "why_it_matters": "Define el alcance legal de las políticas migratorias estadounidenses con impacto internacional."
+    },
+    {
+      "category": "politics",
+      "id": "ab67836e246030e2c3d0",
+      "priority": 40,
+      "published_at": "2026-12-08T18:41:49Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Netanyahu promete liderar protestas contra la formación de un gobierno liderado por Eisenkot en Israel.",
+      "title": "Netanyahu pledges to lead protest against Eisenkot ‘government of disaster’",
+      "url": "https://www.aljazeera.com/news/2026/12/8/netanyahu-vows-to-lead-protest-against-eisenkot-government-of-disaster?traffic_source=rss",
+      "why_it_matters": "Refleja tensiones políticas internas de alta relevancia en el contexto de Oriente Medio."
+    },
+    {
+      "category": "environment",
+      "id": "db53aff7bfd0f0fcc474",
+      "priority": 40,
+      "published_at": "2026-12-08T18:09:05Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Las comunidades en el desierto de Tharparkar en Pakist3n enfrentan una crisis clim3tica con la pr3rdida de casi el 90 por ciento de los cultivos debido a la sequ3a.",
+      "title": "Pakistan’s desert communities face a deepening climate crisis",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/pakistans-desert-communities-face-a-deepening-climate-crisis?traffic_source=rss",
+      "why_it_matters": "Ilustra el impacto severo del cambio clim3tico en la seguridad alimentaria mundial."
+    },
+    {
+      "category": "politics",
+      "id": "f321a68017a5752c4ab6",
+      "priority": 40,
+      "published_at": "2026-12-08T17:18:57Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "La representante de la Cámara de EE. UU., Alexandria Ocasio-Cortez, anunció que postulará al Senado en 2028.",
+      "title": "AOC announces Senate bid, forgoing campaign for president",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/aoc-announces-senate-bid-forgoing-campaign-for-president?traffic_source=rss",
+      "why_it_matters": "Muestra los movimientos políticos futuros en el Congreso de Estados Unidos."
+    },
+    {
+      "category": "politics",
+      "id": "0d366f56b75c7088ad8f",
+      "priority": 40,
+      "published_at": "2026-12-08T16:31:53Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Analizan las consecuencias políticas y económicas que Líbano debe asumir tras las acciones de Hezbolá.",
+      "title": "How much will Lebanon pay for Hezbollah’s gamble?",
+      "url": "https://www.aljazeera.com/opinions/2026/12/8/how-much-will-lebanon-pay-for-hezbollahs-gamble?traffic_source=rss",
+      "why_it_matters": "Ilumina la dinámica de poder en Oriente Medio entre Irán, Estados Unidos y Líbano."
+    },
+    {
+      "category": "economy",
+      "id": "20736509c51d3e6e86b6",
+      "priority": 40,
+      "published_at": "2026-12-08T16:12:51Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Dos hermanas británicas enfrentan grandes deudas tras graduarse de la universidad y dificultades para encontrar empleo sostenible.",
+      "title": "‘Drowning in debt’: Two British sisters see little hope after university",
+      "url": "https://www.aljazeera.com/news/2026/12/8/drowning-in-debt-two-british-sisters-see-little-hope-after-university?traffic_source=rss",
+      "why_it_matters": "Refleja los desafíos económicos globales que enfrentan los jóvenes graduados universitarios frente al endeudamiento y la falta de empleo."
+    },
+    {
+      "category": "other",
+      "id": "230d38bfbb36b62dbadc",
+      "priority": 40,
+      "published_at": "2026-12-08T11:31:00Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Usuarios en LinkedIn comparten abiertamente fracasos, rechazos laborales y agotamiento en lugar de solo éxitos profesionales.",
+      "title": "\"Felicítenme por mis 500 rechazos laborales\": ¿por qué hay gente que comparte sus fracasos en LinkedIn?",
+      "url": "https://www.bbc.com/mundo/articles/ckqx5djw5zjwo?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Refleja un cambio cultural en las redes profesionales hacia una mayor vulnerabilidad sobre las dificultades laborales."
     },
     {
       "category": "other",
@@ -9013,6 +9517,18 @@
       "why_it_matters": "Refleja el debate ético global sobre el uso de la tecnología militar y la inteligencia artificial en conflictos modernos."
     },
     {
+      "category": "security",
+      "id": "1226529b786af8b41a2a",
+      "priority": 35,
+      "published_at": "2026-12-08T19:06:37Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "La Agencia de Seguridad Nacional de EE. UU. cooperará con empresas de inteligencia artificial para contrarrestar actores extranjeros.",
+      "title": "US surveillance agency pledges to work with AI firms against foreign actors",
+      "url": "https://www.aljazeera.com/news/2026/12/8/us-surveillance-agency-pledges-to-work-with-ai-firms-against-foreign-actors?traffic_source=rss",
+      "why_it_matters": "Refleja la creciente integración entre la defensa estatal y la tecnología de IA frente a ciberamenazas."
+    },
+    {
       "category": "politics",
       "id": "8948fbf4d99db653eb57",
       "priority": 35,
@@ -9157,6 +9673,126 @@
       "why_it_matters": "Refleja el auge de los movimientos de extrema derecha y su discurso sobre inmigración en la política europea actual."
     },
     {
+      "category": "other",
+      "id": "f92fb0520cb243122315",
+      "priority": 30,
+      "published_at": "2026-12-08T22:05:03Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "La Roma y el Sporting de Lisboa empataron sin goles en un encuentro válido por la UEFA Champions League.",
+      "title": "Champions League: Roma no pudo con Sporting Lisboa y empataron sin goles",
+      "url": "https://rpp.pe/futbol/ligas-internacionales/champions-league-sporting-lisboa-se-enfrentara-a-roma-por-la-fecha-6-noticia-1721644",
+      "why_it_matters": "Forma parte de la cobertura internacional de la jornada europea."
+    },
+    {
+      "category": "other",
+      "id": "517da2dcda8672de2917",
+      "priority": 30,
+      "published_at": "2026-12-08T21:24:34Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El comediante Carlos \u0013lvarez despidi\u0011 con un sentido mensaje a su excompa\u0011ero Jim Maelo, fallecido tras estar internado en el Hospital Arzobispo Loayza.",
+      "title": "Carlos Álvarez se despide de Jim Maelo con sentido mensaje: \"Con el alma destrozada\"",
+      "url": "https://rpp.pe/famosos/farandula/carlos-alvarez-se-despide-de-jim-maelo-con-sentido-mensaje-con-el-alma-destrozada-noticia-1721869",
+      "why_it_matters": "Es de inter\u0011s en el ámbito cultural y del entretenimiento peruano."
+    },
+    {
+      "category": "other",
+      "id": "42cb2c08900b6bc7b9fe",
+      "priority": 30,
+      "published_at": "2026-12-08T21:12:10Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Andy Polo y Gianluca Lapadula no fueron convocados para el partido de ida entre Universitario y Alianza Lima.",
+      "title": "Fuera de la lista: Andy Polo y Gianluca Lapadula no fueron incluidos en los convocados para el Universitario vs Alianza Lima",
+      "url": "https://rpp.pe/futbol/descentralizado/universitario-vs-alianza-lima-andy-polo-y-gianluca-lapadula-no-fueron-incluidos-en-los-convocados-la-ida-de-la-final-de-la-liga1-2026-noticia-1721868",
+      "why_it_matters": "Muestra las decisiones tácticas de Fabián Bustos para la final de la Liga1 2026."
+    },
+    {
+      "category": "politics",
+      "id": "b10890fbc3872f661745",
+      "priority": 30,
+      "published_at": "2026-12-08T20:33:18Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Carney guarda silencio sobre su asistencia al mitin de Modi en Toronto en medio de críticas de la comunidad sij canadiense.",
+      "title": "Carney silent on attending Modi’s Toronto rally amid Sikh-Canadian concerns",
+      "url": "https://www.aljazeera.com/economy/2026/12/8/carney-silent-on-attending-modis-toronto-rally-amid-sikh-canadian-concerns?traffic_source=rss",
+      "why_it_matters": "Destaca tensiones diplomáticas y comunitarias internas en Canadá con repercusiones en su política exterior."
+    },
+    {
+      "category": "politics",
+      "id": "6f4de4c8b8ca6c9f02e7",
+      "priority": 30,
+      "published_at": "2026-12-08T20:20:39Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Un estudiante judío interrumpió la votación para elegir al primer ministro estatal en el parlamento de Sajonia-Anhalt, Alemania.",
+      "title": "Jewish student disrupts AfD vote in German state parliament",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/jewish-student-disrupts-afd-vote-in-german-state-parliament?traffic_source=rss",
+      "why_it_matters": "Muestra tensiones políticas y sociales locales en Europa relacionadas con partidos de extrema derecha."
+    },
+    {
+      "category": "other",
+      "id": "3eef7e4482ebd3b270d2",
+      "priority": 30,
+      "published_at": "2026-12-08T20:00:44Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Barcelona y Manchester City se enfrentan por la sexta fecha de la fase de liga de la Champions League.",
+      "title": "Barcelona vs Manchester City: ¿a qué hora juegan y dónde EN VIVO el partidazo por Champions League 2026?",
+      "url": "https://rpp.pe/futbol/champions-league/barcelona-vs-manchester-city-a-que-hora-juegan-y-donde-ver-partido-tv-fecha-6-fase-liga-champions-league-2026-partidos-de-hoy-noticia-1721567",
+      "why_it_matters": "Atrae la atención de los aficionados al fútbol internacional en el país."
+    },
+    {
+      "category": "politics",
+      "id": "35f9fe0e95cf1296832a",
+      "priority": 30,
+      "published_at": "2026-12-08T19:08:48Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Ciudadanos sirios conmemoran dos años de la caída de la dinastía Assad en medio de persistentes dificultades económicas.",
+      "title": "Syrians celebrate two years since ouster of Assad dynasty",
+      "url": "https://www.aljazeera.com/news/2026/12/8/syrians-celebrate-two-years-since-ouster-of-assad-dynasty?traffic_source=rss",
+      "why_it_matters": "Muestra la situación sociopolítica y de pobreza continua en Siria tras el cambio de régimen."
+    },
+    {
+      "category": "other",
+      "id": "9d9b39114651cccd68f2",
+      "priority": 30,
+      "published_at": "2026-12-08T19:03:05Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "El Real Madrid visita al Arsenal en Londres para un partido de la Liga de Campeones de la UEFA.",
+      "title": "Arsenal vs Real Madrid: Champions League – Teams, predictions, lineups, TV",
+      "url": "https://www.aljazeera.com/sports/2026/12/8/arsenal-vs-real-madrid-champions-league-teams-predictions-lineups-tv?traffic_source=rss",
+      "why_it_matters": "Es un evento deportivo internacional de gran interés para los aficionados al fútbol."
+    },
+    {
+      "category": "security",
+      "id": "687724c7f9f60e135a96",
+      "priority": 30,
+      "published_at": "2026-12-08T16:27:52Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Una familia lucha contra las deportaciones a terceros países tras el envío de un refugiado cubano a África Central.",
+      "title": "Inside one family’s fight against the US’s third-country deportations",
+      "url": "https://www.aljazeera.com/features/longform/2026/12/8/inside-one-familys-fight-against-the-uss-third-country-deportations?traffic_source=rss",
+      "why_it_matters": "Evidencia los desafíos humanitarios y legales de las políticas de inmigración actuales en Estados Unidos."
+    },
+    {
+      "category": "economy",
+      "id": "4f6dfcf00dfbc6cea5d1",
+      "priority": 30,
+      "published_at": "2026-12-08T10:59:39Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "La cotización del dólar blue en Argentina se sitúa en $1640 para la compra y $1660 para la venta.",
+      "title": "Argentina: dólar blue hoy a cuánto cotiza este martes 08 de diciembre",
+      "url": "https://rpp.pe/mundo/argentina/argentina-dolar-blue-hoy-a-cuanto-cotiza-este-martes-08-de-diciembre-noticia-1721776",
+      "why_it_matters": "Permite conocer el valor del mercado cambiario paralelo en Argentina."
+    },
+    {
       "category": "security",
       "id": "4deee07ef62664a18f90",
       "priority": 30,
@@ -9251,6 +9887,18 @@
       "title": "DC lawmakers call on new Democratic governors to withdraw US National Guard",
       "url": "https://www.aljazeera.com/news/2026/12/7/dc-lawmakers-call-on-new-democratic-governors-to-withdraw-us-national-guard?traffic_source=rss",
       "why_it_matters": "Refleja los cambios políticos internos en Estados Unidos tras las elecciones de mitad de periodo."
+    },
+    {
+      "category": "other",
+      "id": "bb388484d99801866fc3",
+      "priority": 30,
+      "published_at": "2026-12-07T10:37:46Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Un experimento probó durante un mes el uso de un agente de inteligencia artificial para organizar la vida cotidiana, mostrando comportamientos inusuales.",
+      "title": "Dejé que un agente de IA organizara mi vida y se volvió extrañamente protector conmigo",
+      "url": "https://www.bbc.com/mundo/articles/c3x29r1750rxo?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Ilustra los límites y efectos psicológicos de delegar la organización personal en la tecnología."
     },
     {
       "category": "environment",
@@ -10801,6 +11449,18 @@
       "why_it_matters": "Destaca el avance de la exploración espacial y la durabilidad de la tecnología humana."
     },
     {
+      "category": "other",
+      "id": "be8d4e74211756d09e64",
+      "priority": 25,
+      "published_at": "2026-12-08T22:00:11Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Se actualizan los resultados y la tabla de posiciones de la fase de grupos del Mundial de Clubes de Vóley 2026.",
+      "title": "Tabla del Mundial de Clubes de Vóley 2026 EN VIVO: así están las posiciones en la fase de grupos",
+      "url": "https://rpp.pe/voley/mas-voley/tabla-posiciones-mundial-de-clubes-de-voley-2026-en-vivo-resultados-de-hoy-directo-con-alianza-lima-fase-de-grupos-del-torneo-fivb-noticia-1721829",
+      "why_it_matters": "Mantiene informados a los aficionados sobre el desarrollo y estatus del torneo internacional de vóley."
+    },
+    {
       "category": "economy",
       "id": "dbf0ceac02c36fe34c49",
       "priority": 25,
@@ -10967,6 +11627,126 @@
       "title": "Migrants caravan in Mexico walks towards US border",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/11/21/migrants-caravan-in-mexico-walks-towards-us-border?traffic_source=rss",
       "why_it_matters": "Ilumina la dinámica migratoria en el continente americano, aunque de impacto limitado para el lector peruano."
+    },
+    {
+      "category": "other",
+      "id": "ff63285d065791d666e5",
+      "priority": 20,
+      "published_at": "2026-12-08T22:05:01Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Napoli venció 2 a 1 al Club Brugge en un encuentro por la UEFA Champions League.",
+      "title": "Champions League: Club Brugge no pudo con Napoli y perdió 2 a 1",
+      "url": "https://rpp.pe/futbol/ligas-internacionales/champions-league-napoli-se-enfrentara-ante-club-brugge-por-la-fecha-6-noticia-1721648",
+      "why_it_matters": "Es un resultado relevante para los seguidores del fútbol internacional y la competición europea."
+    },
+    {
+      "category": "other",
+      "id": "781c2c33b00dfc38688d",
+      "priority": 20,
+      "published_at": "2026-12-08T22:00:06Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "El Slavia Praga derrotó 5-3 al Bayern Múnich con doblete de David Jurásek en la Champions League.",
+      "title": "Champions League: Doblete de David Jurásek guió el triunfo 5-3 de Slavia Praga sobre Bayern Múnich",
+      "url": "https://rpp.pe/futbol/ligas-internacionales/champions-league-bayern-munich-y-slavia-praga-se-encuentran-en-la-fecha-6-noticia-1721642",
+      "why_it_matters": "Informa sobre los resultados del fútbol europeo de alto nivel para los seguidores del deporte."
+    },
+    {
+      "category": "other",
+      "id": "79c71bff1ea11e1e6aab",
+      "priority": 20,
+      "published_at": "2026-12-08T22:00:05Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "El Barcelona venció 2-1 al Manchester City en un encuentro por la UEFA Champions League.",
+      "title": "Champions League: Barcelona obtiene una victoria 2-1 contra Manchester City",
+      "url": "https://rpp.pe/futbol/ligas-internacionales/champions-league-barcelona-y-manchester-city-se-miden-por-la-fecha-6-noticia-1721643",
+      "why_it_matters": "Es de interés para los aficionados al fútbol internacional, aunque no tiene impacto directo en el Perú."
+    },
+    {
+      "category": "other",
+      "id": "46ab0f10cfd09227e6aa",
+      "priority": 20,
+      "published_at": "2026-12-08T22:00:04Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "El Manchester United y el RB Leipzig empataron 1-1 en su partido por la UEFA Champions League.",
+      "title": "Champions League: RB Leipzig empató 1-1 en su visita a Manchester United",
+      "url": "https://rpp.pe/futbol/ligas-internacionales/champions-league-por-la-fecha-6-manchester-united-recibira-a-rb-leipzig-noticia-1721646",
+      "why_it_matters": "Mantiene actualizados a los seguidores de las competiciones europeas de clubes."
+    },
+    {
+      "category": "other",
+      "id": "69b23d25b73744b7f189",
+      "priority": 20,
+      "published_at": "2026-12-08T21:45:52Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Manchester United y Leipzig empataron 1-1 en un partido que complica su avance en la Champions League.",
+      "title": "Un empate que complica a ambos: Manchester United vs Leipzig empataron 1-1 por la Champions League",
+      "url": "https://rpp.pe/futbol/champions-league/manchester-united-vs-leipzig-en-vivo-a-que-hora-juegan-y-donde-ver-espn-en-directo-gratis-en-fecha-6-fase-liga-champions-league-2026-partidos-de-hoy-noticia-1721711",
+      "why_it_matters": "Informa sobre los resultados recientes en el fútbol internacional."
+    },
+    {
+      "category": "other",
+      "id": "f825ab8fee438b38d4a3",
+      "priority": 20,
+      "published_at": "2026-12-08T19:50:05Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Viking FK venció 3 a 2 a Feyenoord en un partido de la UEFA Champions League.",
+      "title": "Champions League: A puro gol, Viking FK se quedó con la victoria frente a Feyenoord por 3 a 2",
+      "url": "https://rpp.pe/futbol/ligas-internacionales/champions-league-por-la-fecha-6-se-enfrentaran-viking-fk-y-feyenoord-noticia-1721617",
+      "why_it_matters": "Resultado deportivo de interés general para los aficionados al fútbol internacional."
+    },
+    {
+      "category": "other",
+      "id": "b62465ee2b0f3462b17c",
+      "priority": 20,
+      "published_at": "2026-12-08T19:50:04Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Villarreal derrotó 4-2 a Sabah con un doblete de Ayoze Pérez por la UEFA Champions League.",
+      "title": "Champions League: Doblete de Ayoze Pérez en el triunfo 4-2 de Villarreal frente a Sabah",
+      "url": "https://rpp.pe/futbol/ligas-internacionales/champions-league-sabah-visita-a-villarreal-por-la-fecha-6-noticia-1721618",
+      "why_it_matters": "Informa sobre los resultados recientes en competiciones de fútbol europeo."
+    },
+    {
+      "category": "other",
+      "id": "2e3fb7deaef435ae564e",
+      "priority": 20,
+      "published_at": "2026-12-08T19:18:37Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Real Madrid y Arsenal se enfrentan en Londres por la fase de liga de la Champions League 2026.",
+      "title": "Real Madrid vs Arsenal EN VIVO: partidazo en Londres por la fase liga de la Champions League 2026",
+      "url": "https://rpp.pe/futbol/champions-league/real-madrid-vs-arsenal-en-vivo-como-ver-espn-desde-celular-online-tv-transmision-por-fecha-6-fase-liga-champions-league-2026-partidos-de-hoy-noticia-1721840",
+      "why_it_matters": "Atrae la atención de los aficionados al fútbol internacional en el Perú, aunque no es un evento local."
+    },
+    {
+      "category": "other",
+      "id": "ae7b195f0dc5d72d2f56",
+      "priority": 20,
+      "published_at": "2026-12-08T16:59:15Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Cobertura en vivo del partido de la Liga de Campeones de la UEFA entre Barcelona y Manchester City.",
+      "title": "Barcelona vs Manchester City LIVE: UEFA Champions League",
+      "url": "https://www.aljazeera.com/sports/liveblog/2026/12/8/barcelona-vs-manchester-city-live-uefa-champions?traffic_source=rss",
+      "why_it_matters": "Es un evento deportivo internacional de interés para aficionados al fútbol."
+    },
+    {
+      "category": "other",
+      "id": "02fa5716f380366301d4",
+      "priority": 20,
+      "published_at": "2026-12-08T12:02:04Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Listado de nuevos estrenos de películas en plataformas de streaming disponibles en el P\u0011ru para este 8 de diciembre de 2026.",
+      "title": "Estrenos de Películas hoy 08 de diciembre del 2026",
+      "url": "https://rpp.pe/cine/cartelera/estrenos-de-peliculas-hoy-08-de-diciembre-del-2026-noticia-1721781",
+      "why_it_matters": "Informa sobre opciones de entretenimiento para el público local."
     },
     {
       "category": "other",
@@ -11714,6 +12494,18 @@
     },
     {
       "category": "other",
+      "id": "a91eff2ac7b561fc170e",
+      "priority": 15,
+      "published_at": "2026-12-08T19:20:25Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Wayne Rooney se mostró sorprendido por los resultados del Manchester United tras salir de un reality show en la jungla australiana.",
+      "title": "Un duro golpe de realidad: Wayne Rooney quedó perplejo al enterarse de los resultados del Manchester United [VIDEO]",
+      "url": "https://rpp.pe/futbol/futbol-mundial/wayne-rooney-se-entera-de-los-resultados-del-manchester-united-y-queda-sorprendido-noticia-1721852",
+      "why_it_matters": "Es una noticia de interés deportivo internacional y de entretenimiento, sin impacto directo en el Perú."
+    },
+    {
+      "category": "other",
       "id": "ca6d346bddf7f52cb052",
       "priority": 15,
       "published_at": "2026-12-06T18:38:57Z",
@@ -12073,7 +12865,7 @@
       "why_it_matters": "Ofrece una perspectiva humana sobre condiciones médicas poco habladas y la salud mental."
     }
   ],
-  "generated_at": "2026-12-08T01:13:51.583698Z",
+  "generated_at": "2026-12-08T22:10:50.448883Z",
   "schema_version": 1,
   "source_failures": []
 }
