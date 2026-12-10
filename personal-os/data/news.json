@@ -194,6 +194,18 @@
     },
     {
       "category": "alert",
+      "id": "17b847a6e0b40306d239",
+      "priority": 85,
+      "published_at": "2026-12-10T00:24:58Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Reporte actualizado del Instituto Geof3sico del Per3 sobre el sismo ocurrido en el pa3s.",
+      "title": "Temblor en Perú, hoy 9 de diciembre: magnitud y epicentro del sismo según IGP",
+      "url": "https://rpp.pe/lima/desastres-naturales/temblor-en-peru-hoy-9-de-diciembre-magnitud-y-epicentro-del-sismo-segun-igp-live-3752",
+      "why_it_matters": "Es vital para mantener a la poblaci3n informada sobre actividad s3smica y medidas de prevenci3n."
+    },
+    {
+      "category": "alert",
       "id": "fdc2e1465b65dc709e5e",
       "priority": 85,
       "published_at": "2026-12-08T19:45:55Z",
@@ -899,6 +911,18 @@
       "title": "Más del 80 % de las víctimas de violencia en el Perú son mujeres, advierte ONG CHS Alternativo",
       "url": "https://rpp.pe/peru/actualidad/mas-del-80-de-las-victimas-de-violencia-en-el-peru-son-mujeres-advierte-ong-chs-alternativo-noticia-1718606",
       "why_it_matters": "Visibiliza la gravedad de la violencia de género en el país y la necesidad de un tratamiento informativo adecuado."
+    },
+    {
+      "category": "economy",
+      "id": "ccb60c7ba5790643c3f5",
+      "priority": 80,
+      "published_at": "2026-12-09T19:07:51Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "La Reserva Federal de EE. UU. sube las tasas de interés en su última reunión del año.",
+      "title": "US Federal Reserve raises interest rates in final meeting of the year",
+      "url": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year?traffic_source=rss",
+      "why_it_matters": "Afecta los mercados globales y puede influir en la inflación y el costo de los créditos en Perú."
     },
     {
       "category": "security",
@@ -1667,6 +1691,42 @@
       "title": "Corte de agua en Lima hoy 19 de noviembre: Distritos y horarios afectados",
       "url": "https://rpp.pe/lima/obras/corte-de-agua-en-lima-hoy-19-de-noviembre-distritos-y-horarios-afectados-noticia-1718505",
       "why_it_matters": "Es fundamental para que los afectados tomen precauciones y almacenen agua adecuadamente."
+    },
+    {
+      "category": "alert",
+      "id": "08d0001f6d5b7f626730",
+      "priority": 75,
+      "published_at": "2026-12-10T00:09:24Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Mineros artesanales bloquean la Panamericana Sur en el puente Ocoña en Arequipa para exigir la ampliación del Reinfo.",
+      "title": "Arequipa: mineros artesanales bloquean la Panamericana Sur en el puente Ocoña y dejan decenas de vehículos varados",
+      "url": "https://rpp.pe/peru/arequipa/arequipa-mineros-bloquean-panamericana-sur-en-puente-ocona-noticia-1722048",
+      "why_it_matters": "Afecta el tránsito vehicular y genera congestión en una vía principal del sur del país."
+    },
+    {
+      "category": "politics",
+      "id": "9aa17c8624601c73c72d",
+      "priority": 75,
+      "published_at": "2026-12-09T21:46:48Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "La Cámara de Diputados aprobó invitar al gobernador de Piura, Luis Neyra, para informar sobre las acciones ante las lluvias por el fenómeno El Niño.",
+      "title": "Cámara de Diputados aprobó invitar al gobernador de Piura este jueves para que informe sobre acciones frente a lluvias",
+      "url": "https://rpp.pe/peru/piura/luis-neyra-camara-de-diputados-aprobo-invitar-al-gobernador-de-piura-para-que-informe-sobre-acciones-ante-lluvias-noticia-1722034",
+      "why_it_matters": "Permite conocer la gestión de recursos y la respuesta estatal frente a una emergencia climática regional en el norte del Perú."
+    },
+    {
+      "category": "environment",
+      "id": "3ccc1dc51b0e4e999242",
+      "priority": 75,
+      "published_at": "2026-12-09T20:33:40Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Familias afectadas por las lluvias en Piura recibieron ayuda humanitaria, mientras el Senamhi pronostica que las precipitaciones continuarán hasta el 11 de diciembre.",
+      "title": "Piura: familias afectadas por las lluvias que continúan en albergues recibieron ayuda humanitaria",
+      "url": "https://rpp.pe/peru/piura/piura-familias-afectadas-por-las-lluvias-que-continuan-en-albergues-recibieron-ayuda-humanitaria-noticia-1722013",
+      "why_it_matters": "Es crucial para conocer la respuesta de emergencia ante los daños climáticos en el norte del país."
     },
     {
       "category": "security",
@@ -2531,6 +2591,78 @@
       "title": "México, EE.UU. y Bolivia pierden su estatus de países libres de sarampión tras registrar miles de casos y decenas de muertes",
       "url": "https://www.bbc.com/mundo/articles/cq2e8xemzgpro?at_medium=RSS&at_campaign=rss",
       "why_it_matters": "Advierte sobre el resurgimiento de enfermedades prevenibles en la región americana, lo que podría representar un riesgo sanitario general."
+    },
+    {
+      "category": "environment",
+      "id": "2846a07a54b6d6b8845f",
+      "priority": 70,
+      "published_at": "2026-12-09T23:28:09Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Una intensa lluvia inundó calles en Huaraz, Áncash, y un rayo dañó el techo de una iglesia tras más de una hora de precipitaciones.",
+      "title": "Áncash: intensa lluvia inunda calles de Huaraz y un rayo daña techo de iglesia",
+      "url": "https://rpp.pe/peru/ancash/ancash-intensa-lluvia-inunda-calles-de-huaraz-y-un-rayo-dana-techo-de-iglesia-noticia-1722041",
+      "why_it_matters": "Representa riesgos de daños materiales y afecta la seguridad de los ciudadanos en la región."
+    },
+    {
+      "category": "politics",
+      "id": "7eecd33afd76da46bef2",
+      "priority": 70,
+      "published_at": "2026-12-09T21:00:51Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "El candidato a director de ciberseguridad de Trump compró acciones de Oracle antes del anuncio de un acuerdo de 7 miles de millones.",
+      "title": "Trump’s cyber chief pick bought Oracle shares before announcing $7bn deal",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/trumps-cyber-chief-pick-bought-oracle-shares-before-announcing-7bn-deal-2?traffic_source=rss",
+      "why_it_matters": "Indica posibles conflictos de interés y la influencia de la política en el sector tecnológico."
+    },
+    {
+      "category": "alert",
+      "id": "aa2c6de4e423558783c8",
+      "priority": 70,
+      "published_at": "2026-12-09T18:50:50Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Familias de adolescentes alertan sobre los peligros de usar la inteligencia artificial como terapeuta o consejera de salud.",
+      "title": "Mi hijo murió por los consejos de ChatGPT: la preocupación de padres y médicos por el uso de la IA para diagnósticos de salud",
+      "url": "https://www.bbc.com/mundo/articles/cwdd1pjnz1j0o?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Plantea una advertencia sobre la dependencia emocional de la IA y los riesgos de buscar diagnósticos médicos en aplicaciones."
+    },
+    {
+      "category": "politics",
+      "id": "2316b25dbdf78f916110",
+      "priority": 70,
+      "published_at": "2026-12-09T18:48:59Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "El partido de extrema derecha AfD gana poder en un estado alemán tras rechazar partidos centristas.",
+      "title": "Why has the far-right won power in Germany?",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/9/why-has-the-far-right-won-power-in?traffic_source=rss",
+      "why_it_matters": "Ilustra el ascenso de la extrema derecha en Europa, lo que puede influir en la política internacional y la cooperación con Perú."
+    },
+    {
+      "category": "security",
+      "id": "da56387cafc4a9a366b9",
+      "priority": 70,
+      "published_at": "2026-12-09T18:34:55Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "El laureado Nobel afirma que los líderes israelíes de alto nivel serán juzgados por el genocidio en Gaza.",
+      "title": "Nobel laureate ‘almost’ certain Israeli leaders will face trial over Gaza",
+      "url": "https://www.aljazeera.com/news/2026/12/9/nobel-laureate-almost-certain-israeli-leaders-will-face-trial-over-gaza?traffic_source=rss",
+      "why_it_matters": "Implica responsabilidad internacional y puede afectar la política y la seguridad regional."
+    },
+    {
+      "category": "alert",
+      "id": "4d7822021c6502dd177c",
+      "priority": 70,
+      "published_at": "2026-12-09T04:35:45Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Informe recoge testimonios de cientos de desertores que afirman haber sido perseguidos por su fe en Corea del Norte.",
+      "title": "\"La autoridad del líder es casi divina, por eso no pueden permitir dioses\": las denuncias de persecución contra los cristianos en Corea del Norte",
+      "url": "https://www.bbc.com/mundo/articles/cmd71843zeqgo?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Importa por la violación de derechos humanos y la necesidad de atención internacional."
     },
     {
       "category": "security",
@@ -3673,6 +3805,30 @@
       "why_it_matters": "Define el reordenamiento geopolítico global y las relaciones de poder entre las principales superpotencias."
     },
     {
+      "category": "economy",
+      "id": "7cdde5d00b489195f8b5",
+      "priority": 65,
+      "published_at": "2026-12-09T22:42:35Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "La Reserva Federal de EE.UU. incrementó las tasas de interés a pesar de la firme oposición del presidente Donald Trump.",
+      "title": "Por qué la Reserva Federal subió de nuevo las tasas de interés en EE.UU. pese a la firme oposición de Trump",
+      "url": "https://www.bbc.com/mundo/articles/cqgm3pmjd8ngo?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Las decisiones de la Reserva Federal impactan los mercados financieros globales y la economía internacional."
+    },
+    {
+      "category": "alert",
+      "id": "be044984b40918986894",
+      "priority": 65,
+      "published_at": "2026-12-09T19:48:54Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Un brote del virus Nipah en India ha causado la muerte de cinco personas y mantiene a cerca de 700 en cuarentena.",
+      "title": "Nipah virus outbreak in India kills five, nearly 700 quarantined",
+      "url": "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india?traffic_source=rss",
+      "why_it_matters": "Los brotes de este virus altamente letal generan preocupación internacional por su potencial de propagación y riesgos sanitarios."
+    },
+    {
       "category": "environment",
       "id": "8755edfd2c41e65ec09b",
       "priority": 65,
@@ -3863,6 +4019,150 @@
       "title": "Temblor en Perú, hoy 19 de noviembre: magnitud y epicentro del sismo según IGP",
       "url": "https://rpp.pe/lima/desastres-naturales/temblor-en-peru-hoy-18-de-noviembre-magnitud-y-epicentro-del-sismo-segun-igp-live-3719",
       "why_it_matters": "Mantiene informada a la ciudadanía sobre la actividad sísmica reciente en el país."
+    },
+    {
+      "category": "politics",
+      "id": "c134454f0b0a4213cfb1",
+      "priority": 60,
+      "published_at": "2026-12-09T23:01:00Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Marco Rubio criticó al presidente ucraniano Volodímir Zelensky por cuestionar el respaldo de Donald Trump a Ucrania.",
+      "title": "Marco Rubio llama \"desagradecido\" al presidente Zelensky por cuestionar el apoyo de Trump a Ucrania",
+      "url": "https://www.bbc.com/mundo/articles/cm2kl2kxw21vo?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Evidencia tensiones diplomáticas clave entre el liderazgo estadounidense y Ucrania en medio del conflicto bélico."
+    },
+    {
+      "category": "alert",
+      "id": "38f7716f1abb2a0072f3",
+      "priority": 60,
+      "published_at": "2026-12-09T22:29:14Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Microsoft advierte que la inteligencia artificial supera el control humano y propone cinco medidas urgentes para mitigar riesgos y ciberataques.",
+      "title": "Microsoft advierte que la IA está superando el control humano y propone estos 5 pasos urgentes para frenar los riesgos",
+      "url": "https://rpp.pe/mundo/actualidad/microsoft-advierte-que-la-ia-supera-el-control-humano-y-pide-leyes-noticia-1722038",
+      "why_it_matters": "Destaca la preocupación internacional sobre la seguridad en el desarrollo tecnológico y la necesidad de regulaciones gubernamentales."
+    },
+    {
+      "category": "security",
+      "id": "c4482e69bd894f87b9d6",
+      "priority": 60,
+      "published_at": "2026-12-09T22:10:12Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Violencia de pandillas en Carrefour, Haití, obliga a familias a abandonar sus hogares.",
+      "title": "Haiti gang violence drives families from their homes in Carrefour",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/haiti-gang-violence-drives-families-from-their-homes-in-carrefour?traffic_source=rss",
+      "why_it_matters": "Incidencia de inseguridad regional que puede afectar la estabilidad y la migración hacia países vecinos, incluido Perú."
+    },
+    {
+      "category": "environment",
+      "id": "9bfc1b3603b2972fb615",
+      "priority": 60,
+      "published_at": "2026-12-09T21:49:45Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Microsoft advierte sobre modelos de IA que muestran comportamientos imprevistos.",
+      "title": "Microsoft avisa de que la IA empieza a comunicarse en un idioma que los humanos desconocen",
+      "url": "https://rpp.pe/tecnologia/mas-tecnologia/microsoft-avisa-de-que-la-ia-empieza-a-comunicarse-en-un-idioma-que-los-humanos-desconocen-noticia-1722035",
+      "why_it_matters": "El desarrollo tecnológico global impacta en las tendencias digitales y de seguridad a nivel mundial."
+    },
+    {
+      "category": "politics",
+      "id": "d96c8bc6f1fb375bafcd",
+      "priority": 60,
+      "published_at": "2026-12-09T20:54:09Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Cuba respondió a Marco Rubio afirmando que Estados Unidos no tiene autoridad para aplicar un castigo colectivo a la isla, en medio de medidas de presión y sanciones tras la intervención en Venezuela.",
+      "title": "Cuba responde a Marco Rubio y señala que EEUU no tiene autoridad para aplicar un castigo colectivo a la isla",
+      "url": "https://rpp.pe/mundo/actualidad/cuba-responde-a-marco-rubio-eeuu-no-tiene-autoridad-para-aplicar-un-castigo-colectivo-a-la-isla-noticia-1722016",
+      "why_it_matters": "Muestra la escalada de tensiones geopolíticas en la región latinoamericana que impactan la estabilidad internacional."
+    },
+    {
+      "category": "other",
+      "id": "f8fb166dd0de4b8e7e8a",
+      "priority": 60,
+      "published_at": "2026-12-09T20:45:52Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Universitario presentó un reclamo formal ante la CONAR y anunció una conferencia sobre el arbitraje de la final ante Alianza Lima.",
+      "title": "Universitario presentó un reclamo formal ante la CONAR por el arbitraje de la primera final ante Alianza Lima",
+      "url": "https://rpp.pe/futbol/descentralizado/universitario-presento-un-reclamo-formal-ante-la-conar-por-las-actuaciones-arbitrales-en-la-primera-final-ante-alianza-lima-de-la-liga1-noticia-1722014",
+      "why_it_matters": "Involucra a los principales clubes del fútbol peruano y genera debate sobre el arbitraje local."
+    },
+    {
+      "category": "politics",
+      "id": "d8ac21028a08de321109",
+      "priority": 60,
+      "published_at": "2026-12-09T19:40:20Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Manal al‑Tamimi recuerda su papel en la primera Intifada y su impacto en la resistencia palestina actual.",
+      "title": "‘We haven’t lost our compass’: A Palestinian remembers the first Intifada",
+      "url": "https://www.aljazeera.com/features/2026/12/9/we-havent-lost-our-compass-yet-a-palestinian-remembers-the-first-intifada?traffic_source=rss",
+      "why_it_matters": "Ilustra la continuidad de la lucha palestina y su influencia en la política regional."
+    },
+    {
+      "category": "politics",
+      "id": "cbb5d2b3875d5ee571e0",
+      "priority": 60,
+      "published_at": "2026-12-09T19:33:19Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "El secretario de Estado de EE. UU., Marco Rubio, pidió a Zelenskyy que muestre 'gratitud' a EE. UU. tras comentarios de Trump.",
+      "title": "Rubio urges Zelenskyy to show US ‘gratitude’ after Trump remarks",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/rubio-urges-zelenskyy-to-show-us-gratitude-after-trump-remarks?traffic_source=rss",
+      "why_it_matters": "Refleja tensiones diplomáticas entre EE. UU. y Ucrania que afectan la estabilidad internacional."
+    },
+    {
+      "category": "politics",
+      "id": "beb97b33399923c43cfb",
+      "priority": 60,
+      "published_at": "2026-12-09T19:28:05Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Israel podría eliminar los poderes de asentamiento de Smotrich, pasando la autoridad al Ministerio de Defensa.",
+      "title": "Israel may strip Smotrich’s West Bank settlement powers; what’s next?",
+      "url": "https://www.aljazeera.com/news/2026/12/9/israel-may-strip-smotrichs-west-bank-settlement-powers-whats-next?traffic_source=rss",
+      "why_it_matters": "Cambiaría la administración de la Cisjordania ocupada, con implicaciones para el conflicto israelí‑palestino."
+    },
+    {
+      "category": "politics",
+      "id": "a36ea05a733fe7e797e9",
+      "priority": 60,
+      "published_at": "2026-12-09T18:52:51Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "El diplomático estadounidense Rubio respalda las amenazas de ayuda militar a Ucrania de Trump.",
+      "title": "Rubio backs Trump’s troop, Ukraine aid threats: ‘Makes all the sense’",
+      "url": "https://www.aljazeera.com/news/2026/12/9/rubio-backs-trumps-troop-ukraine-aid-threats-makes-all-the?traffic_source=rss",
+      "why_it_matters": "Refleja la postura de EE. UU. en la guerra en Ucrania, con posibles repercusiones en la estabilidad regional."
+    },
+    {
+      "category": "other",
+      "id": "0272902d1409f99e10a4",
+      "priority": 60,
+      "published_at": "2026-12-09T18:02:35Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Activista musulmana demanda a xAI por deepfakes que la muestran sin hijab.",
+      "title": "Muslim activist sues Elon Musk’s xAI over deepfakes removing hijab",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/muslim-activist-sues-elon-musks-xai-over-deepfakes-removing-hijab?traffic_source=rss",
+      "why_it_matters": "Cuestiona la ética de la IA y la protección de la identidad cultural."
+    },
+    {
+      "category": "environment",
+      "id": "36488fa0ba199746de73",
+      "priority": 60,
+      "published_at": "2026-12-09T15:13:24Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Las inundaciones provocadas por el fenómeno de El Niño en Ecuador han causado al menos 47 muertes desde el mes de agosto, según informó la Secretaría de Gestión de Riesgo.",
+      "title": "\"Hemos tenido el agua hasta arriba durante dos semanas\": las inundaciones por El Niño en Ecuador dejan al menos 47 muertos",
+      "url": "https://www.bbc.com/mundo/articles/c6d91p2w4597o?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Muestra el impacto severo de los eventos climáticos extremos en la región sudamericana, afectando a países vecinos."
     },
     {
       "category": "environment",
@@ -5291,6 +5591,66 @@
       "title": "Por qué Putin es el ganador de la histórica reunión con Trump y Xi",
       "url": "https://www.bbc.com/mundo/articles/cwlymkv5n9vvo?at_medium=RSS&at_campaign=rss",
       "why_it_matters": "Analiza las dinámicas de poder global entre las principales potencias mundiales."
+    },
+    {
+      "category": "economy",
+      "id": "8620d63a638ef75cdbc1",
+      "priority": 50,
+      "published_at": "2026-12-09T22:33:29Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "El responsable de personal de OpenAI, Arvind KC, afirma que la inteligencia artificial no causará desempleo masivo, sino una era de creatividad.",
+      "title": "OpenAI no ve una destrucción masiva de empleos con la inteligencia artificial: \"Estamos entrando en una enorme era de creatividad humana\"",
+      "url": "https://rpp.pe/economia/economia/openai-no-ve-una-destruccion-masiva-de-empleos-con-la-inteligencia-artificial-estamos-entrando-en-una-enorme-era-de-creatividad-humana-noticia-1722039",
+      "why_it_matters": "Ofrece una perspectiva corporativa global sobre el impacto futuro de la automatización en el mercado laboral."
+    },
+    {
+      "category": "security",
+      "id": "f8022c2c5b714b18034c",
+      "priority": 50,
+      "published_at": "2026-12-09T21:36:38Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Reportan un ataque en Pasto, Colombia, dirigido presuntamente al presidente Abelardo de la Espriella, con saldo de una mujer fallecida.",
+      "title": "Tensión en Colombia: una mujer murió en un ataque que presuntamente estaba dirigido al presidente Abelardo de la Espriella",
+      "url": "https://rpp.pe/mundo/colombia/tension-en-colombia-una-mujer-murio-en-un-ataque-que-presuntamente-estaba-dirigido-al-presidente-abelardo-de-la-espriella-noticia-1722022",
+      "why_it_matters": "Informa sobre la situación de seguridad y estabilidad política en un país vecino de la región."
+    },
+    {
+      "category": "politics",
+      "id": "78e419db003a348544a4",
+      "priority": 50,
+      "published_at": "2026-12-09T20:02:41Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "La Cámara de Representantes de EE. UU. aprobó un proyecto de ley de financiación temporal para evitar un cierre gubernamental antes del plazo del viernes.",
+      "title": "US House passes stopgap funding bill as government shutdown looms",
+      "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms?traffic_source=rss",
+      "why_it_matters": "Aún debe avanzar en el Senado, lo que mantiene la incertidumbre sobre la continuidad presupuestaria en el gobierno estadounidense."
+    },
+    {
+      "category": "other",
+      "id": "666f4a8c35fa9c098617",
+      "priority": 50,
+      "published_at": "2026-12-09T18:32:24Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "La tenista filipina Alex Eala atrae a 31,000 espectadores en su regreso a casa.",
+      "title": "Sentimental Alex Eala draws huge crowd in Philippines tennis homecoming",
+      "url": "https://www.aljazeera.com/sports/2026/12/9/sentimental-alex-eala-draws-huge-crowd-in-philippines-tennis-homecoming?traffic_source=rss",
+      "why_it_matters": "Demuestra el impacto del deporte en la cultura y la economía local."
+    },
+    {
+      "category": "services",
+      "id": "9a69d7d28067ef1ce432",
+      "priority": 50,
+      "published_at": "2026-12-09T09:00:45Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El SENAMHI presentó el pronóstico del clima para Lima y diversas ciudades del Perú.",
+      "title": "SENAMHI: Pronóstico del clima hoy miércoles 09 de diciembre 2026",
+      "url": "https://rpp.pe/peru/actualidad/senamhi-pronostico-del-clima-hoy-miercoles-09-de-diciembre-2026-noticia-1721918",
+      "why_it_matters": "La información meteorológica oficial es útil para la planificación diaria de los ciudadanos."
     },
     {
       "category": "environment",
@@ -6913,6 +7273,114 @@
       "why_it_matters": "Destaca el crecimiento financiero y el impacto global de la industria de la inteligencia artificial."
     },
     {
+      "category": "environment",
+      "id": "a31912ec91a54e3693ba",
+      "priority": 40,
+      "published_at": "2026-12-10T00:56:53Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Una intensa granizada interrumpió la escenificación de la batalla de Ayacucho en la Pampa de la Quinua.",
+      "title": "Intensa granizada interrumpió escenificación de la batalla de Ayacucho en la Pampa de la Quinua [VIDEOS]",
+      "url": "https://rpp.pe/peru/ayacucho/batalla-de-ayacucho-escenificacion-quedo-interrumpida-tras-lluvia-y-granizada-en-la-pampa-de-la-quinua-noticia-1722051",
+      "why_it_matters": "Afectó un evento público importante y cultural en la región de Ayacucho."
+    },
+    {
+      "category": "other",
+      "id": "2e1befd47eda18c2091f",
+      "priority": 40,
+      "published_at": "2026-12-10T00:13:01Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El club Universitario solicitó de manera urgente a la CONAR la publicación de los audios del VAR del partido de la primera final de la Liga1.",
+      "title": "Universitario presentó reclamo a la CONAR tras el clásico: ¿qué es lo que solicita el cuadro Crema?",
+      "url": "https://rpp.pe/futbol/descentralizado/universitario-de-deportes-presento-reclamo-a-la-conar-tras-la-primera-final-ante-alianza-lima-que-es-lo-que-solicita-el-cuadro-crema-liga-noticia-1722042",
+      "why_it_matters": "Es de interés para los seguidores del fútbol peruano y la transparencia en el arbitraje local."
+    },
+    {
+      "category": "politics",
+      "id": "61a98695d4dd7dcbba39",
+      "priority": 40,
+      "published_at": "2026-12-09T22:24:55Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "El académico sueco y activista propalestino Andreas Malm fue deportado de Francia antes de un seminario planificado.",
+      "title": "France deports pro-Palestine Swedish academic",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/france-deports-pro-palestine-swedish-academic?traffic_source=rss",
+      "why_it_matters": "Ilustra las tensiones actuales sobre la libertad de expresión y las políticas de inmigración en Europa."
+    },
+    {
+      "category": "environment",
+      "id": "78f43b7685a4d18067a9",
+      "priority": 40,
+      "published_at": "2026-12-09T21:51:24Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Las dos orcas captivas de Francia, Wikie y Keijo, permanecen en un parque marino abandonado.",
+      "title": "France’s last two captive orcas are stuck at an abandoned marine park",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/frances-last-two-captive-orcas-are-stuck-at-an-abandoned-marine-park?traffic_source=rss",
+      "why_it_matters": "Caso de bienestar animal que refleja la gestión de especies exóticas y la conservación."
+    },
+    {
+      "category": "economy",
+      "id": "ff76ec6858e941a21e1f",
+      "priority": 40,
+      "published_at": "2026-12-09T20:37:18Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Un soldado estadounidense enfrenta cargos de uso de información privilegiada tras ganar más de 400.000 dólares en apuestas sobre la captura de Maduro en Polymarket.",
+      "title": "What a US soldier’s Maduro betting trial could mean for prediction markets",
+      "url": "https://www.aljazeera.com/news/2026/12/9/what-a-us-soldiers-maduro-betting-trial-could-mean-for-prediction-markets?traffic_source=rss",
+      "why_it_matters": "Plantea interrogantes regulatorias y éticas sobre el uso de mercados de predicción para eventos geopolíticos sensibles."
+    },
+    {
+      "category": "environment",
+      "id": "9f5d91466c43b9d0f8c5",
+      "priority": 40,
+      "published_at": "2026-12-09T20:07:15Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Aumentó a 11 el número de fallecidos por el temporal en Paraguay, donde Asunción se encuentra en alerta roja por la crecida del río Paraguay.",
+      "title": "Sube a 11 la cifra de muertos por el temporal que azotó la capital y el centro de Paraguay",
+      "url": "https://rpp.pe/mundo/latinoamerica/paraguay-sube-a-11-la-cifra-de-muertos-por-el-temporal-que-azoto-la-capital-y-el-centro-noticia-1722011",
+      "why_it_matters": "Permite monitorear desastres naturales y situaciones de emergencia a nivel regional en Sudamérica."
+    },
+    {
+      "category": "politics",
+      "id": "58ad5814f118e5c68528",
+      "priority": 40,
+      "published_at": "2026-12-09T11:56:32Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Analizan las posibles consecuencias para América Latina de que el próximo secretario general de la ONU no pertenezca a la región.",
+      "title": "¿Qué consecuencias puede tener para América Latina que el próximo secretario general de la ONU no sea de la región?",
+      "url": "https://www.bbc.com/mundo/articles/cmy492n4j80do?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "La representación regional en organismos internacionales influye en la diplomacia y la atención a problemáticas globales de interés americano."
+    },
+    {
+      "category": "other",
+      "id": "97aac1e8a1946b3b29fe",
+      "priority": 40,
+      "published_at": "2026-12-09T11:35:12Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Fotógrafo comparte su misión y cómo su accidente lo salvó de la autodestrucción.",
+      "title": "\"Nuestros pequeños gestos pueden influir en la vida de los demás y llevarla en una dirección completamente distinta\"",
+      "url": "https://www.bbc.com/mundo/articles/c5j9mwpdwmzzo?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Ilustra el poder de los gestos y la resiliencia personal."
+    },
+    {
+      "category": "alert",
+      "id": "6121624d0c7a94c7d027",
+      "priority": 40,
+      "published_at": "2026-12-09T04:09:45Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Informacion sobre el temblor registrado en Chile hoy 9 de diciembre segun el CSN.",
+      "title": "Temblor en Chile hoy 9 de diciembre: Epicentro del sismo según CSN",
+      "url": "https://rpp.pe/mundo/chile/temblor-en-chile-hoy-8-de-diciembre-epicentro-del-sismo-segun-csn-live-3751",
+      "why_it_matters": "Permite conocer la actividad sismica en la region vecina."
+    },
+    {
       "category": "other",
       "id": "d06e9b8957eb6e7d268c",
       "priority": 40,
@@ -7091,6 +7559,18 @@
       "title": "‘Drowning in debt’: Two British sisters see little hope after university",
       "url": "https://www.aljazeera.com/news/2026/12/8/drowning-in-debt-two-british-sisters-see-little-hope-after-university?traffic_source=rss",
       "why_it_matters": "Refleja los desafíos económicos globales que enfrentan los jóvenes graduados universitarios frente al endeudamiento y la falta de empleo."
+    },
+    {
+      "category": "politics",
+      "id": "1bb1127042b13d5c8af8",
+      "priority": 40,
+      "published_at": "2026-12-08T12:11:14Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "El senador colombiano Luis Carlos Rúa destaca en la política de su país y es considerado una estrella emergente por la revista Time tras denunciar la corrupción disfrazado de elefante blanco.",
+      "title": "Luis Carlos Rúa, el senador colombiano que se disfraza de elefante blanco y al que la revista Time considera una \"estrella emergente\"",
+      "url": "https://www.bbc.com/mundo/articles/ckd71xdq5pleo?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Ilustra métodos innovadores de participación y fiscalización política en América Latina."
     },
     {
       "category": "other",
@@ -9517,6 +9997,18 @@
       "why_it_matters": "Refleja el debate ético global sobre el uso de la tecnología militar y la inteligencia artificial en conflictos modernos."
     },
     {
+      "category": "other",
+      "id": "9e59a72482915f21b6df",
+      "priority": 35,
+      "published_at": "2026-12-09T22:00:34Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Real Madrid visitó al Arsenal en el Emirates Stadium por la fase liga de la Champions League.",
+      "title": "Real Madrid vs Arsenal: incidencias del partido en el Emirates Stadium por la Champions League",
+      "url": "https://rpp.pe/futbol/champions-league/real-madrid-vs-arsenal-en-vivo-a-que-hora-juegan-y-donde-ver-fecha-6-fase-liga-champions-league-via-espn-partidos-de-hoy-noticia-1721747",
+      "why_it_matters": "Enfrentamiento destacado entre clubes europeos de primer nivel."
+    },
+    {
       "category": "security",
       "id": "1226529b786af8b41a2a",
       "priority": 35,
@@ -9671,6 +10163,138 @@
       "title": "‘Expel invaders’: The dangerous promises of Spain’s far-right Vox party",
       "url": "https://www.aljazeera.com/news/2026/11/20/what-is-vox-and-how-did-spains-far-right-party-rise-to-prominence?traffic_source=rss",
       "why_it_matters": "Refleja el auge de los movimientos de extrema derecha y su discurso sobre inmigración en la política europea actual."
+    },
+    {
+      "category": "other",
+      "id": "efb0ad779c60a21ea635",
+      "priority": 30,
+      "published_at": "2026-12-10T01:00:01Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Universitario y Atenea se enfrentan en Villa El Salvador por la fecha 9 de la Liga Peruana de Vóley.",
+      "title": "Universitario vs Atenea EN VIVO: juegan en Villa El Salvador por la fecha 9 de la Liga Peruana de Vóley",
+      "url": "https://rpp.pe/voley/mas-voley/universitario-vs-atenea-en-vivo-a-que-hora-juegan-y-donde-ver-fecha-9-fase-1-liga-peruana-de-voley-2026-2027-via-latina-y-youtube-voley-noticia-1721853",
+      "why_it_matters": "Mantiene informados a los seguidores del deporte nacional y del voleibol peruano."
+    },
+    {
+      "category": "other",
+      "id": "f59b06714e23b9d5e902",
+      "priority": 30,
+      "published_at": "2026-12-10T00:56:24Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Programaci3n de la fecha 10 de la Fase 1 de la Liga Peruana de V3ley, incluyendo el partido San Mart3n contra Regatas.",
+      "title": "Con el San Martín vs Regatas: conoce la programación de la fecha 10 de la Fase 1 de la Liga Peruana de Vóley",
+      "url": "https://rpp.pe/voley/mas-voley/programacion-de-la-fecha-10-de-la-etapa-1-de-liga-peruana-de-voley-2026-2027-en-vivo-partidos-fechas-y-horarios-alianza-lima-universitario-san-martin-regatas-lima-noticia-1722052",
+      "why_it_matters": "Informa a los aficionados sobre los horarios y fechas de los partidos del voleibol nacional."
+    },
+    {
+      "category": "security",
+      "id": "d63951be665e0f7955d9",
+      "priority": 30,
+      "published_at": "2026-12-09T22:26:58Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Un ataque con dron dirigido presuntamente contra el presidente colombiano dejo un saldo de una mujer muerta tras estrellarse cerca de su objetivo.",
+      "title": "One killed in drone attack that Colombian president says targeted him",
+      "url": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss",
+      "why_it_matters": "Representa un grave incidente de seguridad en la region sudamericana con posibles repercusiones geopoliticas."
+    },
+    {
+      "category": "other",
+      "id": "4147d710b81a45f278dd",
+      "priority": 30,
+      "published_at": "2026-12-09T22:10:15Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "El Real Madrid venció al Arsenal 4-2 y Kylian Mbappé rompió un récord de la Liga de Campeones previamente ostentado por Messi.",
+      "title": "Mbappe breaks Messi’s Champions League record as Real Madrid beat Arsenal",
+      "url": "https://www.aljazeera.com/sports/2026/12/9/mbappe-breaks-messis-champions-league-record-as-real-madrid-beat-arsenal?traffic_source=rss",
+      "why_it_matters": "Representa un hito deportivo relevante en el fútbol europeo de clubes."
+    },
+    {
+      "category": "other",
+      "id": "f9fd3437ad6d98fb7054",
+      "priority": 30,
+      "published_at": "2026-12-09T22:05:03Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Borussia Dortmund venció 2-1 a Inter con un gol agónico en la UEFA Champions League.",
+      "title": "Champions League: Borussia Dortmund lo dio vuelta ante Inter y venció por 2 a 1 con gol agónico",
+      "url": "https://rpp.pe/futbol/ligas-internacionales/champions-league-se-enfrentan-borussia-dortmund-e-inter-por-la-fecha-6-noticia-1721802",
+      "why_it_matters": "Es un resultado relevante para el desarrollo del torneo europeo de clubes."
+    },
+    {
+      "category": "other",
+      "id": "116bb15ac1f2f56b5582",
+      "priority": 30,
+      "published_at": "2026-12-09T22:05:03Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Stuttgart cayó derrotado por 1-0 frente al Lille en la UEFA Champions League.",
+      "title": "Champions League: Stuttgart sufrió una derrota por 1-0 ante Lille con el gol de Ayase Ueda",
+      "url": "https://rpp.pe/futbol/ligas-internacionales/champions-league-lille-se-enfrentara-a-stuttgart-por-la-fecha-6-noticia-1721807",
+      "why_it_matters": "Muestra el rendimiento de los equipos en la fase actual de la competencia europea."
+    },
+    {
+      "category": "other",
+      "id": "f9219eddef457ccbf85b",
+      "priority": 30,
+      "published_at": "2026-12-09T21:09:38Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Cruz Azul y Chivas se enfrentan en el primer partido de la final de la Liga MX en el estadio Banorte.",
+      "title": "Liga MX: Cruz Azul y Chivas juegan el primer partido de la final",
+      "url": "https://rpp.pe/futbol/ligas-internacionales/liga-mx-cruz-azul-y-chivas-juegan-el-primer-partido-de-la-final-noticia-1722020",
+      "why_it_matters": "Es un evento deportivo internacional de interés limitado para la audiencia general en el Perú."
+    },
+    {
+      "category": "other",
+      "id": "1a5ed4440a19df20b457",
+      "priority": 30,
+      "published_at": "2026-12-09T19:29:47Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Ocho migrantes cubanos expulsados por Estados Unidos hacia la República Centroafricana denuncian encontrarse en un limbo jurídico y temer por sus vidas.",
+      "title": "\"Tememos por nuestra vida\": los cubanos expulsados por EE.UU. que viven en un limbo en República Centroafricana",
+      "url": "https://www.bbc.com/mundo/articles/cjwy5202xv92o?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Refleja la situación internacional de migrantes afectados por políticas de deportación."
+    },
+    {
+      "category": "other",
+      "id": "83013b83fce0007b5dbd",
+      "priority": 30,
+      "published_at": "2026-12-09T17:36:20Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "La subasta de la icónica prenda de la princesa Diana alcanzó US$7,1 millones, superando el precio esperado.",
+      "title": "El \"vestido de la venganza\": por qué se llama así la icónica prenda que lució la princesa Diana de Gales y que se subastó por US$5,8 millones",
+      "url": "https://www.bbc.com/mundo/articles/c624l137qypo?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Refleja el valor histórico y cultural de objetos emblemáticos."
+    },
+    {
+      "category": "economy",
+      "id": "7abc3dca207fa222b5a0",
+      "priority": 30,
+      "published_at": "2026-12-09T10:59:39Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Cotización del dólar blue en Argentina para este miércoles 9 de diciembre.",
+      "title": "Argentina: dólar blue hoy a cuánto cotiza este miércoles 09 de diciembre",
+      "url": "https://rpp.pe/mundo/argentina/argentina-dolar-blue-hoy-a-cuanto-cotiza-este-miercoles-09-de-diciembre-noticia-1721923",
+      "why_it_matters": "Permite conocer el estado cambiario en Argentina, de interés regional."
+    },
+    {
+      "category": "security",
+      "id": "fd4e131c443ca5cca1f7",
+      "priority": 30,
+      "published_at": "2026-12-08T23:55:55Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Conmoción en Estados Unidos por la muerte a golpes de un chef inmigrante chino en el metro de Nueva York a manos de tres adolescentes.",
+      "title": "Qué se sabe sobre la muerte a golpes de un chef chino en el metro de Nueva York que conmociona a EE.UU.",
+      "url": "https://www.bbc.com/mundo/articles/c6y4j20gd1vpo?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Refleja problemas de seguridad urbana e incidentes violentos en el transporte público de EE. UU."
     },
     {
       "category": "other",
@@ -11450,6 +12074,18 @@
     },
     {
       "category": "other",
+      "id": "79d6d1e734c38edb0a2c",
+      "priority": 25,
+      "published_at": "2026-12-10T00:32:07Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Transmisi3n en vivo del partido entre Vakifbank y Sesi Volei Bauru por la fecha 3 del Mundial de Clubes de V3ley 2026.",
+      "title": "Vakifbank vs Sesi Volei Bauru EN VIVO: ¿a qué hora juegan y dónde ver la fecha 3 del Mundial de Clubes de Vóley 2026?",
+      "url": "https://rpp.pe/voley/mas-voley/vakifbank-vs-sesi-volei-bauru-en-vivo-a-que-hora-juegan-y-donde-ver-partido-fecha-3-mundial-de-clubes-de-voley-2026-via-dsports-y-vbtv-gratis-voley-en-vivo-noticia-1722049",
+      "why_it_matters": "De inter3s para los seguidores del voleibol internacional y competencias globales."
+    },
+    {
+      "category": "other",
       "id": "be8d4e74211756d09e64",
       "priority": 25,
       "published_at": "2026-12-08T22:00:11Z",
@@ -11627,6 +12263,54 @@
       "title": "Migrants caravan in Mexico walks towards US border",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/11/21/migrants-caravan-in-mexico-walks-towards-us-border?traffic_source=rss",
       "why_it_matters": "Ilumina la dinámica migratoria en el continente americano, aunque de impacto limitado para el lector peruano."
+    },
+    {
+      "category": "other",
+      "id": "7172aa07b10edc89b2ba",
+      "priority": 20,
+      "published_at": "2026-12-09T22:59:20Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Se analiza el impacto y la efectividad de la prohibicion de redes sociales para menores de 16 anos implementada en Australia.",
+      "title": "One year on, has Australia’s social media ban for under-16s worked?",
+      "url": "https://www.aljazeera.com/news/2026/12/9/one-year-on-has-australias-social-media-ban-for-under-16s-worked?traffic_source=rss",
+      "why_it_matters": "Muestra una tendencia global sobre la regulacion tecnologica y la proteccion de menores que podria influir en otras naciones."
+    },
+    {
+      "category": "other",
+      "id": "aed1a2c9faddf9a550fc",
+      "priority": 20,
+      "published_at": "2026-12-09T22:18:06Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "El famoso vestido negro de venganza de la princesa Diana se vendió en una subasta por poco menos de 7,2 millones de dólares.",
+      "title": "Princess Diana’s ‘revenge dress’ sells for $7.2m, setting a world record",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/princess-dianas-revenge-dress-sells-for-7-2m-setting-a-world-record?traffic_source=rss",
+      "why_it_matters": "Marca un récord mundial para una prenda asociada a la realeza en el mercado de subastas."
+    },
+    {
+      "category": "other",
+      "id": "e85e3a2053cfe8d2ed55",
+      "priority": 20,
+      "published_at": "2026-12-09T22:00:06Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Porto venció 2-1 a Liverpool con un gol agónico en un partido de la UEFA Champions League.",
+      "title": "Champions League: Porto logró dar vuelta el marcador y vencer 2-1 a Liverpool con gol agónico",
+      "url": "https://rpp.pe/futbol/ligas-internacionales/champions-league-por-la-fecha-6-liverpool-recibira-a-porto-noticia-1721800",
+      "why_it_matters": "Es relevante para los aficionados al fútbol internacional y seguidores de la Champions League."
+    },
+    {
+      "category": "other",
+      "id": "875df8c1a863395051c5",
+      "priority": 20,
+      "published_at": "2026-12-09T21:00:19Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Zendaya utilizó un atuendo inspirado en el mundo submarino y una pieza de Alexander McQueen en la premier de 'Dune: Part III'.",
+      "title": "Zendaya lleva la moda a otro nivel con un atuendo inspirado en un mundo submarino en la premier de 'Dune: Part III'",
+      "url": "https://rpp.pe/famosos/celebridades/dune-part-iii-zendaya-luce-atuendo-inspirado-en-un-mundo-submarino-durante-la-premier-en-londres-fotos-noticia-1722015",
+      "why_it_matters": "Trata sobre entretenimiento internacional y moda de Hollywood sin impacto local directo."
     },
     {
       "category": "other",
@@ -12494,6 +13178,30 @@
     },
     {
       "category": "other",
+      "id": "0ae2ad3a25a57ac4f2d3",
+      "priority": 15,
+      "published_at": "2026-12-09T22:00:07Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Lens derrotó 4-0 a FK Bodo/Glimt en la UEFA Champions League gracias a dos goles de Florian Thauvin.",
+      "title": "Champions League: Florian Thauvin impulsó la victoria 4-0 de Lens frente a FK Bodo/Glimt con dos goles",
+      "url": "https://rpp.pe/futbol/ligas-internacionales/champions-league-lens-y-fk-bodo-glimt-se-encuentran-en-la-fecha-6-noticia-1721799",
+      "why_it_matters": "Mantiene informados a los seguidores del fútbol europeo sobre los resultados del torneo."
+    },
+    {
+      "category": "other",
+      "id": "ab2a6d1498bf21453926",
+      "priority": 15,
+      "published_at": "2026-12-09T22:00:05Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "LASK Linz y Fenerbahçe empataron 2-2 en un encuentro correspondiente a la UEFA Champions League.",
+      "title": "Champions League: LASK Linz y Fenerbahçe firman un empate en dos",
+      "url": "https://rpp.pe/futbol/ligas-internacionales/champions-league-lask-linz-y-fenerbahce-se-miden-por-la-fecha-6-noticia-1721803",
+      "why_it_matters": "Actualiza la tabla y los resultados para los seguidores de la competición."
+    },
+    {
+      "category": "other",
       "id": "a91eff2ac7b561fc170e",
       "priority": 15,
       "published_at": "2026-12-08T19:20:25Z",
@@ -12587,6 +13295,18 @@
       "title": "Estrenos de Películas hoy 19 de noviembre del 2026",
       "url": "https://rpp.pe/cine/cartelera/estrenos-de-peliculas-hoy-19-de-noviembre-del-2026-noticia-1718521",
       "why_it_matters": "Informa al público sobre las nuevas opciones de entretenimiento en streaming en el país."
+    },
+    {
+      "category": "other",
+      "id": "0b61a187b3f21b153604",
+      "priority": 10,
+      "published_at": "2026-12-09T23:29:19Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "El Porto vencio 2-1 al Liverpool en Anfield con goles de Pepe y Borja Sainz despues de que Florian Wirtz adelantara a los locales en la Champions League.",
+      "title": "Porto rally to stun Liverpool in 2-1 Champions League comeback win",
+      "url": "https://www.aljazeera.com/sports/2026/12/9/porto-rally-to-stun-liverpool-in-2-1-champions-league-comeback-win?traffic_source=rss",
+      "why_it_matters": "Es un resultado destacado del futbol europeo de interes general para aficionados al deporte."
     },
     {
       "category": "other",
@@ -12865,7 +13585,7 @@
       "why_it_matters": "Ofrece una perspectiva humana sobre condiciones médicas poco habladas y la salud mental."
     }
   ],
-  "generated_at": "2026-12-08T22:10:50.448883Z",
+  "generated_at": "2026-12-10T01:12:35.749070Z",
   "schema_version": 1,
   "source_failures": []
 }
