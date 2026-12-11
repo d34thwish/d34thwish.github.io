@@ -25,6 +25,42 @@
       "why_it_matters": "Mantiene informada a la población sobre eventos sísmicos recientes y zonas afectadas."
     },
     {
+      "category": "alert",
+      "id": "dcfb74e7516c8ece2779",
+      "priority": 90,
+      "published_at": "2026-12-11T03:13:00Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El ministro de Defensa informó que Piura soporta su lluvia más intensa con más de 100 milímetros caídos y alertó sobre otra tormenta inminente.",
+      "title": "Piura soporta \"por lejos\" su lluvia más intensa, alerta el ministro de Defensa",
+      "url": "https://rpp.pe/peru/piura/lluvias-en-piura-ministro-de-defensa-alerta-tormenta-record-noticia-1722238",
+      "why_it_matters": "Permite a la población tomar precauciones urgentes ante una emergencia climática severa en curso."
+    },
+    {
+      "category": "politics",
+      "id": "9d5cd7a73312f05ea503",
+      "priority": 90,
+      "published_at": "2026-12-11T02:54:06Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "La Junta Nacional de Justicia destituyó al juez Richard Concepción Carhuancho por faltas disciplinarias.",
+      "title": "JNJ destituye al juez Richard Concepción Carhuancho por faltas disciplinarias muy graves",
+      "url": "https://rpp.pe/lima/judiciales/richard-concepcion-carhuancho-junta-nacional-de-justicia-lo-destituye-por-faltas-disciplinarias-muy-graves-noticia-1722235",
+      "why_it_matters": "Impacta de forma directa en el sistema de justicia y los casos emblemáticos que manejaba."
+    },
+    {
+      "category": "alert",
+      "id": "ac715c5317895630d887",
+      "priority": 90,
+      "published_at": "2026-12-11T00:56:51Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Un paro minero bloquea vías en Ayacucho, Ica y Arequipa, dejando cerca de mil unidades varadas y riesgo de desabastecimiento.",
+      "title": "Paro minero bloquea vías del sur: cerca de mil unidades están varadas y advierten posible desabastecimiento",
+      "url": "https://rpp.pe/peru/actualidad/paro-minero-bloquea-vias-del-sur-cerca-de-mil-unidades-estan-varadas-y-advierten-posible-desabastecimiento-noticia-1722224",
+      "why_it_matters": "Genera interrupciones en el transporte interprovincial y posibles alzas en precios de alimentos y GLP."
+    },
+    {
       "category": "security",
       "id": "7f1cc0ab7cc29f1efe2a",
       "priority": 90,
@@ -191,6 +227,102 @@
       "title": "Corte de agua en Lima hoy 20 de noviembre: Distritos y horarios afectados",
       "url": "https://rpp.pe/lima/obras/corte-de-agua-en-lima-hoy-20-de-noviembre-distritos-y-horarios-afectados-noticia-1718717",
       "why_it_matters": "Es fundamental para que los ciudadanos de las zonas afectadas tomen precauciones y almacenen agua."
+    },
+    {
+      "category": "alert",
+      "id": "4c2d29c16fc03d1b7abd",
+      "priority": 85,
+      "published_at": "2026-12-11T03:31:04Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El Senamhi advirtió que las lluvias en Piura podrían superar los 140 milímetros, con precipitaciones intensas principalmente durante la madrugada.",
+      "title": "Senamhi advierte que lluvias en Piura podrían superar los 140 milímetros hasta la madrugada",
+      "url": "https://rpp.pe/peru/piura/lluvias-en-piura-senamhi-advierte-que-podrian-superar-los-140-milimetros-durante-la-noche-noticia-1722241",
+      "why_it_matters": "Es crucial para alertar a la población y autoridades locales sobre posibles inundaciones y daños en la región norte del país."
+    },
+    {
+      "category": "politics",
+      "id": "806b7fcebcf933e8d9e4",
+      "priority": 85,
+      "published_at": "2026-12-11T03:25:55Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Anutin Charnvirakul gana la moción de no confianza con el respaldo de 346 legisladores.",
+      "title": "Thai prime minister survives no-confidence vote",
+      "url": "https://www.aljazeera.com/news/2026/12/11/thai-prime-minister-survives-no-confidence-vote?traffic_source=rss",
+      "why_it_matters": "El resultado consolida su liderazgo y afecta la política tailandesa."
+    },
+    {
+      "category": "environment",
+      "id": "d23bab79c5bd7f432c58",
+      "priority": 85,
+      "published_at": "2026-12-11T03:22:00Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Lluvias intensas y tormentas eléctricas golpean varios distritos de la región Piura, causando inundaciones en calles de Sullana, Catacaos y Piura.",
+      "title": "Lluvias intensas golpean a Piura con tormenta eléctrica y se prevé nueva precipitación fuerte durante la madrugada",
+      "url": "https://rpp.pe/peru/actualidad/intensas-lluvias-golpean-a-piura-y-provoca-inundaciones-sullana-y-catacaos-live-3754",
+      "why_it_matters": "Afecta directamente la seguridad e infraestructura de los habitantes locales y se prevén más precipitaciones."
+    },
+    {
+      "category": "environment",
+      "id": "bb53baf85566ac27eeb1",
+      "priority": 85,
+      "published_at": "2026-12-11T03:03:56Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Lluvias torrenciales provocaron inundaciones en Piura, Sullana y Catacaos, con pronóstico de continuar.",
+      "title": "Lluvias torrenciales inundan calles de Piura, Sullana y Catacaos [VIDEO]",
+      "url": "https://rpp.pe/peru/piura/lluvias-torrenciales-inundan-calles-de-piura-sullana-y-catacaos-video-noticia-1722237",
+      "why_it_matters": "Afecta directamente la seguridad y la infraestructura de los ciudadanos en la región norte."
+    },
+    {
+      "category": "politics",
+      "id": "bbf4745a671afcd73db2",
+      "priority": 85,
+      "published_at": "2026-12-11T02:45:56Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Gadi Eisenkot reemplaza a Netanyahu como primer ministro de Israel. ¿Podrían cambiar las cosas para los palestinos?",
+      "title": "Netanyahu is out. So what’s next for Palestinians?",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/netanyahu-is-out-so-whats-next-for-palestinians?traffic_source=rss",
+      "why_it_matters": "El nuevo liderazgo puede influir en el proceso de paz y las relaciones con Palestina."
+    },
+    {
+      "category": "environment",
+      "id": "a140a1cc2146a70b9bba",
+      "priority": 85,
+      "published_at": "2026-12-11T02:03:15Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El alcalde de Piura advirtió sobre intensas lluvias y el posible colapso de centros de salud por casos de dengue, señalando falta de transferencias estatales.",
+      "title": "Alcalde de Piura advierte que se vienen meses de intensas lluvias: \"Tenemos que prepararnos para lo peor\"",
+      "url": "https://rpp.pe/peru/piura/alcalde-de-piura-advierte-que-se-vienen-meses-de-intensas-lluvias-tenemos-que-prepararnos-para-lo-peor-noticia-1722233",
+      "why_it_matters": "Es vital para la prevención de desastres naturales y la salud pública en la región norteña ante la inminente temporada de lluvias."
+    },
+    {
+      "category": "economy",
+      "id": "2d251ff44d1b19dc6b97",
+      "priority": 85,
+      "published_at": "2026-12-11T00:32:31Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El BCRP mantuvo la tasa de interés de referencia en 4,50% a pesar de que la inflación anual superó el 6% en noviembre.",
+      "title": "BCRP mantiene tasa de interés de referencia en 4,50% pese al fuerte avance de la inflación en noviembre",
+      "url": "https://rpp.pe/economia/economia/bcrp-mantiene-tasa-de-interes-en-450-pese-al-repunte-de-la-inflacion-en-noviembre-noticia-1722222",
+      "why_it_matters": "Afecta directamente el costo de los créditos y la economía nacional en un contexto inflacionario."
+    },
+    {
+      "category": "environment",
+      "id": "50131b1efc08fec58cfa",
+      "priority": 85,
+      "published_at": "2026-12-10T23:13:57Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Una intensa lluvia en Piura anegó varias urbanizaciones, ingresando agua mezclada con desagüe a las viviendas de El Chilcal.",
+      "title": "Vecinos de El Chilcal vuelven a perder sus pertenencias por aniegos tras intensa lluvia en Piura",
+      "url": "https://rpp.pe/peru/piura/piura-lluvia-de-40-minutos-inunda-seis-urbanizaciones-en-el-chilcal-noticia-1722213",
+      "why_it_matters": "Afecta directamente la seguridad y salud de los habitantes locales, evidenciando problemas recurrentes de infraestructura."
     },
     {
       "category": "alert",
@@ -911,6 +1043,54 @@
       "title": "Más del 80 % de las víctimas de violencia en el Perú son mujeres, advierte ONG CHS Alternativo",
       "url": "https://rpp.pe/peru/actualidad/mas-del-80-de-las-victimas-de-violencia-en-el-peru-son-mujeres-advierte-ong-chs-alternativo-noticia-1718606",
       "why_it_matters": "Visibiliza la gravedad de la violencia de género en el país y la necesidad de un tratamiento informativo adecuado."
+    },
+    {
+      "category": "alert",
+      "id": "d664069de3456a32ca0c",
+      "priority": 80,
+      "published_at": "2026-12-11T03:39:58Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Se registran lluvias intensas y tormentas eléctricas en Olmos y Motupe, en la región Lambayeque, dejando calles y avenidas inundadas.",
+      "title": "Lambayeque: lluvias intensas se registran esta noche en Olmos y Motupe [VIDEO]",
+      "url": "https://rpp.pe/peru/lambayeque/lambayeque-lluvias-intensas-se-registran-esta-noche-en-olmos-y-motupe-noticia-1722239",
+      "why_it_matters": "Afecta directamente la movilidad y seguridad de los habitantes debido a los anegamientos repentinos."
+    },
+    {
+      "category": "security",
+      "id": "e34509a04578b0b26d4d",
+      "priority": 80,
+      "published_at": "2026-12-11T02:23:25Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Salman Rushdi, atacante que apoyó a Hezbollah, recibe 10 años más de prisión.",
+      "title": "Salman Rushdi attacker gets 10 more years for aiding Hezbollah",
+      "url": "https://www.aljazeera.com/news/2026/12/11/salman-rushdi-attacker-gets-10-more-years-for-aiding-hezbollah?traffic_source=rss",
+      "why_it_matters": "Refuerza la lucha contra el terrorismo internacional y muestra la respuesta judicial de EE. UU."
+    },
+    {
+      "category": "security",
+      "id": "bdac4f730ef7fdbcca12",
+      "priority": 80,
+      "published_at": "2026-12-11T02:04:58Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "EE. UU. y Corea del Sur reanudan conversaciones sobre submarinos nucleares y combustible.",
+      "title": "US, South Korea agree to resume nuclear submarine and fuel talks",
+      "url": "https://www.aljazeera.com/news/2026/12/11/us-south-korea-agree-to-resume-nuclear-submarine-and-fuel-talks?traffic_source=rss",
+      "why_it_matters": "Impacta la estabilidad regional y la proliferación nuclear."
+    },
+    {
+      "category": "security",
+      "id": "4d8c9fa2c2152238de65",
+      "priority": 80,
+      "published_at": "2026-12-10T17:57:10Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "México enfrenta medio millón de muertos y 130.000 desaparecidos tras 20 años de guerra contra el narcotráfico, con un ejército militarizado.",
+      "title": "Medio millón de muertos, 130.000 desaparecidos y un país militarizado: el alto costo de la guerra contra el narco iniciada hace 20 años en México",
+      "url": "https://www.bbc.com/mundo/articles/cq9vw2ggj2lno?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "El alto costo humano y militar afecta la estabilidad y la percepción de seguridad en la región."
     },
     {
       "category": "economy",
@@ -1691,6 +1871,54 @@
       "title": "Corte de agua en Lima hoy 19 de noviembre: Distritos y horarios afectados",
       "url": "https://rpp.pe/lima/obras/corte-de-agua-en-lima-hoy-19-de-noviembre-distritos-y-horarios-afectados-noticia-1718505",
       "why_it_matters": "Es fundamental para que los afectados tomen precauciones y almacenen agua adecuadamente."
+    },
+    {
+      "category": "politics",
+      "id": "cf297b8e9b9b81d931d0",
+      "priority": 75,
+      "published_at": "2026-12-11T01:35:33Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El Congreso tiene pendientes cinco proyectos de ley relacionados con la reelección de alcaldes y restricciones desde listas de regidores.",
+      "title": "Reelección encubierta: los cinco proyectos de ley que el Congreso tiene pendientes de debate",
+      "url": "https://rpp.pe/politica/elecciones/reeleccion-encubierta-los-cinco-proyectos-de-ley-que-el-congreso-tiene-pendientes-de-debate-noticia-1722204",
+      "why_it_matters": "Define las reglas electorales futuras para las autoridades municipales y la continuidad en la gestión pública local."
+    },
+    {
+      "category": "politics",
+      "id": "cda063c57afb6c4b74b1",
+      "priority": 75,
+      "published_at": "2026-12-11T01:09:28Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El ministro de Vivienda instó a los mineros a formalizarse mediante la Ley MAPE y descartó dar marcha atrás con el Reinfo.",
+      "title": "Ministro de Vivienda pide a mineros acogerse a la Ley MAPE: \"No hay marcha atrás con el Reinfo\"",
+      "url": "https://rpp.pe/politica/gobierno/ministro-de-vivienda-sobre-el-reinfo-no-hay-marcha-atras-noticia-1722228",
+      "why_it_matters": "Define la postura del gobierno frente a las protestas y la formalización minera en el sur del país."
+    },
+    {
+      "category": "economy",
+      "id": "4153641178aa3c57df51",
+      "priority": 75,
+      "published_at": "2026-12-10T22:00:16Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "La Comisión de Economía evaluará nuevamente proyectos de ley para permitir un retiro extraordinario de hasta 4 UIT de las AFP ante El Niño.",
+      "title": "Retiro AFP por El Niño sigue en carrera: proyectos de hasta S/22 000 volverán a evaluarse en la Comisión de Economía",
+      "url": "https://rpp.pe/economia/economia/retiro-de-afp-por-el-nino-sigue-en-carrera-proyectos-de-hasta-s-22-000-volveran-a-evaluarse-en-la-comision-de-economia-noticia-1722190",
+      "why_it_matters": "Impacta directamente en el ahorro previsional y la liquidez de los trabajadores peruanos frente a crisis climáticas."
+    },
+    {
+      "category": "politics",
+      "id": "cdd77f83e82f1a4b64ec",
+      "priority": 75,
+      "published_at": "2026-12-10T21:55:29Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "La Cámara de Diputados aprobó suspender por 120 días al legislador Julián Pérez Mallqui, investigado por presunta agresión.",
+      "title": "Pleno de la Cámara de Diputados aprueba suspender por 120 días a Julián Pérez Mallqui",
+      "url": "https://rpp.pe/politica/congreso/julian-perez-mallqui-pleno-de-la-camara-de-diputados-aprueba-suspender-por-120-dias-noticia-1722201",
+      "why_it_matters": "Muestra decisiones disciplinarias en el ámbito político nacional peruano frente a denuncias de violencia."
     },
     {
       "category": "alert",
@@ -2591,6 +2819,90 @@
       "title": "México, EE.UU. y Bolivia pierden su estatus de países libres de sarampión tras registrar miles de casos y decenas de muertes",
       "url": "https://www.bbc.com/mundo/articles/cq2e8xemzgpro?at_medium=RSS&at_campaign=rss",
       "why_it_matters": "Advierte sobre el resurgimiento de enfermedades prevenibles en la región americana, lo que podría representar un riesgo sanitario general."
+    },
+    {
+      "category": "other",
+      "id": "b04fc09af20ee2e6b295",
+      "priority": 70,
+      "published_at": "2026-12-11T02:34:38Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Tendencias de cabello para 2027 según hairstylist de celebridades.",
+      "title": "¿Qué tendencias de cabello predominarán en 2027? Hablamos con Irinel de León, hairstylist de Rosalía, Hailey Bieber y Kendall Jenner",
+      "url": "https://rpp.pe/cultura/mas-cultura/que-tendencias-de-cabello-predominaran-en-2027-hablamos-con-irinel-de-leon-hairstylist-de-las-celebridades-noticia-1722234",
+      "why_it_matters": "Ayuda a elegir estilo para las fiestas de fin de año."
+    },
+    {
+      "category": "politics",
+      "id": "e1aa3a4b01f29f007344",
+      "priority": 70,
+      "published_at": "2026-12-11T01:50:51Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Legisladores estadounidenses critican al CEO de Nvidia tras audiencia clasificada.",
+      "title": "US lawmakers blast Nvidia CEO after classified hearing",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/us-lawmakers-blast-nvidia-ceo-after-classified-hearing?traffic_source=rss",
+      "why_it_matters": "Ilustra la regulación de la industria tecnológica y la supervisión gubernamental."
+    },
+    {
+      "category": "politics",
+      "id": "d48e757274cf810b42c6",
+      "priority": 70,
+      "published_at": "2026-12-10T23:51:09Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Gadi Eisenkot es nombrado nuevo primer ministro de Israel tras vencer a Netanyahu en el Parlamento.",
+      "title": "Gadi Eisenkot se convierte en el nuevo primer ministro de Israel en reemplazo de Netanyahu tras ganar la votación en el Parlamento",
+      "url": "https://www.bbc.com/mundo/articles/c5rmg0ewwl11o?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "El cambio de liderazgo puede alterar la política interna y las relaciones internacionales de Israel."
+    },
+    {
+      "category": "environment",
+      "id": "9426fa240543805c5407",
+      "priority": 70,
+      "published_at": "2026-12-10T22:12:59Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Vecinos de Ignacio Merino en Piura denuncian fallas en el drenaje y la operación de motobombas tras nuevas lluvias.",
+      "title": "Piura: vecinos de Ignacio Merino denuncian fallas en los sistemas de drenaje tras nuevas lluvias",
+      "url": "https://rpp.pe/peru/actualidad/piura-vecinos-de-ignacio-merino-denuncian-fallas-en-los-sistemas-de-drenaje-tras-nuevas-lluvias-noticia-1722195",
+      "why_it_matters": "Evidencia problemas críticos en la infraestructura urbana frente a eventos climáticos en el norte del país."
+    },
+    {
+      "category": "politics",
+      "id": "b795128bf191c0f574c8",
+      "priority": 70,
+      "published_at": "2026-12-10T21:54:22Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "La Junta Nacional de Justicia present&oacute; discrepancias internas tras eliminar una pregunta de un examen, lo que permiti&oacute; a un aspirante continuar en el concurso para dirigir la ONPE.",
+      "title": "Discrepancias en la JNJ sobre las reglas y evaluación de conocimientos de los aspirantes a dirigir la ONPE",
+      "url": "https://rpp.pe/politica/elecciones/discrepancias-en-la-jnj-sobre-las-reglas-y-evaluacion-de-conocimientos-de-los-aspirantes-a-dirigir-la-onpe-noticia-1719329",
+      "why_it_matters": "Afecta la transparencia y los procesos de selecci&oacute;n en instituciones electorales clave del Estado peruano."
+    },
+    {
+      "category": "security",
+      "id": "b93d7af9df704fdfa255",
+      "priority": 70,
+      "published_at": "2026-12-10T17:38:37Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Vladimir Putin afirmó que la conquista del este de Ucrania es inevitable a pesar del lento avance y prometió continuar el conflicto.",
+      "title": "Putin asegura que la conquista del este de Ucrania es \"inevitable\" pese al lento avance de la guerra",
+      "url": "https://www.bbc.com/mundo/articles/c5x2wdxm0mkdo?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "La prolongación del conflicto en Ucrania afecta la geopolítica global y los mercados internacionales."
+    },
+    {
+      "category": "security",
+      "id": "270d801296cada2de8a5",
+      "priority": 70,
+      "published_at": "2026-12-10T04:59:25Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Periodista de la BBC relata su experiencia en la guerra de Ucrania, destacando el momento más aterrador.",
+      "title": "He cubierto la guerra en Ucrania desde el principio y este fue el momento más aterrador",
+      "url": "https://www.bbc.com/mundo/articles/cmglrpn4yp1do?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Ilustra la realidad del conflicto ucraniano y su impacto humano."
     },
     {
       "category": "environment",
@@ -4021,6 +4333,102 @@
       "why_it_matters": "Mantiene informada a la ciudadanía sobre la actividad sísmica reciente en el país."
     },
     {
+      "category": "other",
+      "id": "89f89ee4e135ff277c96",
+      "priority": 60,
+      "published_at": "2026-12-11T02:31:17Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Comentario de Franco Navarro sobre la revancha Alianza-Universitario.",
+      "title": "Franco Navarro Mandayo sobre la revancha entre Alianza y Universitario: \"Esperemos que sea un buen arbitraje\"",
+      "url": "https://rpp.pe/futbol/descentralizado/alianza-lima-franco-navarro-mandayo-sobre-la-revancha-ante-universitario-esperemos-que-sea-un-buen-arbitraje-noticia-1722230",
+      "why_it_matters": "Importante para los seguidores del fútbol peruano."
+    },
+    {
+      "category": "politics",
+      "id": "d6d1269c50b020ab4e1a",
+      "priority": 60,
+      "published_at": "2026-12-11T01:12:52Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El gobernador de Piura, Luis Neyra, protagonizó un altercado con diputados en el Congreso tras defender su gestión ante la emergencia por lluvias.",
+      "title": "Gobernador de Piura protagoniza altercado con diputados en el Congreso: \"No tienen derecho a insultar\" [VIDEO]",
+      "url": "https://rpp.pe/politica/congreso/luis-neyra-gobernador-de-piura-protagoniza-altercado-con-diputados-durante-su-presentacion-en-el-congreso-noticia-1722223",
+      "why_it_matters": "Muestra las tensiones políticas entre autoridades regionales y el poder legislativo en el contexto de crisis."
+    },
+    {
+      "category": "security",
+      "id": "1d8bea5517f315723daf",
+      "priority": 60,
+      "published_at": "2026-12-11T00:43:19Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El administrador de Alianza Lima denunció que el plantel sufrió agresiones por parte de un dirigente de Universitario en el Estadio Monumental.",
+      "title": "Alfredo Arosemena: \"Dirigente de Universitario invadió la cancha y agredió a jefe de equipo de Alianza Lima\"",
+      "url": "https://rpp.pe/futbol/descentralizado/alianza-lima-alfredo-arosemena-dirigente-de-universitario-agredio-a-a-jefe-de-equipo-de-alianza-lima-noticia-1722220",
+      "why_it_matters": "Involucra actos de violencia en el ámbito deportivo local que requieren atención sobre la seguridad en los estadios."
+    },
+    {
+      "category": "economy",
+      "id": "9c9759150a442785563b",
+      "priority": 60,
+      "published_at": "2026-12-10T23:07:06Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Brasil se convierte en la primera nación latinoamericana en emitir bonos panda en China.",
+      "title": "Can Brazil’s ‘panda bonds’ in China undercut the US dollar?",
+      "url": "https://www.aljazeera.com/news/2026/12/10/can-brazils-panda-bonds-in-china-undercut-the-us-dollar?traffic_source=rss",
+      "why_it_matters": "Refuerza la colaboración económica y financiera entre América Latina y China, alterando la dinámica con el dólar."
+    },
+    {
+      "category": "economy",
+      "id": "13799416fba7c317a2b6",
+      "priority": 60,
+      "published_at": "2026-12-10T22:43:46Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Los profesores universitarios sufren recortes del gobierno de Milei, obligándolos a buscar viviendas más baratas.",
+      "title": "\"Vivo para pagar el alquiler y ahora me tengo que mudar a un lugar más barato\": los profesores universitarios que sufren los recortes del gobierno de Milei",
+      "url": "https://www.bbc.com/mundo/articles/c6174z5q5q4do?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Las reducciones presupuestarias comprometen la calidad educativa y el bienestar de los docentes."
+    },
+    {
+      "category": "politics",
+      "id": "06497bafc1c4afafd4fa",
+      "priority": 60,
+      "published_at": "2026-12-10T20:30:11Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Gadi Eisenkot, exjefe del Estado Mayor del ej3rcito israel3, fue investido como nuevo primer ministro de Israel.",
+      "title": "Quién es Gadi Eisenkot, el general retirado cuyo hijo murió en Gaza y que ahora releva a Netanyahu como primer ministro de Israel",
+      "url": "https://www.bbc.com/mundo/articles/cm4gnjx0g7ypo?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Representa un cambio importante en el liderazgo pol3tico de un pa3s clave en Medio Oriente."
+    },
+    {
+      "category": "politics",
+      "id": "8e1f7ec2f304369f77c3",
+      "priority": 60,
+      "published_at": "2026-12-10T19:40:24Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El Gobierno presentará un proyecto de ley para trasladar los feriados a los días lunes y facilitar la organización ciudadana.",
+      "title": "Ministro Juan Sheput: Gobierno presentará proyecto de ley para mover feriados a lunes antes de que acabe el año",
+      "url": "https://rpp.pe/economia/economia/ministro-juan-sheput-gobierno-presentara-proyecto-de-ley-para-mover-feriados-a-lunes-antes-de-que-acabe-el-ano-noticia-1722155",
+      "why_it_matters": "Modifica la planificación laboral, turística y económica a nivel nacional."
+    },
+    {
+      "category": "environment",
+      "id": "e01653a0592b04e70ae8",
+      "priority": 60,
+      "published_at": "2026-12-10T10:42:04Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Se desarrollan mantas para frenar los socavones que amenazan la infraestructura y liberan gases de efecto invernadero en el Ártico.",
+      "title": "Las ingeniosas mantas con las que se busca frenar la creciente amenaza de los socavones en el Ártico",
+      "url": "https://www.bbc.com/mundo/articles/cmp3vp53kdwqo?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Contribuye a la mitigación del cambio climático y protege ecosistemas críticos."
+    },
+    {
       "category": "politics",
       "id": "c134454f0b0a4213cfb1",
       "priority": 60,
@@ -4093,6 +4501,18 @@
       "why_it_matters": "Involucra a los principales clubes del fútbol peruano y genera debate sobre el arbitraje local."
     },
     {
+      "category": "security",
+      "id": "4886dc575a2e96b46e09",
+      "priority": 60,
+      "published_at": "2026-12-09T20:11:01Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "El adolescente acusado de pisotear el cuello de la víctima podría quedar libre antes que su coacusado.",
+      "title": "Por qué los dos adolescentes acusados de matar a golpes a un chef chino en el metro de Nueva York se enfrentan a castigos muy diferentes",
+      "url": "https://www.bbc.com/mundo/articles/cmkgvppj79jjo?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "La diferencia en castigos refleja desigualdades en el sistema judicial."
+    },
+    {
       "category": "politics",
       "id": "d8ac21028a08de321109",
       "priority": 60,
@@ -4151,6 +4571,18 @@
       "title": "Muslim activist sues Elon Musk’s xAI over deepfakes removing hijab",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/muslim-activist-sues-elon-musks-xai-over-deepfakes-removing-hijab?traffic_source=rss",
       "why_it_matters": "Cuestiona la ética de la IA y la protección de la identidad cultural."
+    },
+    {
+      "category": "alert",
+      "id": "16040a703e0e6219c14b",
+      "priority": 60,
+      "published_at": "2026-12-09T17:09:08Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Irán implementa confinamiento y cierre de oficinas por un brote de gripe y escasez de combustible derivada de ataques a infraestructura.",
+      "title": "Irán entra en confinamiento con cierre de escuelas y oficinas por un brote de gripe y escasez de combustible",
+      "url": "https://www.bbc.com/mundo/articles/c6wy92e1v297o?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Muestra una crisis humanitaria y energética severa en una región clave para el suministro global."
     },
     {
       "category": "environment",
@@ -5591,6 +6023,138 @@
       "title": "Por qué Putin es el ganador de la histórica reunión con Trump y Xi",
       "url": "https://www.bbc.com/mundo/articles/cwlymkv5n9vvo?at_medium=RSS&at_campaign=rss",
       "why_it_matters": "Analiza las dinámicas de poder global entre las principales potencias mundiales."
+    },
+    {
+      "category": "other",
+      "id": "fa43fff67afee29c0fab",
+      "priority": 50,
+      "published_at": "2026-12-11T02:09:48Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Santo Toribio de Mogrovejo: 300 años de canonización.",
+      "title": "Santo Toribio de Mogrovejo: 300 años de su canonización y una herencia espiritual que inspira al papa León XIV",
+      "url": "https://rpp.pe/peru/actualidad/santo-toribio-de-mogrovejo-300-anos-de-su-canonizacion-y-una-herencia-espiritual-que-inspira-al-papa-leon-xiv-noticia-1722232",
+      "why_it_matters": "Refuerza la identidad y espiritualidad peruana."
+    },
+    {
+      "category": "other",
+      "id": "6df91479516eb6d4d885",
+      "priority": 50,
+      "published_at": "2026-12-11T01:42:30Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Sindarov aseguró el título con un juego de sobra en el encuentro de 14 partidas contra Gukesh Dommaraju de India.",
+      "title": "Uzbekistan’s Javokhir Sindarov wins World Chess Championship at 21",
+      "url": "https://www.aljazeera.com/news/2026/12/11/uzbekistans-javokhir-sindarov-wins-world-chess-championship-at-21?traffic_source=rss",
+      "why_it_matters": "Ilustra el ascenso de un joven campeón y la presencia de Uzbekistán en el ajedrez internacional."
+    },
+    {
+      "category": "other",
+      "id": "3a53bb41806ab74903b0",
+      "priority": 50,
+      "published_at": "2026-12-11T01:34:40Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "La tercera aparición de Jensen Huang ante el Congreso de EE. UU. recibe una reacción fría de los legisladores.",
+      "title": "Nvidia’s Huang announces new safeguards to prevent chip transfers to China",
+      "url": "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china?traffic_source=rss",
+      "why_it_matters": "Muestra la tensión tecnológica EE. UU.-China y la importancia de regular los chips."
+    },
+    {
+      "category": "politics",
+      "id": "92b8dc7202ffb8da640d",
+      "priority": 50,
+      "published_at": "2026-12-11T01:19:48Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "El primer ministro Gadi Eisenkot abrió la primera reunión del gabinete del 38.º gobierno de Israel, comprometiéndose a servir a todos los israelíes.",
+      "title": "Israel’s new PM Eisenkot holds first cabinet meeting",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_israeli-pm-eisenkot-holds-first-cabinet-meeting-101226?traffic_source=rss",
+      "why_it_matters": "Representa un cambio de liderazgo en Israel y su posible impacto en la política regional."
+    },
+    {
+      "category": "politics",
+      "id": "db76a091119e63dbfbe0",
+      "priority": 50,
+      "published_at": "2026-12-11T00:38:41Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Líderes globales dan la bienvenida al nuevo primer ministro de Israel tras su aislamiento internacional bajo Netanyahu.",
+      "title": "World reacts as Gadi Eisenkot prepares to lead Israel",
+      "url": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel?traffic_source=rss",
+      "why_it_matters": "La estabilidad en Israel tiene impacto internacional."
+    },
+    {
+      "category": "security",
+      "id": "3a772c01673c147a848c",
+      "priority": 50,
+      "published_at": "2026-12-11T00:05:14Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Activistas den lagunas en protección y justicia pese a reformas legales, dejando a mujeres en riesgo.",
+      "title": "Kenya’s femicide crisis: When home is no longer safe",
+      "url": "https://www.aljazeera.com/news/2026/12/11/kenyas-femicide-crisis-when-home-is-no-longer-safe?traffic_source=rss",
+      "why_it_matters": "Mujeres siguen en riesgo pese a reformas legales."
+    },
+    {
+      "category": "environment",
+      "id": "c3800381f7816b559251",
+      "priority": 50,
+      "published_at": "2026-12-11T00:00:00Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Teherán cierra escuelas y universidades por escasez energética durante nueve meses de guerra con EE. UU.",
+      "title": "Iran war live: Tehran closes some schools to save energy as shortages hit",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit?traffic_source=rss",
+      "why_it_matters": "Escasez energética y cierres escolares durante el conflicto."
+    },
+    {
+      "category": "environment",
+      "id": "742676629fdf36bc0645",
+      "priority": 50,
+      "published_at": "2026-12-10T23:47:20Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Inundaciones devastadoras afectan la provincia nororiental de Badajshán en Afganistán.",
+      "title": "Raging floods deluge parts of northeast Afghanistan",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/raging-floods-deluge-parts-of-northeast-afghanistan?traffic_source=rss",
+      "why_it_matters": "Muestra los impactos continuos de eventos climáticos extremos en la región."
+    },
+    {
+      "category": "other",
+      "id": "4fa467fa81e8a68384fa",
+      "priority": 50,
+      "published_at": "2026-12-10T22:30:02Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Se confirm&oacute; el &aacute;rbitro para el partido de vuelta de la final de la Liga 1 2026 entre Alianza Lima y Universitario.",
+      "title": "Alianza Lima vs Universitario: se confirma al árbitro de la final de vuelta de la Liga 1 2026",
+      "url": "https://rpp.pe/futbol/descentralizado/alianza-lima-vs-universitario-se-confirma-al-arbitro-de-la-final-de-vuelta-de-la-liga-1-2026-noticia-1722198",
+      "why_it_matters": "Es de inter&eacute;s para los aficionados al f&uacute;tbol peruano y el desarrollo del torneo local."
+    },
+    {
+      "category": "politics",
+      "id": "7b2ec2b31741d319cb69",
+      "priority": 50,
+      "published_at": "2026-12-10T11:16:27Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "El partido de extrema derecha AfD asume poder en un gobierno local en Alemania, generando dudas sobre su influencia en políticas públicas.",
+      "title": "¿Qué puede hacer el partido de extrema derecha AfD con su nuevo poder en el este de Alemania?",
+      "url": "https://www.bbc.com/mundo/articles/cqrlgwkwlen3o?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "El ascenso de partidos de extrema derecha en Europa impacta la estabilidad política regional."
+    },
+    {
+      "category": "environment",
+      "id": "c467b932b3c5504b9ab0",
+      "priority": 50,
+      "published_at": "2026-12-10T09:00:45Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Reporte oficial del clima y pronóstico de temperatura y radiación UV en Lima y el Perú.",
+      "title": "SENAMHI: Pronóstico del clima hoy jueves 10 de diciembre 2026",
+      "url": "https://rpp.pe/peru/actualidad/senamhi-pronostico-del-clima-hoy-jueves-10-de-diciembre-2026-noticia-1722066",
+      "why_it_matters": "Permite a la ciudadanía planificar sus actividades diarias y tomar precauciones ante el clima."
     },
     {
       "category": "economy",
@@ -7273,6 +7837,66 @@
       "why_it_matters": "Destaca el crecimiento financiero y el impacto global de la industria de la inteligencia artificial."
     },
     {
+      "category": "other",
+      "id": "a8bcb066eeade2d7eb26",
+      "priority": 40,
+      "published_at": "2026-12-11T03:25:15Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "La Conmebol anunció la fecha del sorteo para la fase preliminar de la Copa Sudamericana 2027, con participación de equipos peruanos.",
+      "title": "Atención, Sporting Cristal: Conmebol anunció la fecha del sorteo de la fase preliminar de la Copa Sudamericana 2027",
+      "url": "https://rpp.pe/futbol/copa-sudamericana/sporting-cristal-conmebol-anuncio-la-fecha-del-sorteo-de-la-fase-preliminar-de-copa-sudamericana-2027-noticia-1722236",
+      "why_it_matters": "Interesa a los seguidores del fútbol nacional, en especial a los hinchas de Sporting Cristal, Deportivo Garcilaso, Cusco FC y Cienciano."
+    },
+    {
+      "category": "politics",
+      "id": "74badafaff25f06b48a8",
+      "priority": 40,
+      "published_at": "2026-12-10T23:39:32Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "El presidente estadounidense Donald Trump fue nombrado agente especial honorario del FBI en una ceremonia de graduación.",
+      "title": "Trump awarded honorary FBI agent title despite felony convictions",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_trump-awarded-honorary-fbi-agent-title-101226?traffic_source=rss",
+      "why_it_matters": "Destaca un nombramiento simbólico inusual dentro de una agencia federal de seguridad de Estados Unidos."
+    },
+    {
+      "category": "politics",
+      "id": "b74425eedc3e21b17cfb",
+      "priority": 40,
+      "published_at": "2026-12-10T21:08:34Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Gadi Eisenkot gana la votación para convertirse en el nuevo primer ministro de Israel.",
+      "title": "Gadi Eisenkot wins vote to become new prime minister of Israel",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-wins-vote-to-become-new-prime-minister-of-israel?traffic_source=rss",
+      "why_it_matters": "Modifica el liderazgo político y militar de Israel en un momento de alta tensión internacional."
+    },
+    {
+      "category": "economy",
+      "id": "2762a2a950021dd2a612",
+      "priority": 40,
+      "published_at": "2026-12-10T20:00:55Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Ofrecen alternativas para invertir la gratificación con opciones de rentabilidad de hasta 28% anual mediante garantía hipotecaria.",
+      "title": "¿Dónde invertir mi gratificación para obtener una rentabilidad de hasta 28% anual?",
+      "url": "https://rpp.pe/campanas/publirreportaje/donde-invertir-mi-gratificacion-para-obtener-una-rentabilidad-de-hasta-28-anual-noticia-1722203",
+      "why_it_matters": "Proporciona opciones financieras para las personas que buscan rentabilizar su dinero extra de fin de año."
+    },
+    {
+      "category": "other",
+      "id": "8158843f7c66c36dd6dc",
+      "priority": 40,
+      "published_at": "2026-12-10T01:11:46Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Restos de un elefante gigante revelan hábitos de los primeros humanos en un cementerio prehistórico.",
+      "title": "El cementerio de elefantes prehistórico que ayuda a entender el comportamiento de los primeros humanos",
+      "url": "https://www.bbc.com/mundo/articles/cv4gn0gykl3po?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Ayuda a comprender la evolución humana y su relación con el entorno."
+    },
+    {
       "category": "environment",
       "id": "a31912ec91a54e3693ba",
       "priority": 40,
@@ -7367,6 +7991,18 @@
       "title": "\"Nuestros pequeños gestos pueden influir en la vida de los demás y llevarla en una dirección completamente distinta\"",
       "url": "https://www.bbc.com/mundo/articles/c5j9mwpdwmzzo?at_medium=RSS&at_campaign=rss",
       "why_it_matters": "Ilustra el poder de los gestos y la resiliencia personal."
+    },
+    {
+      "category": "other",
+      "id": "b7740116347f24c84472",
+      "priority": 40,
+      "published_at": "2026-12-09T10:37:02Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Estudio cultural muestra por qué los españoles suelen besarse en público, reflejando historia de represión y rebeldía.",
+      "title": "Por qué los españoles se besan tanto en público",
+      "url": "https://www.bbc.com/mundo/articles/cqm262mvk44zo?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Ofrece perspectiva sobre normas sociales y evolución cultural en España."
     },
     {
       "category": "alert",
@@ -9997,6 +10633,18 @@
       "why_it_matters": "Refleja el debate ético global sobre el uso de la tecnología militar y la inteligencia artificial en conflictos modernos."
     },
     {
+      "category": "politics",
+      "id": "7e5f9e775ef3062082d6",
+      "priority": 35,
+      "published_at": "2026-12-10T21:23:28Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "El gobierno de EE. UU. finaliza el estatus legal temporal para ciudadanos del Líbano a pesar del conflicto en curso.",
+      "title": "US ends temporary legal status for Lebanon despite ongoing Israeli invasion",
+      "url": "https://www.aljazeera.com/news/2026/12/10/us-ends-temporary-legal-status-for-lebanon-despite-ongoing-israeli-invasion?traffic_source=rss",
+      "why_it_matters": "Impacta directamente a los inmigrantes libaneses que residen en Estados Unidos bajo protección temporal."
+    },
+    {
       "category": "other",
       "id": "9e59a72482915f21b6df",
       "priority": 35,
@@ -10166,6 +10814,42 @@
     },
     {
       "category": "other",
+      "id": "c576e31edada04a9c0ce",
+      "priority": 30,
+      "published_at": "2026-12-10T22:19:49Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "La Escuela e Instituto María Montessori celebró su 65 aniversario en Arequipa con actividades deportivas, ferias y reconocimientos.",
+      "title": "Escuela e Instituto María Montessori celebró 65 años con deporte, ferias y reconocimientos",
+      "url": "https://rpp.pe/campanas/publirreportaje/escuela-e-instituto-maria-montessori-celebro-65-anos-con-deporte-ferias-y-reconocimientos-noticia-1722207",
+      "why_it_matters": "Destaca la trayectoria de una institución educativa local y su impacto en la comunidad."
+    },
+    {
+      "category": "security",
+      "id": "e7e9e453a5a3e668babd",
+      "priority": 30,
+      "published_at": "2026-12-10T21:36:58Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Un grupo musulmán en EE. UU. exige una investigación federal tras amenazas por correo electrónico enviadas a mezquitas.",
+      "title": "US Muslim group demands federal probe after emailed threats sent to mosques",
+      "url": "https://www.aljazeera.com/news/2026/12/10/us-muslim-group-demands-federal-probe-after-emailed-threats-sent-to-mosques?traffic_source=rss",
+      "why_it_matters": "Afecta la seguridad de las comunidades islámicas en Estados Unidos y genera tensión religiosa."
+    },
+    {
+      "category": "security",
+      "id": "e261fb0f0de64cbdbcbe",
+      "priority": 30,
+      "published_at": "2026-12-10T20:12:28Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Las mujeres en Yemen enfrentan crecientes dificultades debido a la prolongada guerra y la crisis humanitaria.",
+      "title": "Women in Yemen face growing hardship as war rages on",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/women-in-yemen-face-growing-hardship-as-war-rages-on?traffic_source=rss",
+      "why_it_matters": "Muestra el impacto humano continuo de los conflictos armados prolongados en Medio Oriente."
+    },
+    {
+      "category": "other",
       "id": "efb0ad779c60a21ea635",
       "priority": 30,
       "published_at": "2026-12-10T01:00:01Z",
@@ -10187,6 +10871,18 @@
       "title": "Con el San Martín vs Regatas: conoce la programación de la fecha 10 de la Fase 1 de la Liga Peruana de Vóley",
       "url": "https://rpp.pe/voley/mas-voley/programacion-de-la-fecha-10-de-la-etapa-1-de-liga-peruana-de-voley-2026-2027-en-vivo-partidos-fechas-y-horarios-alianza-lima-universitario-san-martin-regatas-lima-noticia-1722052",
       "why_it_matters": "Informa a los aficionados sobre los horarios y fechas de los partidos del voleibol nacional."
+    },
+    {
+      "category": "other",
+      "id": "6c45b4efffbeafc7b82c",
+      "priority": 30,
+      "published_at": "2026-12-09T22:57:45Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "La niña colombiana que sobrevivió 40 días en la selva habla públicamente por primera vez tras cuatro años.",
+      "title": "\"Nunca les dije que mamá había fallecido\": habla por primera vez la niña colombiana que sobrevivió 40 días en la selva junto a sus tres hermanos menores",
+      "url": "https://www.bbc.com/mundo/articles/cm702vp288n2o?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Permite conocer detalles inéditos de uno de los casos de supervivencia más sonados en la región."
     },
     {
       "category": "security",
@@ -12073,6 +12769,18 @@
       "why_it_matters": "Destaca el avance de la exploración espacial y la durabilidad de la tecnología humana."
     },
     {
+      "category": "security",
+      "id": "e6931f66f936aba5e9ab",
+      "priority": 25,
+      "published_at": "2026-12-10T20:09:00Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Un adolescente palestino fue sepultado luego de que Israel devolviera su cuerpo retenido durante un año.",
+      "title": "Palestinian teenager buried after Israel returns body held for a year",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/10-12-sv-palestinian-teenager-body-returned-israel-west-bank?traffic_source=rss",
+      "why_it_matters": "Ilumina tensiones y aspectos humanitarios en el contexto del conflicto israelí-palestino."
+    },
+    {
       "category": "other",
       "id": "79d6d1e734c38edb0a2c",
       "priority": 25,
@@ -12263,6 +12971,54 @@
       "title": "Migrants caravan in Mexico walks towards US border",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/11/21/migrants-caravan-in-mexico-walks-towards-us-border?traffic_source=rss",
       "why_it_matters": "Ilumina la dinámica migratoria en el continente americano, aunque de impacto limitado para el lector peruano."
+    },
+    {
+      "category": "other",
+      "id": "91487f30a0639e4746b7",
+      "priority": 20,
+      "published_at": "2026-12-10T22:30:50Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Disney anunció su programación de películas, series y contenidos para el 2027, incluyendo producciones como Frozen 3 y Star Wars.",
+      "title": "'Frozen 3', 'Star Wars: Starfighter' y 'Bluey': las películas y series que Disney prepara para 2027",
+      "url": "https://rpp.pe/cine/internacional/frozen-3-star-wars-starfighter-y-bluey-las-peliculas-y-series-que-disney-prepara-para-2027-noticia-1722191",
+      "why_it_matters": "Informa sobre los próximos estrenos de la industria del entretenimiento a nivel global."
+    },
+    {
+      "category": "other",
+      "id": "3193b82b9e7349d3455c",
+      "priority": 20,
+      "published_at": "2026-12-10T22:15:01Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "El Bayer Leverkusen goleó 4-0 al Besiktas con un doblete de Jarell Quansah en la UEFA Europa League.",
+      "title": "Europa League: Jarell Quansah anotó un doblete en la goleada 4-0 de Bayer Leverkusen a Besiktas",
+      "url": "https://rpp.pe/futbol/ligas-internacionales/europa-league-besiktas-visita-a-bayer-leverkusen-por-la-fecha-6-noticia-1721973",
+      "why_it_matters": "Informa sobre los resultados destacados del fútbol internacional para los aficionados."
+    },
+    {
+      "category": "other",
+      "id": "8180961d7cb33914d732",
+      "priority": 20,
+      "published_at": "2026-12-10T22:10:02Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "El Milan derrot3 por 3-0 al Sunderland en un encuentro correspondiente a la UEFA Europa League.",
+      "title": "Europa League: Milan le pasó por encima 3-0 a Sunderland",
+      "url": "https://rpp.pe/futbol/ligas-internacionales/europa-league-milan-y-sunderland-se-encuentran-en-la-fecha-6-noticia-1721968",
+      "why_it_matters": "Informa sobre los resultados del f3tbol internacional de clubes para los aficionados deportivos."
+    },
+    {
+      "category": "other",
+      "id": "d08a7b066ca0c5d89570",
+      "priority": 20,
+      "published_at": "2026-12-10T11:51:54Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "La BBC califica la tercera entrega de Dune como un éxito de taquilla sorprendente pero sombrío y superficial.",
+      "title": "La crítica de la BBC de \"Dune: Parte 3\": la última entrega de la trilogía es un éxito de taquilla \"sorprendentemente sombrío\" y \"superficial\"",
+      "url": "https://www.bbc.com/mundo/articles/c3rrg892wv7jo?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Ofrece una perspectiva crítica sobre una de las producciones cinematográficas más grandes a nivel global."
     },
     {
       "category": "other",
@@ -13178,6 +13934,18 @@
     },
     {
       "category": "other",
+      "id": "7b23da4c664b825a0906",
+      "priority": 15,
+      "published_at": "2026-12-10T22:10:01Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "El Red Bull Salzburgo obtuvo una ajustada victoria frente al Sparta Praga por la UEFA Europa League.",
+      "title": "Europa League: Apretada victoria de Red Bull Salzburgo frente a Sparta Praga",
+      "url": "https://rpp.pe/futbol/ligas-internacionales/europa-league-red-bull-salzburgo-se-enfrentara-ante-sparta-praga-por-la-fecha-6-noticia-1721972",
+      "why_it_matters": "Detalla las incidencias y marcadores del f3tbol europeo de competiciones internacionales."
+    },
+    {
+      "category": "other",
       "id": "0ae2ad3a25a57ac4f2d3",
       "priority": 15,
       "published_at": "2026-12-09T22:00:07Z",
@@ -13295,6 +14063,18 @@
       "title": "Estrenos de Películas hoy 19 de noviembre del 2026",
       "url": "https://rpp.pe/cine/cartelera/estrenos-de-peliculas-hoy-19-de-noviembre-del-2026-noticia-1718521",
       "why_it_matters": "Informa al público sobre las nuevas opciones de entretenimiento en streaming en el país."
+    },
+    {
+      "category": "other",
+      "id": "13c4e86e6a7f125faa93",
+      "priority": 10,
+      "published_at": "2026-12-10T22:45:32Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Se reveló el comprador del icónico vestido negro que usó Diana de Gales en 1994, adquirido por casi 6 millones de dólares.",
+      "title": "¡Fin de la intriga!: se reveló quién compró por casi 6 millones de dólares el \"vestido de la venganza\" de Lady Di",
+      "url": "https://rpp.pe/famosos/celebridades/quien-compro-el-vestido-de-la-venganza-de-lady-di-se-revela-la-identidad-del-dueno-noticia-1722202",
+      "why_it_matters": "Es un dato de interés cultural e internacional sobre la historia de la realeza británica."
     },
     {
       "category": "other",
@@ -13585,7 +14365,7 @@
       "why_it_matters": "Ofrece una perspectiva humana sobre condiciones médicas poco habladas y la salud mental."
     }
   ],
-  "generated_at": "2026-12-10T01:12:35.749070Z",
+  "generated_at": "2026-12-11T04:00:56.271963Z",
   "schema_version": 1,
   "source_failures": []
 }
