@@ -265,6 +265,54 @@
       "why_it_matters": "Es fundamental para que los ciudadanos de las zonas afectadas tomen precauciones y almacenen agua."
     },
     {
+      "category": "alert",
+      "id": "9733a445e8d0c4804e1e",
+      "priority": 85,
+      "published_at": "2026-12-13T00:21:58Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Reporte en vivo del último sismo registrado en el Perú según los datos oficiales del Instituto Geofísico del Perú (IGP).",
+      "title": "Temblor en Perú, hoy 12 de diciembre: magnitud y epicentro del sismo según IGP",
+      "url": "https://rpp.pe/lima/desastres-naturales/temblor-en-peru-hoy-12-de-diciembre-magnitud-y-epicentro-del-sismo-segun-igp-live-3757",
+      "why_it_matters": "Es crucial para mantener informada a la población sobre eventos sísmicos recientes y posibles medidas de prevención."
+    },
+    {
+      "category": "security",
+      "id": "96e22fc143d8bc40b401",
+      "priority": 85,
+      "published_at": "2026-12-12T23:52:09Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Mineros informales desbloquearon los tres tramos de la Panamericana Sur en Ica tras la aprobación de la Ley MAPE por el Congreso.",
+      "title": "Ica: mineros liberan los tres tramos de la Panamericana Sur que estaban bloqueados",
+      "url": "https://rpp.pe/peru/ica/ica-mineros-liberan-los-tres-tramos-de-la-panamericana-sur-que-estaban-bloqueados-noticia-1722522",
+      "why_it_matters": "Restaura el libre tránsito y alivia el abastecimiento en una vía clave del sur del país."
+    },
+    {
+      "category": "alert",
+      "id": "38e32c11f86e09044d37",
+      "priority": 85,
+      "published_at": "2026-12-12T22:07:40Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Un joven desapareció tras ingresar a la playa Costa Azul en Ventanilla, Callao, en medio de un fuerte oleaje.",
+      "title": "Callao: joven desapareció tras ingresar a la playa Costa Azul en medio de fuerte oleaje",
+      "url": "https://rpp.pe/peru/callao/callao-joven-desaparecio-tras-ingresar-a-la-playa-costa-azul-en-medio-de-fuerte-oleaje-noticia-1722508",
+      "why_it_matters": "Alerta sobre los peligros actuales en el litoral y la necesidad de extremar precauciones ante oleajes anómalos."
+    },
+    {
+      "category": "services",
+      "id": "b4460e567b666f2a042c",
+      "priority": 85,
+      "published_at": "2026-12-12T10:00:38Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Sedapal anuncia cortes de agua programados en diversos distritos de Lima para el 12 de diciembre.",
+      "title": "Corte de agua en Lima hoy 12 de diciembre: Distritos y horarios afectados",
+      "url": "https://rpp.pe/lima/obras/corte-de-agua-en-lima-hoy-12-de-diciembre-distritos-y-horarios-afectados-noticia-1722419",
+      "why_it_matters": "Permite a los ciudadanos de Lima tomar precauciones ante la interrupción del servicio básico."
+    },
+    {
       "category": "security",
       "id": "840ef541ecb1fdd8a328",
       "priority": 85,
@@ -1127,6 +1175,54 @@
       "title": "Más del 80 % de las víctimas de violencia en el Perú son mujeres, advierte ONG CHS Alternativo",
       "url": "https://rpp.pe/peru/actualidad/mas-del-80-de-las-victimas-de-violencia-en-el-peru-son-mujeres-advierte-ong-chs-alternativo-noticia-1718606",
       "why_it_matters": "Visibiliza la gravedad de la violencia de género en el país y la necesidad de un tratamiento informativo adecuado."
+    },
+    {
+      "category": "politics",
+      "id": "f3507cc40a7a7c457a43",
+      "priority": 80,
+      "published_at": "2026-12-12T23:30:42Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El premier Luis Galarreta advirtió que el Ejecutivo usará la fuerza pública si los mineros no levantan los bloqueos a pesar de la Ley MAPE.",
+      "title": "Gobierno dice que usará la fuerza pública si mineros informales no levantan bloqueos tras aprobación de la Ley MAPE",
+      "url": "https://rpp.pe/politica/gobierno/gobierno-dice-que-usara-la-fuerza-publica-si-mineros-informales-no-levantan-bloqueos-tras-aprobacion-de-la-ley-mape-noticia-1722521",
+      "why_it_matters": "Define la postura del gobierno frente a la protesta social y el orden público."
+    },
+    {
+      "category": "other",
+      "id": "4b641d5d8749de914168",
+      "priority": 80,
+      "published_at": "2026-12-12T22:43:42Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Alianza Lima y Universitario se enfrentan en Matute por la gran final de la Liga1 2026.",
+      "title": "Alianza Lima vs Universitario EN DIRECTO: transmisión de la gran final de la Liga1 2026",
+      "url": "https://rpp.pe/futbol/descentralizado/alianza-lima-vs-universitario-en-directo-transmision-minuto-a-minuto-de-la-gran-final-de-la-liga-1-te-apuesto-2026-live-3756",
+      "why_it_matters": "El clásico del fútbol peruano define al campeón nacional de la temporada, generando gran expectativa local."
+    },
+    {
+      "category": "politics",
+      "id": "5f0cef4234bbd3178afb",
+      "priority": 80,
+      "published_at": "2026-12-12T20:55:33Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Miles exigen salarios más altos, vivienda asequible y la renuncia del gobierno de la Primera Ministra Giorgia Meloni.",
+      "title": "Italian police fire water cannon as clashes erupt at Rome protest",
+      "url": "https://www.aljazeera.com/news/2026/12/12/italian-police-fire-water-cannon-as-clashes-erupt-at-rome-protest?traffic_source=rss",
+      "why_it_matters": "Indica la presión social y la posible inestabilidad política en Italia."
+    },
+    {
+      "category": "politics",
+      "id": "acce7c3a45bf2517b22c",
+      "priority": 80,
+      "published_at": "2026-12-12T19:21:06Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "El presidente Trump firma un proyecto de ley de gasto, evitando un cierre del gobierno.",
+      "title": "Trump signs spending bill, averting last-minute government shutdown",
+      "url": "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown?traffic_source=rss",
+      "why_it_matters": "Impacta la estabilidad fiscal y la continuidad de servicios públicos."
     },
     {
       "category": "economy",
@@ -2027,6 +2123,54 @@
       "title": "Corte de agua en Lima hoy 19 de noviembre: Distritos y horarios afectados",
       "url": "https://rpp.pe/lima/obras/corte-de-agua-en-lima-hoy-19-de-noviembre-distritos-y-horarios-afectados-noticia-1718505",
       "why_it_matters": "Es fundamental para que los afectados tomen precauciones y almacenen agua adecuadamente."
+    },
+    {
+      "category": "alert",
+      "id": "e792964c4f836a5b491a",
+      "priority": 75,
+      "published_at": "2026-12-13T02:11:10Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Un sismo de magnitud 4.0 sacudió el distrito de Huancavelica con una profundidad de 116 kilómetros.",
+      "title": "Un sismo de magnitud 4.0 sacudió Huancavelica esta noche",
+      "url": "https://rpp.pe/peru/actualidad/un-sismo-de-magnitud-40-sacudio-huancavelica-noticia-1722533",
+      "why_it_matters": "Es importante para mantener informada a la población sobre la actividad sísmica local y las medidas de prevención."
+    },
+    {
+      "category": "politics",
+      "id": "a576e8fe18e4b2f2478a",
+      "priority": 75,
+      "published_at": "2026-12-13T01:00:42Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Familiares de víctimas de las protestas de 2022 y 2023 protestaron en Juliaca ante la llegada de la presidenta Keiko Fujimori.",
+      "title": "Puno: familiares de las víctimas en movilizaciones de 2022 y 2023 protestan ante la llegada de Keiko Fujimori a Juliaca",
+      "url": "https://rpp.pe/peru/puno/puno-familiares-de-las-victimas-en-movilizaciones-de-2022-y-2023-protestan-ante-la-llegada-de-keiko-fujimori-a-juliaca-noticia-1722520",
+      "why_it_matters": "Muestra tensiones políticas y sociales vigentes en el sur del país relacionadas con la gestión presidencial actual."
+    },
+    {
+      "category": "politics",
+      "id": "18184b8ad4dded8a24dc",
+      "priority": 75,
+      "published_at": "2026-12-12T21:10:30Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El presidente del Senado, Miguel Torres, destacó la aprobación de la Ley Mape y el fin del Reinfo tras casi diez años de prórrogas, resaltando la labor del Congreso bicameral.",
+      "title": "Miguel Torres sobre cierre del Reinfo: \"Después de casi diez años de prórrogas, le ponemos fin\"",
+      "url": "https://rpp.pe/politica/congreso/reinfo-presidente-del-senado-miguel-torres-destaca-que-despues-de-casi-10-anos-de-prorrogas-le-ponen-fin-noticia-1722505",
+      "why_it_matters": "Es un cambio legislativo de gran impacto para la regulación de la minería en el país."
+    },
+    {
+      "category": "environment",
+      "id": "c92e1ae1bce6b9f0ed19",
+      "priority": 75,
+      "published_at": "2026-12-12T13:30:13Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "La sensación térmica en Lima alcanzó los 38 grados Celsius debido a una ola de calor que afecta la costa peruana.",
+      "title": "Sensación térmica en Lima alcanzó 38 °C en medio de ola de calor que golpea la costa peruana",
+      "url": "https://rpp.pe/lima/actualidad/senamhi-sensacion-termica-en-lima-alcanzo-38-0c-en-medio-de-ola-de-calor-que-golpea-la-costa-peruana-noticia-1722438",
+      "why_it_matters": "Es importante para tomar precauciones ante los riesgos de la alta exposición solar y temperaturas extremas en la capital."
     },
     {
       "category": "environment",
@@ -3023,6 +3167,90 @@
       "title": "México, EE.UU. y Bolivia pierden su estatus de países libres de sarampión tras registrar miles de casos y decenas de muertes",
       "url": "https://www.bbc.com/mundo/articles/cq2e8xemzgpro?at_medium=RSS&at_campaign=rss",
       "why_it_matters": "Advierte sobre el resurgimiento de enfermedades prevenibles en la región americana, lo que podría representar un riesgo sanitario general."
+    },
+    {
+      "category": "security",
+      "id": "40efd143bd0d6c1df5ca",
+      "priority": 70,
+      "published_at": "2026-12-13T00:00:00Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Un comandante iraní afirma que se han reconstruido las defensas aéreas de Irán, mientras EE. UU. señala que el bloqueo ha cortado las exportaciones de petróleo a China.",
+      "title": "Iran war live: Tehran says air defences rebuilt; Israel kills 9 in Gaza",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza?traffic_source=rss",
+      "why_it_matters": "Las tensiones geopolíticas en Medio Oriente y el flujo energético global pueden afectar la estabilidad económica internacional y los mercados petroleros."
+    },
+    {
+      "category": "environment",
+      "id": "6c8123d7ea1bef48fed4",
+      "priority": 70,
+      "published_at": "2026-12-12T23:39:22Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Un poblador en Loreto solicita la reconstrucción de un puente afectado por las fuertes lluvias y daños previos.",
+      "title": "Loreto: poblador pide reconstruir puente ante incremento por fuertes lluvias",
+      "url": "https://rpp.pe/rotafono/servicios-publicos/loreto-poblador-pide-reconstruir-puente-ante-deterioro-por-fuertes-lluvias-noticia-1722515",
+      "why_it_matters": "Evidencia problemas de infraestructura vial en regiones del Perú agravados por fenómenos climáticos."
+    },
+    {
+      "category": "politics",
+      "id": "afee66104abe0c92b18f",
+      "priority": 70,
+      "published_at": "2026-12-12T21:35:21Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "El presidente de Estados Unidos, Donald Trump, insto al mandatario ucraniano Volodymyr Zelenskyy a negociar un acuerdo de paz con Rusia.",
+      "title": "Trump urges Zelenskyy to make deal to end Ukraine war",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss",
+      "why_it_matters": "Podria influir de manera directa en el rumbo geopolitico del conflicto en Ucrania y la politica exterior estadounidense."
+    },
+    {
+      "category": "economy",
+      "id": "e8d56778e2131cbfe630",
+      "priority": 70,
+      "published_at": "2026-12-12T20:51:05Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "La inflación ha caído, pero la pobreza aumenta con menos de un año para las elecciones argentinas.",
+      "title": "‘It is not getting better’: Poverty rises again in Milei’s Argentina",
+      "url": "https://www.aljazeera.com/economy/2026/12/12/it-is-not-getting-better-poverty-rises-again-in-mileis-argentina?traffic_source=rss",
+      "why_it_matters": "Muestra la persistente desigualdad económica y la urgencia de políticas sociales antes de las elecciones."
+    },
+    {
+      "category": "politics",
+      "id": "b2941c53de048f9a42bd",
+      "priority": 70,
+      "published_at": "2026-12-12T19:16:45Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "El primer ministro israelí nombra a Ron Prosor como nuevo embajador en EE. UU.",
+      "title": "Who is Ron Prosor, Eisenkot’s pick for Israeli Ambassador to the US?",
+      "url": "https://www.aljazeera.com/news/2026/12/12/who-is-ron-prosor-eisenkots-pick-for-israeli-ambassador-to-the-us?traffic_source=rss",
+      "why_it_matters": "Fortalece las relaciones entre Israel y EE. UU., clave en la política internacional."
+    },
+    {
+      "category": "security",
+      "id": "03d369cf8b5c710acff1",
+      "priority": 70,
+      "published_at": "2026-12-12T18:52:58Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Una serie de explosiones en una fábrica de municiones en Serbia dejó al menos 11 muertos y unos 1.700 heridos, además de evacuaciones.",
+      "title": "\"Es una catástrofe\": al menos 11 muertos y cerca de 1.700 heridos tras una serie de explosiones en una fábrica de municiones en Serbia",
+      "url": "https://www.bbc.com/mundo/articles/c64gnd8d8kdlo?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Representa un grave accidente industrial y de seguridad con múltiples víctimas en una planta de explosivos."
+    },
+    {
+      "category": "politics",
+      "id": "59e14cba826213529698",
+      "priority": 70,
+      "published_at": "2026-12-12T18:28:55Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Israel anuncia la designación de Prosor como embajador en EE. UU.",
+      "title": "Israeli PM Eisenkot names diplomat Ron Prosor as next ambassador to US",
+      "url": "https://www.aljazeera.com/news/2026/12/12/israeli-pm-eisenkot-names-diplomat-ron-prosor-as-next-ambassador-to-us?traffic_source=rss",
+      "why_it_matters": "Refleja la política exterior de Israel y su relación con EE. UU."
     },
     {
       "category": "security",
@@ -4667,6 +4895,78 @@
       "title": "Temblor en Perú, hoy 19 de noviembre: magnitud y epicentro del sismo según IGP",
       "url": "https://rpp.pe/lima/desastres-naturales/temblor-en-peru-hoy-18-de-noviembre-magnitud-y-epicentro-del-sismo-segun-igp-live-3719",
       "why_it_matters": "Mantiene informada a la ciudadanía sobre la actividad sísmica reciente en el país."
+    },
+    {
+      "category": "security",
+      "id": "52ed1a0fbb5aaff8a0be",
+      "priority": 60,
+      "published_at": "2026-12-12T23:35:36Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "El presidente de EE. UU., Donald Trump, condenó el tiroteo mortal ocurrido en una mezquita de Milwaukee, calificándolo de algo terrible.",
+      "title": "Trump condemns Milwaukee mosque shooting",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_ig_thumb_trump-2-121226?traffic_source=rss",
+      "why_it_matters": "Los actos de violencia armada y crímenes de odio en Estados Unidos generan repercusiones sobre la seguridad pública y el debate nacional."
+    },
+    {
+      "category": "security",
+      "id": "be923bfb8c440da8199b",
+      "priority": 60,
+      "published_at": "2026-12-12T22:00:54Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Un cargador frontal fuera de control se despistó y se empotró contra una piñatería en Puente Piedra, poniendo en riesgo la vida de un joven.",
+      "title": "Pudo ser una tragedia: cargador frontal fuera de control se despistó y empotró contra una piñatería en Puente Piedra",
+      "url": "https://rpp.pe/lima/accidentes/puente-piedra-cargador-frontal-fuera-de-control-se-despisto-y-empotro-contra-una-pinateria-noticia-1722513",
+      "why_it_matters": "Ilustra los peligros del tráfico y la seguridad vial en zonas urbanas de Lima."
+    },
+    {
+      "category": "security",
+      "id": "bc6186af4ccd2c587307",
+      "priority": 60,
+      "published_at": "2026-12-12T21:45:27Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "La Policía de Ecuador capturó en Quito a Ramón José Macías Intriago, padre del narcotraficante Fito, por presunto lavado de activos.",
+      "title": "Ecuador captura al padre del narcotraficante Fito, líder criminal encarcelado en EE.UU.",
+      "url": "https://rpp.pe/mundo/latinoamerica/ecuador-captura-al-padre-del-narcotraficante-fito-lider-criminal-encarcelado-en-eeuu-noticia-1722512",
+      "why_it_matters": "Muestra operativos de seguridad relevantes contra el crimen organizado en la región sudamericana."
+    },
+    {
+      "category": "other",
+      "id": "9c4d942831e15c6226aa",
+      "priority": 60,
+      "published_at": "2026-12-12T20:28:26Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Líderes comunitarios advierten que la muerte de Liang Jie Cai no debe usarse para alimentar el sentimiento anti-negro.",
+      "title": "Mourning Jacky Liang, Asian New Yorkers grapple with what justice means",
+      "url": "https://www.aljazeera.com/news/2026/12/12/mourning-jacky-liang-asian-new-yorkers-grapple-with-what-justice-means?traffic_source=rss",
+      "why_it_matters": "Destaca la necesidad de justicia y la prevención de divisiones raciales en la comunidad."
+    },
+    {
+      "category": "environment",
+      "id": "24b3b52b9f194ba80b39",
+      "priority": 60,
+      "published_at": "2026-12-12T16:21:35Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "El activista Andreas Malm defiende que los grupos ambientalistas realicen sabotajes contra infraestructuras de combustibles fósiles.",
+      "title": "\"Es más fácil imaginar el fin del mundo que el fin del capitalismo\": el activista medioambiental para el que la protesta pacífica ya no es suficiente",
+      "url": "https://www.bbc.com/mundo/articles/c6regpx42zd8o?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Plantea un debate ético y táctico sobre los límites de la protesta pacífica frente a la crisis climática global."
+    },
+    {
+      "category": "environment",
+      "id": "a8a99aa4bce271b2651a",
+      "priority": 60,
+      "published_at": "2026-12-12T09:00:45Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Pronóstico oficial del clima y temperatura para Lima y diversas ciudades del Perú emitido por SENAMHI.",
+      "title": "SENAMHI: Pronóstico del clima hoy sábado 12 de diciembre 2026",
+      "url": "https://rpp.pe/peru/actualidad/senamhi-pronostico-del-clima-hoy-sabado-12-de-diciembre-2026-noticia-1722413",
+      "why_it_matters": "Ayuda a los ciudadanos a planificar sus actividades diarias y estar preparados ante las condiciones climáticas y radiación UV."
     },
     {
       "category": "security",
@@ -6446,6 +6746,42 @@
     },
     {
       "category": "other",
+      "id": "a8d638512f6dcd13e372",
+      "priority": 50,
+      "published_at": "2026-12-13T00:48:27Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Detallan las cuotas de las casas de apuestas para el partido definitorio por el título nacional 2026 entre Alianza Lima y Universitario.",
+      "title": "¡Atención, hincha! ¿Cuánto pagan las casas de apuestas por un triunfo de Universitario ante Alianza Lima en Matute?",
+      "url": "https://rpp.pe/futbol/descentralizado/alianza-vs-universitario-cuanto-pagan-las-casas-de-apuestas-y-pronostivos-del-favorito-de-final-vuelta-de-liga-1-noticia-1722516",
+      "why_it_matters": "Informa a la hinchada local sobre las expectativas y probabilidades previas al clásico peruano por el campeonato."
+    },
+    {
+      "category": "politics",
+      "id": "ae4c33bb714a74264704",
+      "priority": 50,
+      "published_at": "2026-12-12T21:24:37Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Cientos de personas recibieron al ex presidente catalan Carles Puigdemont tras su regreso a Espana.",
+      "title": "‘Our victory and their defeat,’ Catalan separatist leader upon return",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/our-victory-and-their-defeat-catalan-separatist-leader-upon-return?traffic_source=rss",
+      "why_it_matters": "Reaviva el debate politico sobre el movimiento independentista en Cataluna y las tensiones en Espana."
+    },
+    {
+      "category": "politics",
+      "id": "069fd912b3406ea10755",
+      "priority": 50,
+      "published_at": "2026-12-12T21:00:28Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Donald Trump responde a la invitación de Volodímir Zelenski indicando que viajará a Ucrania cuando finalice la guerra.",
+      "title": "Donald Trump responde a invitación de Volodímir Zelenski a Ucrania: \"En cuanto haya paz, iré\"",
+      "url": "https://rpp.pe/mundo/actualidad/donald-trump-responde-a-invitacion-de-volodimir-zelenski-a-ucrania-en-cuanto-haya-paz-ire-noticia-1722506",
+      "why_it_matters": "Muestra la postura geopolítica de Estados Unidos respecto al conflicto entre Rusia y Ucrania."
+    },
+    {
+      "category": "other",
       "id": "0fe9127f93f8c9249f37",
       "priority": 50,
       "published_at": "2026-12-12T03:37:10Z",
@@ -8029,6 +8365,18 @@
       "why_it_matters": "Muestra las tensiones sociales actuales en Europa que afectan a la comunidad de la región en el extranjero."
     },
     {
+      "category": "other",
+      "id": "9b133ff539f968fef930",
+      "priority": 45,
+      "published_at": "2026-12-13T01:45:13Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El futbolista peruano-venezolano Jonathan Bilbao se coronó campeón de la Liga FUTVE con el Carabobo FC.",
+      "title": "¡Peruano campeón en el extranjero! Jonathan Bilbao conquistó la Liga FUTVE con Carabobo FC",
+      "url": "https://rpp.pe/futbol/peruanos-en-el-mundo/peruano-campeon-en-el-extranjero-jonathan-bilbao-conquisto-la-liga-futve-con-carabobo-fc-noticia-1722531",
+      "why_it_matters": "Resalta el éxito de los deportistas peruanos que compiten y triunfan en el extranjero."
+    },
+    {
       "category": "politics",
       "id": "492d61470916da68b865",
       "priority": 45,
@@ -8375,6 +8723,102 @@
       "title": "Quiénes son los 7 fundadores de Anthropic que están a punto de convertirse en multimillonarios",
       "url": "https://www.bbc.com/mundo/articles/cm98x39221yro?at_medium=RSS&at_campaign=rss",
       "why_it_matters": "Destaca el crecimiento financiero y el impacto global de la industria de la inteligencia artificial."
+    },
+    {
+      "category": "other",
+      "id": "1a94c867d0c3ac029a06",
+      "priority": 40,
+      "published_at": "2026-12-13T01:47:57Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Gonzalo Vera ganó cuatro medallas de oro y se consagró campeón nacional absoluto y sub-19 de tenis de mesa en 2026.",
+      "title": "Arrasó con los premios: Gonzalo Vera se consagró campeón nacional absoluto y sub-19 de tenis de mesa",
+      "url": "https://rpp.pe/tenis/mas-tenis/gonzalo-vera-se-consagro-campeon-nacional-absoluto-y-sub-19-de-tenis-de-mesa-noticia-1722530",
+      "why_it_matters": "Destaca el talento y los logros de los deportistas peruanos en disciplinas nacionales."
+    },
+    {
+      "category": "security",
+      "id": "5063c8036c9cdb278bac",
+      "priority": 40,
+      "published_at": "2026-12-13T00:30:48Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Cientos de palestinos despidieron al baloncestista Musa Musa, quien murió en un bombardeo israelí en Gaza.",
+      "title": "Cientos de palestinos despiden al baloncestista Musa Musa, asesinado por Israel en Gaza",
+      "url": "https://rpp.pe/mundo/actualidad/cientos-de-palestinos-despiden-al-baloncestista-musa-musa-asesinado-por-israel-en-gaza-noticia-1722527",
+      "why_it_matters": "Informa sobre el impacto del conflicto en Gaza en figuras del deporte local."
+    },
+    {
+      "category": "other",
+      "id": "0171311636e11e55beaf",
+      "priority": 40,
+      "published_at": "2026-12-12T22:50:22Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Robbie Williams se presentará en el estadio San Marcos de Lima como cierre de su gira mundial Britpop.",
+      "title": "Robbie Williams en Lima: horarios, bandas invitadas, accesos y entradas para su concierto en San Marcos",
+      "url": "https://rpp.pe/musica/conciertos/robbie-williams-en-lima-horarios-bandas-invitadas-accesos-y-entradas-para-su-concierto-en-san-marcos-noticia-1722453",
+      "why_it_matters": "Es un evento de interés cultural y de entretenimiento para los seguidores del artista en el país."
+    },
+    {
+      "category": "other",
+      "id": "c3f06f728cfd13d173a9",
+      "priority": 40,
+      "published_at": "2026-12-12T21:55:10Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El club Universitario de Deportes despidió a Fabiola Herrera tras anunciar su retiro del fútbol profesional.",
+      "title": "\"Gracias por siempre\": Universitario se despidió de Fabiola Herrera tras anunciar su retiro del fútbol profesional",
+      "url": "https://rpp.pe/futbol/descentralizado/universitario-se-despidio-de-fabiola-herrera-tras-anunciar-su-retiro-del-futbol-profesional-noticia-1722510",
+      "why_it_matters": "Es de interés para los seguidores del fútbol femenino nacional y del club merengue."
+    },
+    {
+      "category": "services",
+      "id": "04c2d69510d93a914eb8",
+      "priority": 40,
+      "published_at": "2026-12-12T21:40:24Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El humorista peruano Miguelito Barraza continuará hospitalizado para que los médicos determinen la causa de sus problemas de salud tras sufrir un desmayo y sangrado.",
+      "title": "Miguelito Barraza seguirá hospitalizado mientras médicos investigan el origen de sus problemas de salud",
+      "url": "https://rpp.pe/famosos/farandula/miguelito-barraza-seguira-hospitalizado-mientras-medicos-investigan-el-origen-de-sus-problemas-de-salud-noticia-1722509",
+      "why_it_matters": "Informa sobre el estado de salud de una figura pública muy conocida en el ámbito artístico nacional."
+    },
+    {
+      "category": "security",
+      "id": "7c1b972cbe359f115864",
+      "priority": 40,
+      "published_at": "2026-12-12T21:38:38Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Residentes en Belgrado donan sangre y organizan suministros de emergencia tras una serie de explosiones mortales en una fabrica.",
+      "title": "Belgrade rallies to help victims of deadly factory explosions",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/belgrade-rallies-to-help-victims-of-deadly-factory-explosions?traffic_source=rss",
+      "why_it_matters": "Muestra la solidaridad ciudadana ante una crisis humanitaria y de seguridad local."
+    },
+    {
+      "category": "security",
+      "id": "8c9e506d48ee274c460c",
+      "priority": 40,
+      "published_at": "2026-12-12T19:33:11Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "El activista sirio Omar Alshogre regresó a la notoria prisión de Sednaya por primera vez desde que salió en 2015.",
+      "title": "Syrian activist returns to Sednaya prison where he was detained",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-sv-omar-alshogre-returns-saydnaya-prison-syria?traffic_source=rss",
+      "why_it_matters": "Destaca la continua búsqueda de justicia y la memoria histórica tras el conflicto en Siria."
+    },
+    {
+      "category": "other",
+      "id": "c165416bab23e400571a",
+      "priority": 40,
+      "published_at": "2026-12-12T19:03:33Z",
+      "region": "peru",
+      "source": "BBC Mundo",
+      "summary": "Recordatorio histórico sobre Gene Savoy, el explorador que demostró la verdadera ubicación de Vilcabamba, el refugio del último rey inca.",
+      "title": "Gene Savoy, el \"verdadero Indiana Jones\" que descubrió Vilcabamba, el refugio del último rey inca",
+      "url": "https://www.bbc.com/mundo/articles/cly8k34d2vvo?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Relevante para la historia y arqueología de los incas y el patrimonio cultural del Perú."
     },
     {
       "category": "other",
@@ -11257,6 +11701,18 @@
       "why_it_matters": "Refleja el debate ético global sobre el uso de la tecnología militar y la inteligencia artificial en conflictos modernos."
     },
     {
+      "category": "security",
+      "id": "46aa8524e403223c5f9c",
+      "priority": 35,
+      "published_at": "2026-12-12T19:31:28Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Estados Unidos insta a diversos países a repatriar a sus ciudadanos vinculados a ISIS que se encuentran detenidos en Siria e Irak.",
+      "title": "Who should be responsible for ISIL-linked detainees?",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/12/who-should-be-responsible-for-isil-linked-detainees?traffic_source=rss",
+      "why_it_matters": "Plantea desafíos internacionales persistentes sobre la seguridad global y la responsabilidad jurídica de los detenidos."
+    },
+    {
       "category": "politics",
       "id": "7e5f9e775ef3062082d6",
       "priority": 35,
@@ -11438,6 +11894,78 @@
     },
     {
       "category": "other",
+      "id": "07030239c2b9238040fb",
+      "priority": 30,
+      "published_at": "2026-12-13T00:55:12Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "River Plate venció a Rosario Central en penales y ganó el Torneo Clausura 2026, asegurando su pase a la Copa Libertadores 2027.",
+      "title": "River Plate tocó el cielo en los penales: venció a Rosario Central y se quedó con el Torneo Clausura 2026",
+      "url": "https://rpp.pe/futbol/futbol-mundial/rosario-central-vs-river-plate-en-vivo-a-que-hora-y-donde-ver-en-directo-final-final-torneo-clausura-lpf-a-via-l1-espn-disney-partidos-de-hoy-noticia-1722367",
+      "why_it_matters": "Es información de interés deportivo internacional, relevante para los seguidores del fútbol argentino."
+    },
+    {
+      "category": "other",
+      "id": "04b2d9671a46fb058d8c",
+      "priority": 30,
+      "published_at": "2026-12-12T23:00:14Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "El VakifBank venció 3-0 al Osasco y clasificó a la final turca del Mundial de Clubes de Vóley 2026.",
+      "title": "¡Final turca! VakifBank venció 3-0 a Osasco y enfrentará a Eczacibasi por el título del Mundial de Clubes de Vóley 2026",
+      "url": "https://rpp.pe/voley/mas-voley/vakifbank-vs-osasco-en-vivo-a-que-hora-juegan-y-donde-ver-semifinal-mundial-de-clubes-de-voley-2026-via-dsports-gratis-voley-en-vivo-noticia-1722478",
+      "why_it_matters": "Muestra resultados del deporte internacional de vóley de interés general."
+    },
+    {
+      "category": "other",
+      "id": "31dccd06284601aa8641",
+      "priority": 30,
+      "published_at": "2026-12-12T22:51:22Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "La cantante María Becerra visitó Cusco, Machu Picchu y la Huacachina antes de su concierto en Lima.",
+      "title": "\"Fue mágico\": María Becerra mostró los destinos turísticos del Perú que recorrió antes de presentarse en Lima [FOTOS]",
+      "url": "https://rpp.pe/famosos/celebridades/maria-becerra-mostro-los-destinos-turisticos-del-peru-que-recorrio-antes-de-presentarse-en-lima-fotos-noticia-1722514",
+      "why_it_matters": "Promueve el turismo nacional al mostrar los atractivos del Perú a una audiencia internacional."
+    },
+    {
+      "category": "other",
+      "id": "e18ec9757e0e36e0122c",
+      "priority": 30,
+      "published_at": "2026-12-12T21:00:51Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "El Eczacibasi derrotó 3-1 al Sesi Volei Bauru y clasificó a la final del Mundial de Clubes de Vóley.",
+      "title": "De menos a más: Eczacibasi derrotó 3-1 a Sesi Volei Bauru y disputará la final del Mundial de Clubes de Vóley",
+      "url": "https://rpp.pe/futbol/futbol-mundial/eczacibasi-vs-sesi-volei-bauru-en-vivo-a-que-hora-juegan-y-donde-ver-semifinal-mundial-de-clubes-de-voley-2026-via-dsports-gratis-voley-en-vivo-noticia-1722437",
+      "why_it_matters": "Informa sobre competiciones internacionales de voleibol de alto nivel."
+    },
+    {
+      "category": "politics",
+      "id": "6846e770d0d8c3ce60d6",
+      "priority": 30,
+      "published_at": "2026-12-12T19:40:31Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Miles de manifestantes en París exigen al regulador de medios de Francia que retire la licencia de transmisión del canal CNews.",
+      "title": "Paris protesters demand French news channel CNews be taken off air",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/paris-protesters-demand-french-news-channel-cnews-be-taken-off-air?traffic_source=rss",
+      "why_it_matters": "Refleja los debates actuales sobre la regulación de los medios y la libertad de expresión en Europa."
+    },
+    {
+      "category": "other",
+      "id": "13a4527310a29dd16d3c",
+      "priority": 30,
+      "published_at": "2026-12-12T10:14:22Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "La doctora italiana Giana Monami utiliza la ciencia para investigar científicamente supuestas curaciones milagrosas en el santuario de Lourdes.",
+      "title": "Giana Monami, la doctora que examina científicamente los milagros del santuario de Lourdes",
+      "url": "https://www.bbc.com/mundo/articles/c539gd1dddj3o?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Ofrece una perspectiva de análisis científico sobre fenómenos tradicionalmente atribuidos a lo milagroso."
+    },
+    {
+      "category": "other",
       "id": "ce5c0e337b30189f7c87",
       "priority": 30,
       "published_at": "2026-12-12T03:10:26Z",
@@ -11447,6 +11975,18 @@
       "title": "Universitario en Matute: ¿cuántas veces le ganó por dos o más goles a Alianza Lima?",
       "url": "https://rpp.pe/futbol/descentralizado/universitario-en-matute-cuantas-veces-le-gano-por-dos-o-mas-goles-a-alianza-lima-noticia-1722404",
       "why_it_matters": "Trata sobre fútbol local, de interés para un sector de la audiencia pero sin impacto político o socioeconómico general."
+    },
+    {
+      "category": "security",
+      "id": "44660d3d67b6f9988cb3",
+      "priority": 30,
+      "published_at": "2026-12-12T01:23:38Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Una psiquiatra condenada a 30 años de prisión por asesinato en Bélgica logró escapar haciéndose pasar por su hija.",
+      "title": "Esta psiquiatra condenada por asesinato escapó de prisión haciéndose pasar por su hija... después desapareció",
+      "url": "https://www.bbc.com/mundo/articles/cqn0dnyk44x8o?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Muestra fallas de seguridad penitenciaria en casos de crímenes de alto perfil a nivel internacional."
     },
     {
       "category": "other",
@@ -13466,6 +14006,18 @@
     },
     {
       "category": "other",
+      "id": "7feff3db7643b17579ab",
+      "priority": 25,
+      "published_at": "2026-12-12T22:51:53Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Investigación sobre cómo células de otros seres humanos conviven en nuestro cuerpo y su impacto en la salud.",
+      "title": "Por qué viven células de otros seres humanos en nuestro cuerpo y cómo pueden estar moldeando nuestra salud",
+      "url": "https://www.bbc.com/mundo/articles/c62kl721y3eko?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Aporta al conocimiento científico general sobre la genética y el funcionamiento del cuerpo humano."
+    },
+    {
+      "category": "other",
       "id": "cb08815563bf2e69de93",
       "priority": 25,
       "published_at": "2026-12-12T00:10:50Z",
@@ -13682,6 +14234,42 @@
     },
     {
       "category": "other",
+      "id": "0e2e111ef9ded4b30e4f",
+      "priority": 20,
+      "published_at": "2026-12-12T22:50:32Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Cole Palmer y Morgan Rogers celebraron de forma irónica tras el empate entre Chelsea y Manchester City.",
+      "title": "¡Con las manos atrás! Cole Palmer y Morgan Rogers se burlaron de su polémica en el empate entre Chelsea y Manchester City",
+      "url": "https://rpp.pe/futbol/futbol-mundial/cole-palmer-y-rogers-se-burlaron-de-su-polemica-extradeportiva-en-el-empate-del-chelsea-ante-manchester-city-noticia-1722519",
+      "why_it_matters": "Es de interés para los seguidores del fútbol internacional y la Premier League."
+    },
+    {
+      "category": "other",
+      "id": "df0628ffd66f90280936",
+      "priority": 20,
+      "published_at": "2026-12-12T21:45:05Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "El Nice perdió 2 a 1 ante el Lens en un partido de la Primera División de la liga de Francia.",
+      "title": "Liga de Francia: Nice se quedó con las manos vacías ante Lens y perdió por 2 a 1",
+      "url": "https://rpp.pe/futbol/ligas-internacionales/liga-de-francia-lens-se-enfrentara-a-nice-por-la-fecha-14-noticia-1722285",
+      "why_it_matters": "Es un resultado del fútbol internacional de interés limitado para la audiencia general en Perú."
+    },
+    {
+      "category": "other",
+      "id": "5ada81a2b5c67bb96a45",
+      "priority": 20,
+      "published_at": "2026-12-12T21:09:38Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Todo va quedando listo para la gran final de la Liga MX entre Chivas y Cruz Azul, partido que se disputará en el estadio Akron bajo la dirección arbitral de César Ramos Palazuelos.",
+      "title": "Liga MX: Se define el campeón con el duelo entre Chivas y Cruz Azul",
+      "url": "https://rpp.pe/futbol/ligas-internacionales/liga-mx-se-define-el-campeon-con-el-duelo-entre-chivas-y-cruz-azul-noticia-1722507",
+      "why_it_matters": "Trata sobre un evento deportivo internacional de interés para los aficionados al fútbol."
+    },
+    {
+      "category": "other",
       "id": "0d54a60c86a6abea31a8",
       "priority": 20,
       "published_at": "2026-12-11T23:00:25Z",
@@ -13715,6 +14303,18 @@
       "title": "\"El día que murió la música\": el verdadero significado de \"American Pie\", la críptica canción del fallecido Don McLean",
       "url": "https://www.bbc.com/mundo/articles/cqrkg5dvr1yvo?at_medium=RSS&at_campaign=rss",
       "why_it_matters": "Es información cultural de interés general sobre uno de los temas musicales más emblemáticos de la historia."
+    },
+    {
+      "category": "other",
+      "id": "7dadc6ed22c08d5b15be",
+      "priority": 20,
+      "published_at": "2026-12-10T22:55:15Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "El millonario chileno Jorge Yarur compró el famoso vestido de la venganza de la princesa Diana por US$5,8 millones para exhibirlo en París.",
+      "title": "Jorge Yarur, el millonario chileno que compró el \"vestido de la venganza\" de la princesa Diana de Gales por US$5,8 millones",
+      "url": "https://www.bbc.com/mundo/articles/cqwy4evk4dl9o?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Muestra noticias de interés cultural y entretenimiento internacional relevante para coleccionistas y público general."
     },
     {
       "category": "other",
@@ -14810,6 +15410,18 @@
     },
     {
       "category": "other",
+      "id": "58d54e79506fd2f45a71",
+      "priority": 10,
+      "published_at": "2026-12-13T01:44:50Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Cerca de 1,000 personas disfrazadas de Papá Noel recorrieron las calles de Londres en una rodada benéfica.",
+      "title": "Nearly 1,000 Santas take over London streets for charity ride",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aje-onl-nf_nearly-1000-santas-take-over-london-121226?traffic_source=rss",
+      "why_it_matters": "Representa un evento festivo y de caridad local en el Reino Unido de menor interés directo para lectores en Perú."
+    },
+    {
+      "category": "other",
       "id": "31788ed8eb417ef13479",
       "priority": 10,
       "published_at": "2026-12-11T21:50:02Z",
@@ -14846,6 +15458,18 @@
     },
     {
       "category": "other",
+      "id": "8ba2b47a10e8e20cc8a9",
+      "priority": 10,
+      "published_at": "2026-12-11T12:02:04Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Estrenos de películas y series en plataformas de streaming disponibles hoy en el Perú.",
+      "title": "Estrenos de Películas hoy 12 de diciembre del 2026",
+      "url": "https://rpp.pe/cine/cartelera/estrenos-de-peliculas-hoy-11-de-diciembre-del-2026-noticia-1722263",
+      "why_it_matters": "Informa a los usuarios sobre las opciones de entretenimiento actuales en el país."
+    },
+    {
+      "category": "other",
       "id": "13c4e86e6a7f125faa93",
       "priority": 10,
       "published_at": "2026-12-10T22:45:32Z",
@@ -14855,6 +15479,18 @@
       "title": "¡Fin de la intriga!: se reveló quién compró por casi 6 millones de dólares el \"vestido de la venganza\" de Lady Di",
       "url": "https://rpp.pe/famosos/celebridades/quien-compro-el-vestido-de-la-venganza-de-lady-di-se-revela-la-identidad-del-dueno-noticia-1722202",
       "why_it_matters": "Es un dato de interés cultural e internacional sobre la historia de la realeza británica."
+    },
+    {
+      "category": "other",
+      "id": "240844638fd61b53433f",
+      "priority": 10,
+      "published_at": "2026-12-10T18:21:42Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "El humorista danés Rasmus Wallbridge fue engañado para participar en una elaborada broma al estilo del Show de Truman.",
+      "title": "El cómico danés al que engañaron para que protagonizara un 'Show de Truman' real: \"Me sentí enfadado y avergonzado\"",
+      "url": "https://www.bbc.com/mundo/articles/c6n904231lxvo?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Es una noticia de curiosidades y entretenimiento sin impacto directo en la política o economía de Perú."
     },
     {
       "category": "other",
@@ -15145,7 +15781,7 @@
       "why_it_matters": "Ofrece una perspectiva humana sobre condiciones médicas poco habladas y la salud mental."
     }
   ],
-  "generated_at": "2026-12-12T03:52:15.397544Z",
+  "generated_at": "2026-12-13T02:30:18.965393Z",
   "schema_version": 1,
   "source_failures": []
 }
