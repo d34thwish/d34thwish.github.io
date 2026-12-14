@@ -26,6 +26,18 @@
     },
     {
       "category": "alert",
+      "id": "b4164a108c150bbdc45f",
+      "priority": 90,
+      "published_at": "2026-12-13T23:39:43Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Declaran emergencia sanitaria nacional por 90 días con un presupuesto de más de 300 millones de soles para enfrentar el aumento de casos de dengue.",
+      "title": "Gobierno declara emergencia sanitaria nacional por 90 días ante aumento de casos de dengue y otras enfermedades",
+      "url": "https://rpp.pe/politica/gobierno/gobierno-declara-emergencia-sanitaria-nacional-por-90-dias-ante-aumento-de-casos-de-dengue-y-otras-enfermedades-noticia-1722650",
+      "why_it_matters": "Permite agilizar la contratación de personal, adquisición de insumos y despliegue de brigadas a nivel nacional."
+    },
+    {
+      "category": "alert",
       "id": "173b4b5d1e43e8f256d4",
       "priority": 90,
       "published_at": "2026-12-12T00:30:57Z",
@@ -263,6 +275,54 @@
       "title": "Corte de agua en Lima hoy 20 de noviembre: Distritos y horarios afectados",
       "url": "https://rpp.pe/lima/obras/corte-de-agua-en-lima-hoy-20-de-noviembre-distritos-y-horarios-afectados-noticia-1718717",
       "why_it_matters": "Es fundamental para que los ciudadanos de las zonas afectadas tomen precauciones y almacenen agua."
+    },
+    {
+      "category": "other",
+      "id": "501850c4b82dea152ac2",
+      "priority": 85,
+      "published_at": "2026-12-14T00:30:43Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Alianza Lima se consagró campeón de la Liga1 2026 tras vencer a Universitario en una definición por penales.",
+      "title": "¡Campeón en Matute!: Tras dramática definición por penales, Alianza Lima se llevó el título de la Liga1 ante Universitario",
+      "url": "https://rpp.pe/futbol/descentralizado/alianza-lima-vs-alianza-lima-en-vivo-l1-max-como-ver-desde-celular-online-tv-gratis-final-vuelta-liga1-2026-en-matute-partidos-de-hoy-noticia-1722424",
+      "why_it_matters": "Define el campeonato nacional de fútbol de primera división en el Perú."
+    },
+    {
+      "category": "security",
+      "id": "bfdefa97f6ce080b397b",
+      "priority": 85,
+      "published_at": "2026-12-14T00:00:00Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Donald Trump advierte que EE.UU. podria pasar a la ofensiva mientras continuan los combates en Yemen y ataques en Gaza.",
+      "title": "Iran war live: Trump says US ‘may go offensive’ and ‘finish it all off’",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
+      "why_it_matters": "Impacta la estabilidad geopolitica global y los precios internacionales de la energia."
+    },
+    {
+      "category": "environment",
+      "id": "6a272879ebfa3e52304f",
+      "priority": 85,
+      "published_at": "2026-12-13T23:41:18Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "La FAP y la Marina activan puentes a3reos con helic3pteros en Piura para atender emergencias por El Ni3o y trasladar pacientes.",
+      "title": "Piura: FAP y Marina activan “puentes aéreos” para ayudar a la población ante las emergencias por el fenómeno El Niño",
+      "url": "https://rpp.pe/peru/piura/piura-fap-y-marina-activan-puentes-aereos-para-ayudar-a-la-poblacion-ante-las-emergencias-por-el-fenomeno-el-nino-noticia-1722633",
+      "why_it_matters": "Es crucial para la seguridad y la salud de la poblaci3n afectada por desastres naturales en el norte del pa3s."
+    },
+    {
+      "category": "environment",
+      "id": "028a9f143be266501960",
+      "priority": 85,
+      "published_at": "2026-12-13T22:43:41Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Senamhi alertó sobre lluvias de moderada a extrema intensidad con descargas eléctricas en la costa y sierra norte y centro, del 15 al 17 de diciembre.",
+      "title": "Senamhi alerta sobre lluvias \"de moderada a extrema intensidad\" con descargas eléctricas en la costa y sierra norte y centro",
+      "url": "https://rpp.pe/peru/actualidad/senamhi-alerta-sobre-lluvias-de-moderada-a-extrema-intensidad-con-descargas-electricas-en-la-costa-y-sierra-norte-y-centro-noticia-1722634",
+      "why_it_matters": "Es crucial para la población en las zonas afectadas para prevenir daños materiales y personales ante posibles inundaciones o huaicos."
     },
     {
       "category": "alert",
@@ -1175,6 +1235,42 @@
       "title": "Más del 80 % de las víctimas de violencia en el Perú son mujeres, advierte ONG CHS Alternativo",
       "url": "https://rpp.pe/peru/actualidad/mas-del-80-de-las-victimas-de-violencia-en-el-peru-son-mujeres-advierte-ong-chs-alternativo-noticia-1718606",
       "why_it_matters": "Visibiliza la gravedad de la violencia de género en el país y la necesidad de un tratamiento informativo adecuado."
+    },
+    {
+      "category": "security",
+      "id": "63bb34fdefd4610084b8",
+      "priority": 80,
+      "published_at": "2026-12-13T21:36:14Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Explosiones en una fábrica de municiones en Serbia dejaron 14 muertos y 1.700 heridos.",
+      "title": "Qué se sabe de las explosiones en una fábrica de municiones en Serbia que dejaron 14 muertos y más de 1.700 heridos",
+      "url": "https://www.bbc.com/mundo/articles/cjx2rz47d2qyo?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Pone en riesgo la seguridad pública y la estabilidad militar de la región."
+    },
+    {
+      "category": "security",
+      "id": "1c1b96a2f8adb7045ed2",
+      "priority": 80,
+      "published_at": "2026-12-13T19:38:50Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Al menos 13 muertos en explosión en fábrica de explosivos cerca de Belgrado.",
+      "title": "Prva Iskra explosives factory blast: What drives Serbia’s arms trade?",
+      "url": "https://www.aljazeera.com/news/2026/12/13/prva-iskra-explosives-factory-blast-what-drives-serbias-arms-trade?traffic_source=rss",
+      "why_it_matters": "Incidente aumenta la preocupación por la seguridad y el comercio de armas en la región."
+    },
+    {
+      "category": "alert",
+      "id": "7e9d61435b22446fd9e4",
+      "priority": 80,
+      "published_at": "2026-12-13T18:21:32Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Un salón deportivo se ha convertido en el centro de una gran campaña de ayuda tras los mortíferos atentados en una fábrica cerca de Belgrado.",
+      "title": "Aid pours in for survivors of Serbia’s deadly factory blasts",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aid-pours-in-for-survivors-of-serbias-deadly-factory-blasts?traffic_source=rss",
+      "why_it_matters": "Importa por la magnitud de la tragedia y la respuesta internacional."
     },
     {
       "category": "politics",
@@ -2123,6 +2219,42 @@
       "title": "Corte de agua en Lima hoy 19 de noviembre: Distritos y horarios afectados",
       "url": "https://rpp.pe/lima/obras/corte-de-agua-en-lima-hoy-19-de-noviembre-distritos-y-horarios-afectados-noticia-1718505",
       "why_it_matters": "Es fundamental para que los afectados tomen precauciones y almacenen agua adecuadamente."
+    },
+    {
+      "category": "other",
+      "id": "7b7b359c39d12f85a032",
+      "priority": 75,
+      "published_at": "2026-12-14T01:52:33Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Alianza Lima celebró la obtención del campeonato de la Liga 1 2026 tras vencer en penales a Universitario de Deportes en Matute.",
+      "title": "¡Fiesta en el Matute! Alianza Lima levantó el trofeo de campeón de la Liga 1 2026",
+      "url": "https://rpp.pe/futbol/descentralizado/alianza-campeon-asi-fue-la-emotiva-celebracion-con-la-copa-de-la-liga-1-2026-noticia-1722664",
+      "why_it_matters": "Informa sobre uno de los eventos futbolísticos locales más importantes del año para la afición peruana."
+    },
+    {
+      "category": "economy",
+      "id": "ca31b8ac498f05d4d10d",
+      "priority": 75,
+      "published_at": "2026-12-13T22:10:54Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "ADEX advierte que las exportaciones peruanas se han desacelerado debido al Fenómeno El Niño, estimando un complejo año 2027.",
+      "title": "ADEX advierte que exportaciones ya se han desacelerado por El Niño",
+      "url": "https://rpp.pe/mundo/actualidad/adex-advierte-que-exportaciones-ya-se-han-desacelerado-por-el-nino-noticia-1722635",
+      "why_it_matters": "Afecta la economía nacional y el sector agroexportador del país, anticipando dificultades financieras y logísticas."
+    },
+    {
+      "category": "security",
+      "id": "7f1364058ffac5e5277c",
+      "priority": 75,
+      "published_at": "2026-12-13T20:15:38Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Un sujeto disparó durante un enfrentamiento entre presuntos barristas en Los Olivos, previo al clásico.",
+      "title": "Los Olivos: sujeto disparó contra presuntos barristas en violento enfrentamiento antes del Alianza Lima vs. Universitario",
+      "url": "https://rpp.pe/lima/actualidad/los-olivos-sujeto-disparo-contra-presuntos-barristas-en-violento-enfrentamiento-antes-del-alianza-lima-vs-universitario-noticia-1722614",
+      "why_it_matters": "Evidencia problemas de violencia e inseguridad ciudadana vinculadas a eventos deportivos en Lima."
     },
     {
       "category": "alert",
@@ -3167,6 +3299,78 @@
       "title": "México, EE.UU. y Bolivia pierden su estatus de países libres de sarampión tras registrar miles de casos y decenas de muertes",
       "url": "https://www.bbc.com/mundo/articles/cq2e8xemzgpro?at_medium=RSS&at_campaign=rss",
       "why_it_matters": "Advierte sobre el resurgimiento de enfermedades prevenibles en la región americana, lo que podría representar un riesgo sanitario general."
+    },
+    {
+      "category": "other",
+      "id": "d4e16f6bc8eedf1116c4",
+      "priority": 70,
+      "published_at": "2026-12-14T02:00:59Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Paolo Guerrero fue alzado entre hombros por sus compañeros de Alianza Lima tras lograr el título nacional.",
+      "title": "¡Entre hombros! Paolo Guerrero fue alzado por sus compañeros tras consagrarse campeón de la Liga1",
+      "url": "https://rpp.pe/futbol/descentralizado/ver-celebracion-paolo-guerrero-tras-consagrarse-campeon-de-la-liga-1-video-tras-victoria-en-penales-ante-universitario-noticia-1722656",
+      "why_it_matters": "Es un momento destacado para el fútbol peruano y la carrera del delantero nacional."
+    },
+    {
+      "category": "other",
+      "id": "638be29ba12f08dfcfae",
+      "priority": 70,
+      "published_at": "2026-12-14T01:00:53Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Renzo Garc&eacute;s anot&oacute; el penal decisivo que otorg&oacute; el campeonato a Alianza Lima.",
+      "title": "Las lágrimas del campeón: el penal de Renzo Garcés que le dio el título a Alianza Lima [VIDEO]",
+      "url": "https://rpp.pe/futbol/descentralizado/ver-penal-renzo-garces-para-el-titulo-de-alianza-lima-en-matute-video-5-4-para-derrotar-a-universitario-noticia-1722655",
+      "why_it_matters": "Es un acontecimiento destacado en el ámbito deportivo nacional y de gran interés para los hinchas del club blanquiazul."
+    },
+    {
+      "category": "economy",
+      "id": "8ba1d3874f0358dea904",
+      "priority": 70,
+      "published_at": "2026-12-14T00:15:20Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El Gobierno aprobó un bono de 200 soles para conductores de motos y mototaxis en tres regiones amazónicas ante el riesgo de desabastecimiento de combustibles.",
+      "title": "Decreto de urgencia autoriza otorgar bono de 200 soles a conductores de motos y mototaxis en tres regiones amazónicas",
+      "url": "https://rpp.pe/politica/gobierno/bono-de-200-soles-para-mototaxistas-de-loreto-ucayali-y-madre-de-dios-noticia-1722654",
+      "why_it_matters": "Busca mitigar el impacto económico del encarecimiento de combustibles en zonas vulnerables afectadas por El Niño."
+    },
+    {
+      "category": "politics",
+      "id": "1d50e8fc9144b2c34f9a",
+      "priority": 70,
+      "published_at": "2026-12-13T19:45:27Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "El juicio de los seis periodistas detenidos en Egipto se pospone al 27 de diciembre, con penas de cadena perpetua.",
+      "title": "Egypt releases two of six detained Matsadaash journalists",
+      "url": "https://www.aljazeera.com/news/2026/12/13/egypt-releases-two-of-six-detained-matsadaash-journalists?traffic_source=rss",
+      "why_it_matters": "La libertad de prensa y la situación política en Egipto afectan la estabilidad regional."
+    },
+    {
+      "category": "politics",
+      "id": "af63d00698c480fb0897",
+      "priority": 70,
+      "published_at": "2026-12-13T17:29:40Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Los republicanos aseguraron los dos últimos escaños en el Congreso de EE. UU.",
+      "title": "Republicans win final two seats in US Congress",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/republicans-win-final-two-seats-in-us-congress?traffic_source=rss",
+      "why_it_matters": "Relevante para la política estadounidense y su influencia global."
+    },
+    {
+      "category": "politics",
+      "id": "05c70d388d59bb1c047a",
+      "priority": 70,
+      "published_at": "2026-12-13T05:19:41Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Nicosia sigue dividida tras la caída del Muro de Berlín, con alambres de púas y torres de vigilancia separando la ciudad.",
+      "title": "Nicosia, la última capital del mundo que sigue dividida y separada por alambres de púas y torres de vigilancia",
+      "url": "https://www.bbc.com/mundo/articles/c5vgjzk3d0nmo?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Ilustra la persistencia de conflictos territoriales que afectan la estabilidad regional."
     },
     {
       "category": "security",
@@ -4681,6 +4885,30 @@
       "why_it_matters": "Define el reordenamiento geopolítico global y las relaciones de poder entre las principales superpotencias."
     },
     {
+      "category": "other",
+      "id": "05b3af7cdd0a8dd0aa7f",
+      "priority": 65,
+      "published_at": "2026-12-14T01:30:08Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Paolo Guerrero afirm&oacute; que el campeonato obtenido con Alianza Lima es el logro m&aacute;s importante de su trayectoria deportiva.",
+      "title": "Paolo Guerrero tras coronarse campeón con Alianza Lima: \"Es el título más importante de mi carrera\"",
+      "url": "https://rpp.pe/futbol/descentralizado/paolo-guerrero-tras-coronarse-campeon-con-alianza-lima-es-el-titulo-mas-importante-de-mi-carrera-universitario-de-deportes-liga-1-noticia-1722661",
+      "why_it_matters": "Tiene gran relevancia medi&aacute;tica debido a la figura de Paolo Guerrero en el f&uacute;tbol peruano."
+    },
+    {
+      "category": "security",
+      "id": "79e8ee52af88e5d60dab",
+      "priority": 65,
+      "published_at": "2026-12-13T19:50:40Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Las relaciones diplomáticas entre EE. UU., Rusia y Ucrania están cambiando.",
+      "title": "Are altered allegiances affecting the Ukraine war?",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/13/are-altered-allegiances-affecting-the-ukraine-war?traffic_source=rss",
+      "why_it_matters": "Puede influir en la dinámica del conflicto ucraniano."
+    },
+    {
       "category": "economy",
       "id": "7cdde5d00b489195f8b5",
       "priority": 65,
@@ -4895,6 +5123,102 @@
       "title": "Temblor en Perú, hoy 19 de noviembre: magnitud y epicentro del sismo según IGP",
       "url": "https://rpp.pe/lima/desastres-naturales/temblor-en-peru-hoy-18-de-noviembre-magnitud-y-epicentro-del-sismo-segun-igp-live-3719",
       "why_it_matters": "Mantiene informada a la ciudadanía sobre la actividad sísmica reciente en el país."
+    },
+    {
+      "category": "other",
+      "id": "c4518b1d8a2775120d1a",
+      "priority": 60,
+      "published_at": "2026-12-14T01:50:57Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Renzo Garcés declaró haber estado nervioso antes de ejecutar el penal que dio el título a Alianza Lima.",
+      "title": "Renzo Garcés admitió haber estado \"muy nervioso\" antes de patear el penal que hizo campeón a Alianza Lima",
+      "url": "https://rpp.pe/futbol/descentralizado/alianza-lima-campeon-de-la-liga1-renzo-garces-renzo-garces-admite-haber-estado-muy-nervioso-antes-de-patear-el-penal-decisivo-noticia-1722663",
+      "why_it_matters": "Ofrece detalles y reacciones directas de los protagonistas tras la final del fótbol peruano."
+    },
+    {
+      "category": "other",
+      "id": "0843ce9189fb20792097",
+      "priority": 60,
+      "published_at": "2026-12-14T01:10:30Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El arquero Alejandro Duarte revel&oacute; la predicci&oacute;n del t&eacute;cnico Pablo Guede sobre su protagonismo en la tanda de penales.",
+      "title": "Alejandro Duarte revela la premonición de Pablo Guede antes de la final: “Vamos a campeonar contigo atajando penales”",
+      "url": "https://rpp.pe/futbol/descentralizado/alianza-lima-campeon-de-la-liga1-alejandro-duarte-revela-la-premonicion-de-pablo-guede-vamos-a-campeonar-contigo-atajando-penales-noticia-1722660",
+      "why_it_matters": "Muestra detalles internos de la preparaci&oacute;n y motivaci&oacute;n del equipo campe&oacute;n peruano."
+    },
+    {
+      "category": "services",
+      "id": "f26789d571a3faec6b5e",
+      "priority": 60,
+      "published_at": "2026-12-13T22:04:39Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Se detalló el orden de obligatoriedad para prestar alimentos, siendo el cónyuge, descendientes, ascendientes y hermanos los responsables.",
+      "title": "¿Quiénes están obligados a prestar alimentos?",
+      "url": "https://rpp.pe/lima/actualidad/quienes-estan-obligados-a-prestar-alimentos-noticia-1722573",
+      "why_it_matters": "Orienta a los ciudadanos sobre los deberes legales y familiares respecto a las obligaciones alimentarias en el país."
+    },
+    {
+      "category": "security",
+      "id": "1c84c90c152e773adb2a",
+      "priority": 60,
+      "published_at": "2026-12-13T21:30:38Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "El padre del narcotraficante ecuatoriano alias Fito solicitó arresto domiciliario tras ser detenido en Quito por una investigación de lavado de dinero.",
+      "title": "Ecuador: padre del narcotraficante Fito pide arresto domiciliario por caso de blanqueo",
+      "url": "https://rpp.pe/mundo/latinoamerica/ecuador-padre-del-narcotraficante-fito-pide-arresto-domiciliario-por-caso-de-blanqueo-noticia-1722626",
+      "why_it_matters": "Muestra los vínculos y las ramificaciones familiares en redes del narcotráfico internacional en la región."
+    },
+    {
+      "category": "politics",
+      "id": "ca6a02b461fee3165032",
+      "priority": 60,
+      "published_at": "2026-12-13T20:30:08Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "El juez estadounidense bloquea los planes de Trump para redecorar el campo de golf East Potomac.",
+      "title": "US judge blocks Trump’s plans to redevelop East Potomac golf course",
+      "url": "https://www.aljazeera.com/news/2026/12/13/us-judge-blocks-trumps-plans-to-redevelop-east-potomac-golf-course?traffic_source=rss",
+      "why_it_matters": "Impacta la agenda de infraestructura del presidente y la percepción pública."
+    },
+    {
+      "category": "politics",
+      "id": "a3952bb9e08fad1ec32a",
+      "priority": 60,
+      "published_at": "2026-12-13T19:30:00Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "El nuevo primer ministro Gadi Eisenkot es presentado como la 'redención' de Israel.",
+      "title": "Rebranding Israel: The myth of ‘moderate’ Eisenkot",
+      "url": "https://www.aljazeera.com/video/the-listening-post/2026/12/13/rebranding-israel-the-myth-of-moderate-eisenkot?traffic_source=rss",
+      "why_it_matters": "Su liderazgo influirá en la política interna y las relaciones internacionales de Israel."
+    },
+    {
+      "category": "economy",
+      "id": "4ed7244c4b900b3b8c0f",
+      "priority": 60,
+      "published_at": "2026-12-13T16:58:28Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Somalia relanza su aerolínea nacional tras 35 años de ausencia, buscando impulsar su economía y fortalecer lazos con la diáspora.",
+      "title": "Somalia relaunches national airline after 35-year absence from the skies",
+      "url": "https://www.aljazeera.com/news/2026/12/13/somalia-relaunches-national-airline-after-35-year-absence-from-the-skies?traffic_source=rss",
+      "why_it_matters": "Significa un impulso económico y una nueva conexión con la diáspora somalí."
+    },
+    {
+      "category": "environment",
+      "id": "0433808c2a75a2426be1",
+      "priority": 60,
+      "published_at": "2026-12-13T09:00:45Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El Senamhi presentó el pronóstico del clima y la temperatura para Lima y diversas ciudades del Perú.",
+      "title": "SENAMHI: Pronóstico del clima hoy domingo 13 de diciembre 2026",
+      "url": "https://rpp.pe/peru/actualidad/senamhi-pronostico-del-clima-hoy-domingo-13-de-diciembre-2026-noticia-1722545",
+      "why_it_matters": "Permite a la ciudadanía planificar sus actividades diarias con base en información meteorológica oficial."
     },
     {
       "category": "security",
@@ -6649,6 +6973,18 @@
       "why_it_matters": "Ilustra las tragedias humanas y las dificultades de identificación tras desastres naturales graves en la región."
     },
     {
+      "category": "politics",
+      "id": "cbd937108e84294c53ac",
+      "priority": 55,
+      "published_at": "2026-12-13T20:22:18Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Hondureños queman una escultura de una niña palestina como protesta anti-guerra.",
+      "title": "Hondurans burn sculpture of a Palestinian girl in anti-war protest",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/hondurans-burn-sculpture-of-a-palestinian-girl-in-anti-war-protest?traffic_source=rss",
+      "why_it_matters": "Refleja tensiones regionales y la postura de la comunidad hondureña."
+    },
+    {
       "category": "security",
       "id": "8ed32173ffaa36b06866",
       "priority": 55,
@@ -6743,6 +7079,66 @@
       "title": "Por qué Putin es el ganador de la histórica reunión con Trump y Xi",
       "url": "https://www.bbc.com/mundo/articles/cwlymkv5n9vvo?at_medium=RSS&at_campaign=rss",
       "why_it_matters": "Analiza las dinámicas de poder global entre las principales potencias mundiales."
+    },
+    {
+      "category": "economy",
+      "id": "6966f862bdf22327eb7f",
+      "priority": 50,
+      "published_at": "2026-12-14T01:43:39Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Jóvenes graduados en China enfrentan serias dificultades para encontrar empleo debido a la desaceleración económica del país.",
+      "title": "500 aplicaciones y cero ofertas: el drama de los jóvenes chinos que no encuentran trabajo tras acabar la universidad",
+      "url": "https://www.bbc.com/mundo/articles/cjy5xzrz0kygo?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Refleja la crisis de empleo juvenil en una de las economías más grandes del mundo, con posibles repercusiones globales."
+    },
+    {
+      "category": "politics",
+      "id": "8225963e7bd227b51861",
+      "priority": 50,
+      "published_at": "2026-12-14T01:27:34Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Falleció a los 88 años Paul Martin, ex primer ministro de Canadá y pionero del G20, recordado por sacar a su país de una crisis fiscal.",
+      "title": "Former Canadian Prime Minister and G20 pioneer Paul Martin dies at 88",
+      "url": "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88?traffic_source=rss",
+      "why_it_matters": "Marca el adiós a una figura clave en la economía y la diplomacia internacional contemporánea."
+    },
+    {
+      "category": "economy",
+      "id": "83e37670e2ce47880fff",
+      "priority": 50,
+      "published_at": "2026-12-14T00:05:46Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Los temores sobre una burbuja de IA han disminuido pero persisten mientras se acerca el 2027 y las acciones en EE.UU. siguen costosas.",
+      "title": "Fears of an AI bubble have waned, but not gone away, as 2027 nears",
+      "url": "https://www.aljazeera.com/economy/2026/12/14/fears-of-an-ai-bubble-have-waned-but-not-gone-away-as-2027-nears?traffic_source=rss",
+      "why_it_matters": "Afecta los mercados financieros globales y la confianza de los inversores en tecnología."
+    },
+    {
+      "category": "politics",
+      "id": "15b775767544386de28c",
+      "priority": 50,
+      "published_at": "2026-12-13T22:29:02Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Lula confirma encuentros con China, Canadá y México en la cumbre del G20, sin una reunión bilateral directa con Trump.",
+      "title": "Why is Lula meeting Xi, Carney and Sheinbaum at Trump’s G20?",
+      "url": "https://www.aljazeera.com/news/2026/12/13/why-is-lula-meeting-xi-carney-and-sheinbaum-at-trumps-g20?traffic_source=rss",
+      "why_it_matters": "Define las dinámicas diplomáticas globales y comerciales frente al liderazgo de Estados Unidos."
+    },
+    {
+      "category": "economy",
+      "id": "3dd06345d36e44fb5c00",
+      "priority": 50,
+      "published_at": "2026-12-13T16:55:58Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "India y Canadá firman un acuerdo comercial histórico para duplicar el comercio bilateral para 2030.",
+      "title": "India and Canada strike landmark trade deal after years of tensions",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/india-and-canada-strike-landmark-trade-deal-after-years-of-tensions?traffic_source=rss",
+      "why_it_matters": "Impulsa el crecimiento económico y fortalece la cooperación internacional."
     },
     {
       "category": "other",
@@ -8725,6 +9121,90 @@
       "why_it_matters": "Destaca el crecimiento financiero y el impacto global de la industria de la inteligencia artificial."
     },
     {
+      "category": "environment",
+      "id": "e46984fa2c3285fe48d8",
+      "priority": 40,
+      "published_at": "2026-12-14T01:38:28Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "La muerte de elefantes en Kenia genera alarma debido a la reducción de los hábitats de vida silvestre por la expansión agrícola y de asentamientos.",
+      "title": "Elephant deaths raise alarm over Kenya’s shrinking wildlife habitats",
+      "url": "https://www.aljazeera.com/news/2026/12/14/elephant-deaths-raise-alarm-over-kenyas-shrinking-wildlife-habitats?traffic_source=rss",
+      "why_it_matters": "Ilustra la presión global sobre los ecosistemas y las rutas de migración animal frente al crecimiento humano."
+    },
+    {
+      "category": "other",
+      "id": "affa07ea95822ef77e07",
+      "priority": 40,
+      "published_at": "2026-12-13T23:50:10Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Un nino de siete anos relata su experiencia tras pasar 73 dias detenido en una instalacion del ICE en Estados Unidos.",
+      "title": "7 year old boy recounts 73 days in ICE detention",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/7-year-old-boy-recounts-73-days-in-ice-detention?traffic_source=rss",
+      "why_it_matters": "Destaca asuntos criticos sobre politicas migratorias y derechos de los menores."
+    },
+    {
+      "category": "other",
+      "id": "e17e994e55c63cbc6a3a",
+      "priority": 40,
+      "published_at": "2026-12-13T23:17:20Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Pocho Prieto, vocalista de Grupo Río, fue operado por un tumor renal y continuará con su tratamiento médico.",
+      "title": "Pocho Prieto, voz de Grupo Río, seguirá tratamiento tras cirugía por tumor renal: \"Todavía tiene batallas que dar\"",
+      "url": "https://rpp.pe/famosos/farandula/pocho-prieto-voz-de-grupo-rio-seguira-tratamiento-tras-cirugia-por-tumor-renal-noticia-1722641",
+      "why_it_matters": "Es una noticia de interés cultural y humano sobre una figura conocida de la música peruana."
+    },
+    {
+      "category": "other",
+      "id": "d05439461a38ec789233",
+      "priority": 40,
+      "published_at": "2026-12-13T22:23:32Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El delantero argentino Girotti desperdició la primera gran ocasión de gol en la final del fútbol peruano entre Alianza Lima y Universitario.",
+      "title": "¡Era tuya Girotti!: El delantero argentino desperdició la primera gran ocasión de la final entre Alianza Lima y Universitario [VIDEO]",
+      "url": "https://rpp.pe/futbol/descentralizado/era-tuya-girotti-el-delantero-argentino-desperdicio-la-primera-gran-ocasion-de-la-final-entre-alianza-lima-y-universitario-video-noticia-1722636",
+      "why_it_matters": "Mantiene informados a los aficionados del fútbol peruano sobre los momentos clave de la definición del campeonato local."
+    },
+    {
+      "category": "other",
+      "id": "5d0259cce98d69503056",
+      "priority": 40,
+      "published_at": "2026-12-13T21:45:11Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Carlos Mannucci venció 2-0 a ADA Jaén y logró su ascenso para disputar la Liga 1 2027.",
+      "title": "¡Vuelve a Primera! Mannucci venció 2-0 a ADA Jaén y disputará la Liga1 2027",
+      "url": "https://rpp.pe/futbol/segunda-division/ada-jaen-vs-san-martin-en-vivo-a-que-hora-juegan-y-donde-la-final-ida-de-la-liga-2-link-bicolor-youtube-gratis-partidos-de-hoy-noticia-1722441",
+      "why_it_matters": "Es relevante para los seguidores del fútbol peruano y la competición nacional."
+    },
+    {
+      "category": "other",
+      "id": "69c5dd912568b9777a58",
+      "priority": 40,
+      "published_at": "2026-12-13T21:12:08Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El técnico de Universitario confirmó que Gianluca Lapadula y Andy Polo no jugarán la final ante Alianza Lima debido a lesiones.",
+      "title": "Fabián Bustos confirma las bajas de Lapadula y Polo para la final ante Alianza: \"Nunca fue una posibilidad\"",
+      "url": "https://rpp.pe/futbol/descentralizado/alianza-lima-vs-universitario-fabian-bustos-dice-que-no-habia-posibilidad-que-esten-lapadula-y-polo-noticia-1722624",
+      "why_it_matters": "Es de interés para los seguidores del fútbol peruano y el torneo local."
+    },
+    {
+      "category": "alert",
+      "id": "2cdf5c8ef36a46422582",
+      "priority": 40,
+      "published_at": "2026-12-13T10:09:45Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "El Centro Sismológico Nacional de Chile registró un sismo el 13 de diciembre, detallando su magnitud y epicentro.",
+      "title": "Temblor en Chile hoy 13 de diciembre: Epicentro del sismo según CSN",
+      "url": "https://rpp.pe/mundo/chile/temblor-en-chile-hoy-13-de-diciembre-epicentro-del-sismo-segun-csn-live-3759",
+      "why_it_matters": "Mantiene informada a la audiencia sobre la actividad sísmica en la región vecina."
+    },
+    {
       "category": "other",
       "id": "1a94c867d0c3ac029a06",
       "priority": 40,
@@ -8819,6 +9299,18 @@
       "title": "Gene Savoy, el \"verdadero Indiana Jones\" que descubrió Vilcabamba, el refugio del último rey inca",
       "url": "https://www.bbc.com/mundo/articles/cly8k34d2vvo?at_medium=RSS&at_campaign=rss",
       "why_it_matters": "Relevante para la historia y arqueología de los incas y el patrimonio cultural del Perú."
+    },
+    {
+      "category": "politics",
+      "id": "b97c64fad00296a7a398",
+      "priority": 40,
+      "published_at": "2026-12-12T04:44:06Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Benjamin Netanyahu, actualmente en la oposición tras ser derrocado, ya planea su regreso político como primer ministro de Israel.",
+      "title": "\"Él piensa que su misión en la vida es ser primer ministro de Israel\": derrocado y en la oposición, Netanyahu ya trama su regreso",
+      "url": "https://www.bbc.com/mundo/articles/cmjeqgeyx5l7o?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Ilumina la persistencia de una figura central en la inestable política de Medio Oriente."
     },
     {
       "category": "other",
@@ -11701,6 +12193,18 @@
       "why_it_matters": "Refleja el debate ético global sobre el uso de la tecnología militar y la inteligencia artificial en conflictos modernos."
     },
     {
+      "category": "other",
+      "id": "307ec93f0cab1979f172",
+      "priority": 35,
+      "published_at": "2026-12-14T01:03:59Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Fernando Gaibor celebró el campeonato de Alianza Lima en la Liga1 tras vencer a Universitario y criticó a quienes desmerecieron al equipo.",
+      "title": "Fernando Gaibor respondió a los críticos de Alianza Lima tras conquistar la Liga1: “Todo el año desmerecieron el trabajo de este equipo”",
+      "url": "https://rpp.pe/futbol/descentralizado/alianza-lima-campeon-de-la-liga1-fernando-gaibor-respondio-a-los-criticos-ganar-el-campeonato-todo-el-ano-desmerecieron-el-trabajo-de-este-equipo-noticia-1722657",
+      "why_it_matters": "Cubre noticias deportivas de relevancia nacional sobre el fútbol peruano."
+    },
+    {
       "category": "security",
       "id": "46aa8524e403223c5f9c",
       "priority": 35,
@@ -11894,6 +12398,138 @@
     },
     {
       "category": "other",
+      "id": "4412fb70032d2f049898",
+      "priority": 30,
+      "published_at": "2026-12-14T01:25:25Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Robbie Williams ofreció su segundo concierto en Lima en el estadio San Marcos, interpretó un fragmento de la banda peruana Libido y prometió regresar tras disculparse por una presentación suspendida.",
+      "title": "Robbie Williams en Lima: el guiño a Libido, su promesa de volver y el cierre de su gira mundial",
+      "url": "https://rpp.pe/musica/conciertos/robbie-williams-en-lima-guino-a-libido-promesa-de-volver-y-cierre-de-su-gira-mundial-noticia-1722659",
+      "why_it_matters": "Informa sobre eventos de entretenimiento internacional y su desarrollo en la capital peruana."
+    },
+    {
+      "category": "politics",
+      "id": "8fed44c53a37ac63c49d",
+      "priority": 30,
+      "published_at": "2026-12-14T00:50:50Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Los demócratas anunciaron que Filadelfia será la sede de su convención presidencial en 2028, destacando su diversidad.",
+      "title": "Democrats announce Philadelphia as pick for 2028 presidential convention",
+      "url": "https://www.aljazeera.com/news/2026/12/14/democrats-announce-philadelphia-as-pick-for-2028-presidential-convention?traffic_source=rss",
+      "why_it_matters": "Inicia la planificación estratégica para las futuras elecciones presidenciales en Estados Unidos."
+    },
+    {
+      "category": "other",
+      "id": "c086317ba3cf60d5324c",
+      "priority": 30,
+      "published_at": "2026-12-14T00:01:15Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El arquero Diego Romero realizó una destacada doble intervención para salvar a Universitario frente a Alianza Lima.",
+      "title": "¡Que reflejos! Diego Romero salvó a Universitario con una doble intervención ante Alianza Lima [VIDEO]",
+      "url": "https://rpp.pe/futbol/descentralizado/alianza-vs-universitario-doble-atajada-espectacular-de-diego-romero-contra-jairo-velez-y-eryc-castillo-noticia-1722652",
+      "why_it_matters": "Es información de interés deportivo para los seguidores del fútbol local."
+    },
+    {
+      "category": "other",
+      "id": "1bf3e273a6ef4319f28a",
+      "priority": 30,
+      "published_at": "2026-12-13T23:01:28Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Eryc Castillo y Horacio Calcaterra protagonizaron un altercado durante el partido entre Alianza Lima y Universitario que fue revisado en el VAR.",
+      "title": "¿Era roja? Eryc Castillo protagonizó un tenso altercado con Calcaterra en el Alianza vs Universitario [VIDEO]",
+      "url": "https://rpp.pe/futbol/descentralizado/alianza-vs-universitario-eryc-castillo-protagonizo-un-tenso-cruce-con-calcaterra-y-se-salvo-de-la-tarjeta-roja-noticia-1722647",
+      "why_it_matters": "Informa sobre incidencias del clásico del fútbol peruano que atrae la atención de la afición deportiva."
+    },
+    {
+      "category": "other",
+      "id": "140634dc0792819bc972",
+      "priority": 30,
+      "published_at": "2026-12-13T22:45:13Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El arquero de Universitario, Diego Romero, realizó una gran atajada para evitar un gol de Eryc Castillo de Alianza Lima en Matute.",
+      "title": "¡Tapadón de Romero! Arquero de Universitario le ganó un mano a mano a Eryc Castillo en Matute [VIDEO]",
+      "url": "https://rpp.pe/futbol/descentralizado/ver-atajada-de-diego-romero-a-eryc-castillo-video-que-pudo-ser-el-1-0-de-alianza-lima-ante-universitario-en-matute-noticia-1722644",
+      "why_it_matters": "Es de interés para los seguidores del fútbol peruano y del torneo local."
+    },
+    {
+      "category": "other",
+      "id": "64e904835c0fbd0c3c8c",
+      "priority": 30,
+      "published_at": "2026-12-13T22:42:09Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Un gol de Alzugaray para Universitario ante Alianza Lima fue anulado por posición adelantada tras revisión.",
+      "title": "Era el tanto 'crema': Alzugaray había anotado el primer gol del Alianza vs Universitario pero fue anulado por fuera de juego",
+      "url": "https://rpp.pe/futbol/descentralizado/era-el-empate-crema-alzugaray-habia-anotado-el-primer-gol-del-alianza-vs-universitario-pero-fue-anulado-por-fuera-de-juego-noticia-1722640",
+      "why_it_matters": "Detalla jugadas clave del clásico del fútbol peruano de gran seguimiento mediático."
+    },
+    {
+      "category": "other",
+      "id": "fa373984e324d0e288b7",
+      "priority": 30,
+      "published_at": "2026-12-13T22:30:28Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Se generó una jugada polémica en Matute tras una revisión del VAR por una mano en el área que fue desestimada por una falta previa.",
+      "title": "Primera polémica en Matute: era mano dentro del área de Fara, pero árbitró cobró falta previa de Advíncula a Flores",
+      "url": "https://rpp.pe/futbol/descentralizado/ver-mano-de-cain-fara-dentro-del-area-en-alianza-lima-vs-universitario-pero-fue-anulada-por-falta-previa-de-luis-advincula-sobre-edison-flores-noticia-1722637",
+      "why_it_matters": "Destaca incidentes arbitrales relevantes dentro del fútbol peruano."
+    },
+    {
+      "category": "security",
+      "id": "5fe4014ef66a59b38193",
+      "priority": 30,
+      "published_at": "2026-12-13T22:00:35Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Un accidente de helicóptero militar en Indonesia deja seis soldados muertos y un herido durante un ejercicio de entrenamiento.",
+      "title": "Indonesia military helicopter crash kills six soldiers, injures another",
+      "url": "https://www.aljazeera.com/news/2026/12/13/indonesia-military-helicopter-crash-kills-six-soldiers-injures-another?traffic_source=rss",
+      "why_it_matters": "Es un suceso relevante sobre seguridad militar internacional."
+    },
+    {
+      "category": "economy",
+      "id": "a5c0b29fd859451f450f",
+      "priority": 30,
+      "published_at": "2026-12-13T21:59:16Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Somalia reinicia las operaciones de su aerolínea nacional tras una pausa de 35 años con el aterrizaje de tres aeronaves.",
+      "title": "Somalia relaunches its national airline after a 35-year hiatus",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/somalia-relaunches-its-national-airline-after-a-35-year-hiatus?traffic_source=rss",
+      "why_it_matters": "Marca un hito en la recuperación económica y conectividad de dicho país."
+    },
+    {
+      "category": "other",
+      "id": "cdc3fb893bd42e91d53e",
+      "priority": 30,
+      "published_at": "2026-12-13T21:55:12Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Novak Djokovic pidió ayuda y destinó fondos de su fundación para los afectados por explosiones en Serbia.",
+      "title": "Novak Djokovic hace un llamado para ayudar a los afectados por las explosiones en Serbia",
+      "url": "https://rpp.pe/mundo/europa/novak-djokovic-hace-un-llamado-para-ayudar-a-los-afectados-por-las-explosiones-en-serbia-noticia-1722628",
+      "why_it_matters": "Informa sobre una acción solidaria internacional de una figura pública del deporte."
+    },
+    {
+      "category": "other",
+      "id": "0a1b07fc2988eac1c88e",
+      "priority": 30,
+      "published_at": "2026-12-13T21:50:56Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "El primer tráiler de Sonic 4 rompió récords históricos al acumular 161 millones de visualizaciones en 24 horas. Se estrenará en Latinoamérica en marzo de 2027.",
+      "title": "'Sonic 4' rompe récords con su primer tráiler: el más visto de una película de videojuegos",
+      "url": "https://rpp.pe/cine/internacional/sonic-4-rompe-records-con-su-primer-trailer-el-mas-visto-de-una-pelicula-de-videojuegos-noticia-1722627",
+      "why_it_matters": "Muestra el gran impacto de las adaptaciones de videojuegos en la cultura pop global."
+    },
+    {
+      "category": "other",
       "id": "07030239c2b9238040fb",
       "priority": 30,
       "published_at": "2026-12-13T00:55:12Z",
@@ -11951,6 +12587,18 @@
       "title": "Paris protesters demand French news channel CNews be taken off air",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/paris-protesters-demand-french-news-channel-cnews-be-taken-off-air?traffic_source=rss",
       "why_it_matters": "Refleja los debates actuales sobre la regulación de los medios y la libertad de expresión en Europa."
+    },
+    {
+      "category": "other",
+      "id": "9c8853951254d47eeea4",
+      "priority": 30,
+      "published_at": "2026-12-12T11:39:31Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "El sextante, un instrumento de navegación de 300 años, se mantiene como una alternativa útil para los astronautas si falla la tecnología moderna.",
+      "title": "El sextante, el utensilio de hace 300 años clave en el espacio si falla la tecnología más sofisticada",
+      "url": "https://www.bbc.com/mundo/articles/cr50vzm6e3no?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Muestra cómo la tecnología tradicional aún puede desempeñar un papel crítico en la exploración espacial avanzada."
     },
     {
       "category": "other",
@@ -14234,6 +14882,30 @@
     },
     {
       "category": "other",
+      "id": "b60dcd8e67e62eeabda1",
+      "priority": 20,
+      "published_at": "2026-12-13T21:50:01Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Olympique de Marsella venció 2-1 a Olympique Lyon en la Ligue 1 con un doblete de Amine Gouiri.",
+      "title": "Liga de Francia: Amine Gouiri sentenció el triunfo 2-1 de Olympique de Marsella ante Olympique Lyon con doblete",
+      "url": "https://rpp.pe/futbol/ligas-internacionales/liga-de-francia-olympique-lyon-se-enfrentara-ante-olympique-de-marsella-por-la-fecha-14-noticia-1722454",
+      "why_it_matters": "Resultado relevante para la tabla de posiciones de la primera división de fútbol de Francia."
+    },
+    {
+      "category": "other",
+      "id": "8ed062b7c4869a47f324",
+      "priority": 20,
+      "published_at": "2026-12-13T21:45:03Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Napoli y Milan empataron 1-1 en un partido correspondiente a la Serie A de Italia.",
+      "title": "Serie A: Empate a uno entre Napoli y Milan",
+      "url": "https://rpp.pe/futbol/ligas-internacionales/serie-a-milan-va-en-busca-de-un-triunfo-ante-napoli-para-trepar-a-la-punta-noticia-1722455",
+      "why_it_matters": "Actualiza el desarrollo del torneo de fútbol italiano."
+    },
+    {
+      "category": "other",
       "id": "0e2e111ef9ded4b30e4f",
       "priority": 20,
       "published_at": "2026-12-12T22:50:32Z",
@@ -14303,6 +14975,18 @@
       "title": "\"El día que murió la música\": el verdadero significado de \"American Pie\", la críptica canción del fallecido Don McLean",
       "url": "https://www.bbc.com/mundo/articles/cqrkg5dvr1yvo?at_medium=RSS&at_campaign=rss",
       "why_it_matters": "Es información cultural de interés general sobre uno de los temas musicales más emblemáticos de la historia."
+    },
+    {
+      "category": "environment",
+      "id": "7f3a893a93a31d007332",
+      "priority": 20,
+      "published_at": "2026-12-11T15:41:57Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Murió Punch, el mono que se había vuelto viral por abrazar un peluche tras ser abandonado por su madre, debido a una infección en un zoológico de Japón.",
+      "title": "Muere Punch, el mono que se hizo viral por abrazar un peluche tras ser abandonado por su madre",
+      "url": "https://www.bbc.com/mundo/articles/c65y1zn090v4o?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Es un suceso de interés humano y animal que capturó la atención global en las redes sociales."
     },
     {
       "category": "other",
@@ -15410,6 +16094,18 @@
     },
     {
       "category": "other",
+      "id": "e114f493d56f5d20aa94",
+      "priority": 10,
+      "published_at": "2026-12-13T22:45:03Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "La selección de Estados Unidos venció a Jamaica con un gol agónico en un partido amistoso internacional.",
+      "title": "Amistoso internacional: Estados Unidos triunfó con un gol agónico en amistoso contra Jamaica",
+      "url": "https://rpp.pe/futbol/ligas-internacionales/amistoso-internacional-estados-unidos-y-jamaica-miden-fuerzas-en-un-amistoso-noticia-1722463",
+      "why_it_matters": "Informa sobre el resultado de un encuentro de fútbol internacional."
+    },
+    {
+      "category": "other",
       "id": "58d54e79506fd2f45a71",
       "priority": 10,
       "published_at": "2026-12-13T01:44:50Z",
@@ -15781,7 +16477,7 @@
       "why_it_matters": "Ofrece una perspectiva humana sobre condiciones médicas poco habladas y la salud mental."
     }
   ],
-  "generated_at": "2026-12-13T02:30:18.965393Z",
+  "generated_at": "2026-12-14T02:16:16.226353Z",
   "schema_version": 1,
   "source_failures": []
 }
