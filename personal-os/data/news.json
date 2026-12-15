@@ -25,6 +25,30 @@
       "why_it_matters": "Mantiene informada a la población sobre eventos sísmicos recientes y zonas afectadas."
     },
     {
+      "category": "economy",
+      "id": "c225fe55e36c1c592359",
+      "priority": 90,
+      "published_at": "2026-12-15T04:58:19Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Donald Trump y Narendra Modi supervisaron la firma de un importante acuerdo comercial.",
+      "title": "India and US sign $500bn trade deal",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/india-and-us-sign-500bn-trade-deal?traffic_source=rss",
+      "why_it_matters": "El acuerdo de 500 mil millones de dólares impulsará el comercio bilateral y tendrá impacto en la economía global."
+    },
+    {
+      "category": "environment",
+      "id": "564fccf97a7a382b1405",
+      "priority": 90,
+      "published_at": "2026-12-14T22:24:45Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El ENFEN advierte que la magnitud extraordinaria de El Niño Costero podría extenderse hasta marzo y mantenerse con efectos prolongados.",
+      "title": "ENFEN advierte que la magnitud extraordinaria \"sin precedentes\" de El Niño Costero podría extenderse hasta marzo",
+      "url": "https://rpp.pe/peru/actualidad/enfen-el-nino-costero-alcanzara-magnitud-extraordinaria-hasta-marzo-2027-noticia-1722788",
+      "why_it_matters": "Es crucial para la prevención de desastres, la agricultura y la planificación ante impactos climáticos en la costa peruana."
+    },
+    {
       "category": "alert",
       "id": "b4164a108c150bbdc45f",
       "priority": 90,
@@ -275,6 +299,78 @@
       "title": "Corte de agua en Lima hoy 20 de noviembre: Distritos y horarios afectados",
       "url": "https://rpp.pe/lima/obras/corte-de-agua-en-lima-hoy-20-de-noviembre-distritos-y-horarios-afectados-noticia-1718717",
       "why_it_matters": "Es fundamental para que los ciudadanos de las zonas afectadas tomen precauciones y almacenen agua."
+    },
+    {
+      "category": "alert",
+      "id": "7b2ad8fef3b957c1118c",
+      "priority": 85,
+      "published_at": "2026-12-15T02:22:26Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El Senamhi advierte que las lluvias en la costa peruana durante el verano de 2027 podrían superar hasta 20 veces sus valores normales.",
+      "title": "Senamhi advierte que lluvias en la costa podrían superar hasta 20 veces los valores normales durante el verano de 2027",
+      "url": "https://rpp.pe/peru/actualidad/senamhi-advierte-que-lluvias-en-la-costa-podrian-superar-hasta-20-veces-los-valores-normales-durante-el-verano-de-2027-noticia-1722820",
+      "why_it_matters": "Es crucial para la prevención de desastres y la mitigación de impactos por inundaciones en la costa norte y central."
+    },
+    {
+      "category": "alert",
+      "id": "91a1a7c7f62277f59b19",
+      "priority": 85,
+      "published_at": "2026-12-15T01:16:37Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El exministro de Salud Aníbal Velásquez solicitó priorizar la reducción de muertes por dengue y la instalación de Unidades de Vigilancia Clínica frente a la emergencia sanitaria.",
+      "title": "Epidemiólogo Aníbal Velásquez pide priorizar la reducción de muertes por dengue e instalar Unidades de Vigilancia Clínica",
+      "url": "https://rpp.pe/peru/actualidad/dengue-en-peru-epidemiologo-anibal-velasquez-pide-instalar-unidades-de-vigilancia-clinica-noticia-1722811",
+      "why_it_matters": "Permite entender los retos en la ejecución presupuestal del sector salud ante una epidemia activa en el país."
+    },
+    {
+      "category": "economy",
+      "id": "1825355a2b55806d67cd",
+      "priority": 85,
+      "published_at": "2026-12-15T00:19:47Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Las adjudicaciones por Obras por Impuestos superan los S/13.000 millones en 2026, duplicando la cifra del año previo.",
+      "title": "Obras por Impuestos marcan récord en 2026: adjudicaciones superan los S/13.000 millones, más del doble que el año pasado",
+      "url": "https://rpp.pe/economia/economia/obras-por-impuestos-superan-los-s-13000-millones-en-adjudicaciones-durante-2026-mas-del-doble-que-el-ano-pasado-noticia-1722809",
+      "why_it_matters": "Refleja un incremento importante en la ejecución de proyectos de infraestructura pública a nivel nacional."
+    },
+    {
+      "category": "environment",
+      "id": "8e99a286d88f6419ed0d",
+      "priority": 85,
+      "published_at": "2026-12-15T00:10:45Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El INS advierte que el zancudo del dengue ha desarrollado resistencia al malatión, insecticida utilizado por el Minsa desde 2015, aunque se planea su reemplazo entre enero y febrero.",
+      "title": "Los hallazgos del informe del INS que advierte resistencia del dengue al insecticida usado en las fumigaciones",
+      "url": "https://rpp.pe/lima/actualidad/los-hallazgos-del-informe-del-ins-que-advierte-resistencia-del-delgue-al-insecticida-usado-en-las-fumigaciones-noticia-1722756",
+      "why_it_matters": "Es crucial para la salud pública en Perú para prevenir brotes incontrolados de dengue mientras se actualizan los métodos de fumigación."
+    },
+    {
+      "category": "environment",
+      "id": "4138c1a68407d5de31e7",
+      "priority": 85,
+      "published_at": "2026-12-14T23:34:54Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Un informe de Conservación Amazónica alerta que la minería ilegal ha deforestado más de 152 mil hectáreas en la Amazonía peruana y afecta a nueve regiones.",
+      "title": "La minería ilegal ha deforestado más de 152 000 hectáreas de bosques en la Amazonía peruana, advierte un informe",
+      "url": "https://rpp.pe/peru/actualidad/la-mineria-ilegal-ha-deforestado-mas-de-152-000-hectareas-de-bosques-en-la-amazonia-peruana-advierte-un-informe-noticia-1722800",
+      "why_it_matters": "Es un grave problema ambiental y social que impacta directamente en los territorios indígenas y áreas naturales protegidas del país."
+    },
+    {
+      "category": "economy",
+      "id": "e1d0c832379f7bf2da02",
+      "priority": 85,
+      "published_at": "2026-12-14T21:30:43Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El precio de la papa se ha triplicado en los mercados de abasto de Lima y regiones, alcanzando hasta los S/8 el kilo según datos del Midagri.",
+      "title": "Precio de la papa se triplica en los mercados de abasto del país: algunas variedades llegan hasta los S/8 el kilo, ¿a qué se debe?",
+      "url": "https://rpp.pe/economia/economia/precio-de-la-papa-se-triplica-en-los-mercados-de-abasto-del-pais-algunas-variedades-llegan-hasta-los-s-8-el-kilo-a-que-se-debe-noticia-1722782",
+      "why_it_matters": "Afecta directamente el costo de la canasta básica familiar y la economía de los hogares peruanos."
     },
     {
       "category": "other",
@@ -1235,6 +1331,66 @@
       "title": "Más del 80 % de las víctimas de violencia en el Perú son mujeres, advierte ONG CHS Alternativo",
       "url": "https://rpp.pe/peru/actualidad/mas-del-80-de-las-victimas-de-violencia-en-el-peru-son-mujeres-advierte-ong-chs-alternativo-noticia-1718606",
       "why_it_matters": "Visibiliza la gravedad de la violencia de género en el país y la necesidad de un tratamiento informativo adecuado."
+    },
+    {
+      "category": "politics",
+      "id": "f4eb09516c4b17a5e283",
+      "priority": 80,
+      "published_at": "2026-12-15T05:57:44Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Las disputas comerciales, la guerra en Ucrania y las regulaciones sobre IA dominan las discusiones en la cumbre anual del G20.",
+      "title": "G20 summit opens with leaders divided on Ukraine war, international trade",
+      "url": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade?traffic_source=rss",
+      "why_it_matters": "Define la postura global sobre la guerra y el comercio, con repercusiones económicas."
+    },
+    {
+      "category": "security",
+      "id": "a6baf1c12b7fe03e3b0e",
+      "priority": 80,
+      "published_at": "2026-12-15T05:14:38Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Las autoridades afirman que los sospechosos pertenecen a un grupo rebelde designado como 'organización terrorista' por Washington en 2021.",
+      "title": "Colombia plans to extradite four suspects to US over plot against president",
+      "url": "https://www.aljazeera.com/news/2026/12/15/colombia-plans-to-extradite-four-suspects-to-us-over-plot-against-president?traffic_source=rss",
+      "why_it_matters": "La extradición busca prevenir un atentado contra la presidencia y fortalecer la cooperación internacional en seguridad."
+    },
+    {
+      "category": "environment",
+      "id": "c0e0668d6de2ba96d03d",
+      "priority": 80,
+      "published_at": "2026-12-15T02:04:55Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El Senamhi señala que la ola de calor en Lima se intensificará y podría alcanzar los 36 °C, mientras las lluvias por El Niño llegarán entre enero y marzo.",
+      "title": "Senamhi advierte que la ola de calor en Lima \"se va a intensificar\" y no descarta llegar a los 36 °C en verano",
+      "url": "https://rpp.pe/peru/actualidad/senamhi-advierte-ola-de-calor-en-lima-y-picos-de-hasta-36-0c-noticia-1722817",
+      "why_it_matters": "Informa a la población sobre eventos climáticos extremos que afectan la salud pública y la infraestructura."
+    },
+    {
+      "category": "environment",
+      "id": "5997065a7498169a766c",
+      "priority": 80,
+      "published_at": "2026-12-14T22:25:09Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El Senamhi advirtió que el fenómeno de El Niño podría disminuir en más del 20 % el rendimiento de cultivos clave en Ica, como espárragos, palta y vid.",
+      "title": "Senamhi advirtió que el fenómeno de El Niño podría reducir en más del 20 % el rendimiento de algunos cultivos en Ica",
+      "url": "https://rpp.pe/peru/actualidad/senamhi-advirtio-que-el-fenomeno-de-el-nino-podria-reducir-en-mas-del-20-el-rendimiento-de-algunos-cultivos-en-ica-noticia-1722786",
+      "why_it_matters": "Representa una amenaza significativa para la seguridad alimentaria, la economía agrícola regional y las exportaciones peruanas."
+    },
+    {
+      "category": "environment",
+      "id": "2b10120f3d7746445841",
+      "priority": 80,
+      "published_at": "2026-12-14T22:08:49Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Raoni se convirtió en un ícono dentro y fuera de Brasil de la lucha de las comunidades indígenas por su territorio.",
+      "title": "Muere a los 94 años el cacique Raoni Metuktire, el líder indígena que hizo que al mundo le importara la Amazonía",
+      "url": "https://www.bbc.com/mundo/articles/ckz74zzxgrpno?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Importancia de la defensa de la Amazonía y los derechos indígenas."
     },
     {
       "category": "security",
@@ -2219,6 +2375,66 @@
       "title": "Corte de agua en Lima hoy 19 de noviembre: Distritos y horarios afectados",
       "url": "https://rpp.pe/lima/obras/corte-de-agua-en-lima-hoy-19-de-noviembre-distritos-y-horarios-afectados-noticia-1718505",
       "why_it_matters": "Es fundamental para que los afectados tomen precauciones y almacenen agua adecuadamente."
+    },
+    {
+      "category": "politics",
+      "id": "29484061559d7a09ca1d",
+      "priority": 75,
+      "published_at": "2026-12-15T07:29:30Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "El gobierno de Venezuela libera a cientos de presos políticos tras un indulto masivo, generando emotivos reencuentros.",
+      "title": "Venezuelan political prisoners freed after mass pardon",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/venezuelan-political-prisoners-freed-after-mass-pardon?traffic_source=rss",
+      "why_it_matters": "Representa un acontecimiento político y humanitario significativo en la región sudamericana con impacto en los derechos humanos."
+    },
+    {
+      "category": "politics",
+      "id": "c02e37397528ad5cac21",
+      "priority": 75,
+      "published_at": "2026-12-15T04:52:15Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "El gobierno de Venezuela anunció el indulto de más de 1.000 personas vinculadas a conflictos políticos, incluyendo a presos en centros penitenciarios.",
+      "title": "Delcy Rodríguez anuncia el indulto de más de 1.000 personas en Venezuela vinculadas al \"conflicto político de las últimas dos décadas\"",
+      "url": "https://www.bbc.com/mundo/articles/cmp3eke9ek73o?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Representa un acontecimiento político de gran magnitud en un país vecino con impacto directo en la geopolítica sudamericana."
+    },
+    {
+      "category": "environment",
+      "id": "e7e301bd437e4d9c3c46",
+      "priority": 75,
+      "published_at": "2026-12-14T23:23:16Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El Minsa cambiará el insecticida usado contra el dengue tras confirmarse resistencia al malatión en diez localidades del país.",
+      "title": "Dengue en Perú: Minsa cambiará de insecticida tras una década de uso y años de advertencias técnicas del INS",
+      "url": "https://rpp.pe/peru/actualidad/dengue-en-peru-minsa-cambiara-de-insecticida-tras-una-decada-de-uso-y-anos-de-advertencias-tecnicas-del-ins-noticia-1722784",
+      "why_it_matters": "Afecta directamente las estrategias de control y prevención del dengue en el territorio nacional."
+    },
+    {
+      "category": "services",
+      "id": "2d6147351ad894b8b29a",
+      "priority": 75,
+      "published_at": "2026-12-14T22:25:51Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El sector educación en 2026 evidenció graves problemas estructurales como brechas de infraestructura, violencia escolar y déficit presupuestal, con cinco ministros en un solo año.",
+      "title": "De resultados preocupantes a anuncios de reformas: el 2026 en el sector educación",
+      "url": "https://rpp.pe/peru/actualidad/de-resultados-preocupantes-a-anuncios-de-reformas-el-2026-en-el-sector-educacion-noticia-1722768",
+      "why_it_matters": "La inestabilidad ministerial y los problemas estructurales afectan directamente el futuro educativo y el desarrollo de los estudiantes en el país."
+    },
+    {
+      "category": "alert",
+      "id": "b1415b760af081c7f685",
+      "priority": 75,
+      "published_at": "2026-12-14T10:42:52Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Un terremoto de magnitud 5,8 en China causó la muerte de al menos 61 personas y el colapso de viviendas.",
+      "title": "Mueren al menos 61 personas tras un terremoto de magnitud 5,8 en China",
+      "url": "https://www.bbc.com/mundo/articles/cr894j8jv35eo?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Es un desastre natural grave con múltiples víctimas atrapadas en la región de Gansu."
     },
     {
       "category": "other",
@@ -3299,6 +3515,78 @@
       "title": "México, EE.UU. y Bolivia pierden su estatus de países libres de sarampión tras registrar miles de casos y decenas de muertes",
       "url": "https://www.bbc.com/mundo/articles/cq2e8xemzgpro?at_medium=RSS&at_campaign=rss",
       "why_it_matters": "Advierte sobre el resurgimiento de enfermedades prevenibles en la región americana, lo que podría representar un riesgo sanitario general."
+    },
+    {
+      "category": "politics",
+      "id": "4048d8248b9da69a4983",
+      "priority": 70,
+      "published_at": "2026-12-15T06:15:15Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "El presidente de Colombia, Abelardo de la Espriella, ha roto formalmente las relaciones diplomáticas con Cuba y Nicaragua.",
+      "title": "Colombia severs diplomatic ties with Cuba and Nicaragua",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua?traffic_source=rss",
+      "why_it_matters": "Afecta la política y las relaciones exteriores de Colombia y sus aliados."
+    },
+    {
+      "category": "politics",
+      "id": "af28e4c35862989f1f99",
+      "priority": 70,
+      "published_at": "2026-12-15T05:07:48Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Los analistas dicen que el último acuerdo puede haber contenedido el desorden sin abordar las quejas que lo impulsan.",
+      "title": "Pakistani Kashmir protest ends, but apparent calm masks lingering tensions",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/15/pakistani-kashmir-protest-ends-but-apparent-calm-masks-lingering-tensions?traffic_source=rss",
+      "why_it_matters": "El fin de las protestas no elimina las tensiones subyacentes que podrían afectar la estabilidad regional."
+    },
+    {
+      "category": "politics",
+      "id": "036d4b01a619645de220",
+      "priority": 70,
+      "published_at": "2026-12-15T04:38:23Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "El gobierno de Venezuela anunció un indulto que libera a más de un centenar de presos políticos y otorga medidas a otros.",
+      "title": "El \"mayor indulto\" en Venezuela pone en libertad a más de un centenar de presos políticos",
+      "url": "https://rpp.pe/mundo/actualidad/el-mayor-indulto-en-venezuela-pone-en-libertad-a-mas-de-un-centenar-de-presos-politicos-noticia-1722824",
+      "why_it_matters": "Tiene un impacto significativo en la situación de derechos humanos y política en América Latina."
+    },
+    {
+      "category": "economy",
+      "id": "9d60abdb6d6f40111f2b",
+      "priority": 70,
+      "published_at": "2026-12-15T04:29:32Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "La crisis económica y energética en Cuba se agrava debido a políticas de presión internacional, generando una situación crítica de supervivencia en la isla.",
+      "title": "\"Los cubanos viven en un estado continuo de alerta y supervivencia\": la crisis silenciosa que provoca el colapso económico de la isla",
+      "url": "https://www.bbc.com/mundo/articles/c64gnjx5yw25o?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Ilustra la inestabilidad en la región caribeña y sus profundas repercusiones humanitarias y económicas."
+    },
+    {
+      "category": "politics",
+      "id": "fb6851df98e494b60285",
+      "priority": 70,
+      "published_at": "2026-12-14T22:03:14Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Rodrigo Paz anunció que se reunirá con Keiko Fujimori para gestionar la habilitación de un paso fronterizo en la Amazonía, tras participar en la plataforma Urupabol.",
+      "title": "Rodrigo Paz anunció que se reunirá con Keiko Fujimori para habilitar un paso fronterizo en la Amazonía",
+      "url": "https://rpp.pe/mundo/actualidad/rodrigo-paz-anuncio-que-se-reunira-con-keiko-fujimori-para-habilitar-un-paso-fronterizo-en-la-amazonia-noticia-1722780",
+      "why_it_matters": "Involucra a actores políticos peruanos relevantes y toca temas de integración fronteriza."
+    },
+    {
+      "category": "politics",
+      "id": "6bd34d4b04d1f5dd3e7e",
+      "priority": 70,
+      "published_at": "2026-12-14T12:27:08Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "El canciller de Israel reconoció la tragedia humana en Gaza durante un discurso.",
+      "title": "\"Los niños no deben morir en guerras de adultos\": el nuevo canciller de Israel reconoce la \"tragedia humana\" en Gaza",
+      "url": "https://www.bbc.com/mundo/articles/c6g7lkym5gvvo?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Muestra un cambio en el discurso oficial sobre el conflicto en Medio Oriente."
     },
     {
       "category": "other",
@@ -4885,6 +5173,30 @@
       "why_it_matters": "Define el reordenamiento geopolítico global y las relaciones de poder entre las principales superpotencias."
     },
     {
+      "category": "politics",
+      "id": "44b717f00f219cd25c47",
+      "priority": 65,
+      "published_at": "2026-12-15T04:12:33Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "El líder político rompió relaciones diplomáticas con Cuba y Nicaragua, exigiendo la salida de sus diplomáticos tras acusaciones de violaciones de derechos humanos.",
+      "title": "De la Espriella rompe relaciones con Cuba y Nicaragua, y pide a sus diplomáticos abandonar Colombia",
+      "url": "https://www.bbc.com/mundo/articles/cr62py335jvxo?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Marca un cambio relevante en las tensiones geopolíticas y diplomáticas dentro de América Latina."
+    },
+    {
+      "category": "politics",
+      "id": "0613b7d55800ce4ef2e4",
+      "priority": 65,
+      "published_at": "2026-12-14T21:53:54Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "La diputada Pilar Sulca fue internada de emergencia en la Unidad de Cuidados Intensivos en Ayacucho debido a un cuadro de neumonía.",
+      "title": "Diputada Pilar Sulca fue internada de emergencia en UCI en Ayacucho por un cuadro de neumonía",
+      "url": "https://rpp.pe/politica/congreso/diputada-pilar-sulca-es-internada-de-emergencia-en-uci-en-ayacucho-noticia-1722785",
+      "why_it_matters": "Afecta el normal desempeño de las actividades legislativas y de representación en la región Ayacucho."
+    },
+    {
       "category": "other",
       "id": "05b3af7cdd0a8dd0aa7f",
       "priority": 65,
@@ -5123,6 +5435,90 @@
       "title": "Temblor en Perú, hoy 19 de noviembre: magnitud y epicentro del sismo según IGP",
       "url": "https://rpp.pe/lima/desastres-naturales/temblor-en-peru-hoy-18-de-noviembre-magnitud-y-epicentro-del-sismo-segun-igp-live-3719",
       "why_it_matters": "Mantiene informada a la ciudadanía sobre la actividad sísmica reciente en el país."
+    },
+    {
+      "category": "politics",
+      "id": "3a10e0484e4c81f37c5d",
+      "priority": 60,
+      "published_at": "2026-12-15T07:03:02Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Vladimir Putin declaró ante el G20 que la guerra en Ucrania no fue una invasión y criticó las sanciones a Moscú.",
+      "title": "Full speech: Putin tells G20 Ukraine war was not an ‘invasion’",
+      "url": "https://www.aljazeera.com/news/2026/12/15/full-speech-putin-tells-g20-ukraine-war-was-not-an-invasion?traffic_source=rss",
+      "why_it_matters": "Afecta la geopolítica global y las relaciones diplomáticas internacionales."
+    },
+    {
+      "category": "economy",
+      "id": "a75bf80d567d6fd35242",
+      "priority": 60,
+      "published_at": "2026-12-15T05:58:40Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "El multimillonario estadounidense Warren Buffett deja 160 millones de dólares a su esposa e hijos y destina la mayor parte de su fortuna a la caridad.",
+      "title": "Legendary investor Warren Buffett’s will revealed",
+      "url": "https://www.aljazeera.com/economy/2026/12/15/legendary-investor-warren-buffetts-will-revealed?traffic_source=rss",
+      "why_it_matters": "Revela la magnitud de la filantropía y su impacto en la economía global."
+    },
+    {
+      "category": "politics",
+      "id": "e6e5e31453016d8b5477",
+      "priority": 60,
+      "published_at": "2026-12-15T04:55:01Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Vladimir Putin participó por videollamada en una cumbre negando la invasión a Ucrania y generando rechazo de líderes europeos.",
+      "title": "Tensión en el G20 de Miami: Putin niega invasión a Ucrania por videollamada y desata condena de líderes europeos",
+      "url": "https://rpp.pe/mundo/actualidad/cumbre-del-g20-en-miami-putin-niega-invasion-y-choca-con-europa-noticia-1722827",
+      "why_it_matters": "Afecta la geopolítica global y las relaciones diplomáticas internacionales."
+    },
+    {
+      "category": "politics",
+      "id": "2c1cc07f195d8d8938e5",
+      "priority": 60,
+      "published_at": "2026-12-15T03:21:25Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El abogado Elio Riera indico que no existe resistencia a la autoridad en la investigacion contra el diputado Heber Lopez.",
+      "title": "Abogado del diputado Heber López: \"No existe resistencia a la autoridad en este nivel de investigación tan incipiente\"",
+      "url": "https://rpp.pe/politica/congreso/abogado-del-diputado-heber-lopez-no-existe-resistencia-a-la-autoridad-en-este-nivel-de-investigacion-tan-incipiente-noticia-1722821",
+      "why_it_matters": "Involucra a figuras politicas y legales del pais, siendo de relevancia para la actualidad nacional."
+    },
+    {
+      "category": "alert",
+      "id": "fbbe695d39c7376a7069",
+      "priority": 60,
+      "published_at": "2026-12-14T23:16:43Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Familiares buscan a un joven de 31 años con síndrome de Down reportado como desaparecido en San Juan de Miraflores.",
+      "title": "San Juan de Miraflores: buscan a joven con síndrome de Down que desapareció cuando fue a comprar pan",
+      "url": "https://rpp.pe/rotafono/servicios-a-la-comunidad/san-juan-de-miraflores-buscan-a-joven-con-sindrome-de-down-que-desaparecio-cuando-fue-a-comprar-pan-noticia-1722798",
+      "why_it_matters": "Es importante para la difusión y apoyo en la búsqueda local de personas desaparecidas."
+    },
+    {
+      "category": "politics",
+      "id": "395ffd4eb5a79410a41d",
+      "priority": 60,
+      "published_at": "2026-12-14T22:15:43Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Durante la cumbre del G-20 en Florida, el presidente ruso Vladimir Putin aseguró que la guerra en Ucrania no constituye una invasión ilegal.",
+      "title": "Putin asegura que la guerra de Ucrania \"no es una invasión ilegal\" en una desafiante intervención en la cumbre del G-20",
+      "url": "https://www.bbc.com/mundo/articles/c6z0kzvm27dyo?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Refleja la postura actual de Rusia y las tensiones geopolíticas globales en foros internacionales de alto nivel."
+    },
+    {
+      "category": "security",
+      "id": "6ef9bdc027dd5643958b",
+      "priority": 60,
+      "published_at": "2026-12-14T18:19:26Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "El nuevo gobierno de Israel aprobó investigar posibles fallas de seguridad en el ataque de Hamás del 7 de octubre de 2023.",
+      "title": "El nuevo gobierno de Israel aprueba investigar posibles fallas de seguridad en el ataque de Hamás del 7 de octubre de 2023",
+      "url": "https://www.bbc.com/mundo/articles/cw5y1mednv51o?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Marca un hito político y judicial en la rendición de cuentas sobre uno de los mayores conflictos recientes en Medio Oriente."
     },
     {
       "category": "other",
@@ -7079,6 +7475,102 @@
       "title": "Por qué Putin es el ganador de la histórica reunión con Trump y Xi",
       "url": "https://www.bbc.com/mundo/articles/cwlymkv5n9vvo?at_medium=RSS&at_campaign=rss",
       "why_it_matters": "Analiza las dinámicas de poder global entre las principales potencias mundiales."
+    },
+    {
+      "category": "security",
+      "id": "f0b3b5dd9be0c4cea65b",
+      "priority": 50,
+      "published_at": "2026-12-15T06:25:39Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "El alcalde de Nueva York, Zohran Mamdani, prometió buscar justicia tras un homicidio en el metro de la ciudad.",
+      "title": "Mamdani vows justice after not guilty plea in subway killing",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/mamdani-vows-justice-after-not-guilty-plea-in-subway-killing?traffic_source=rss",
+      "why_it_matters": "Destaca asuntos de seguridad urbana y justicia en una importante ciudad internacional."
+    },
+    {
+      "category": "other",
+      "id": "9bc07c11e3dd8c9e88e9",
+      "priority": 50,
+      "published_at": "2026-12-15T03:44:58Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "El capitán australiano Mitchell Marsh renuncia al IPL para unirse al PSL, generando debate.",
+      "title": "IPL vs PSL: Last-minute player withdrawals, late signings, schedules, draft",
+      "url": "https://www.aljazeera.com/sports/2026/12/15/ipl-vs-psl-last-minute-player-withdrawals-late-signings-schedules-draft?traffic_source=rss",
+      "why_it_matters": "Impacta la dinámica de los torneos de cricket y la percepción de los jugadores internacionales."
+    },
+    {
+      "category": "security",
+      "id": "7976d40d7d1b3a60c673",
+      "priority": 50,
+      "published_at": "2026-12-15T03:37:37Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Todo el departamento de policía de Oklahoma renuncia tras que un oficial usara un taser en una mujer de 70 años.",
+      "title": "Entire police department resigns after 70-year-old woman is tasered",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/entire-police-department-resigns-after-70-year-old-woman-is-tasered?traffic_source=rss",
+      "why_it_matters": "Revela problemas de disciplina policial y la protección de derechos civiles."
+    },
+    {
+      "category": "services",
+      "id": "90f705d546107656da11",
+      "priority": 50,
+      "published_at": "2026-12-15T02:58:24Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "OpenAI lanza Skydive, una herramienta que permite controlar la computadora por voz.",
+      "title": "OpenAI launches AI tool allowing users to control their computer by voice",
+      "url": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice?traffic_source=rss",
+      "why_it_matters": "Facilita la interacción hombre-máquina y abre nuevas posibilidades de accesibilidad."
+    },
+    {
+      "category": "politics",
+      "id": "13aecf4e13eed77d0f8b",
+      "priority": 50,
+      "published_at": "2026-12-15T00:41:35Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "El gobierno interino de Venezuela, representado por Delcy Rodríguez, anuncia el mayor indulto presidencial bajo presión internacional.",
+      "title": "Delcy Rodriguez announces Venezuela’s ‘largest’ presidential pardon",
+      "url": "https://www.aljazeera.com/news/2026/12/15/delcy-rodriguez-announces-venezuelas-largest-presidential-pardon?traffic_source=rss",
+      "why_it_matters": "Tiene impacto geopolítico en la región sudamericana y en las relaciones con el gobierno de Estados Unidos."
+    },
+    {
+      "category": "economy",
+      "id": "6e93c406582843512c53",
+      "priority": 50,
+      "published_at": "2026-12-15T00:06:04Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "El testamento del fallecido multimillonario Warren Buffett detalla la distribución de su fortuna estimada en US$157.000 millones, donde sus hijos recibirán solo una fracción.",
+      "title": "El testamento de Warren Buffett revela cómo se distribuirá la enorme fortuna del fallecido multimillonario",
+      "url": "https://www.bbc.com/mundo/articles/c62klwlg5y5ko?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Muestra el destino de una de las mayores fortunas del mundo y las decisiones filantrópicas de grandes inversores."
+    },
+    {
+      "category": "other",
+      "id": "1e67198f65023900df66",
+      "priority": 50,
+      "published_at": "2026-12-14T21:58:28Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "El director ejecutivo de Anthropic admitió que el funcionamiento interno de los modelos de IA sigue sin comprenderse del todo.",
+      "title": "El jefe de Anthropic dice que \"no sabemos cómo funcionan\" los modelos de IA",
+      "url": "https://www.bbc.com/mundo/articles/c6074lld43xgo?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Refleja los desafíos actuales en la seguridad y desarrollo de la inteligencia artificial."
+    },
+    {
+      "category": "environment",
+      "id": "fcaaccc602fb5a7ce2a7",
+      "priority": 50,
+      "published_at": "2026-12-14T09:00:45Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El Senamhi presenta el pronóstico del clima para Lima y diversas ciudades del Perú, incluyendo temperatura y radiación UV.",
+      "title": "SENAMHI: Pronóstico del clima hoy lunes 14 de diciembre 2026",
+      "url": "https://rpp.pe/peru/actualidad/senamhi-pronostico-del-clima-hoy-lunes-14-de-diciembre-2026-noticia-1722690",
+      "why_it_matters": "Permite a la ciudadanía conocer las condiciones meteorológicas diarias para planificar sus actividades."
     },
     {
       "category": "economy",
@@ -9121,6 +9613,42 @@
       "why_it_matters": "Destaca el crecimiento financiero y el impacto global de la industria de la inteligencia artificial."
     },
     {
+      "category": "economy",
+      "id": "cdb3af1b5640f04295d2",
+      "priority": 40,
+      "published_at": "2026-12-15T01:05:38Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "El fallecido inversionista Warren Buffett dejó millones de dólares en herencia a su secretaria, su jefe de finanzas y empleados de su oficina principal.",
+      "title": "No solo para la familia y los fondos de caridad: Warren Buffett heredó millones de dólares a sus empleados",
+      "url": "https://rpp.pe/mundo/estados-unidos/warren-buffett-testamento-deja-millones-de-dolares-a-sus-empleados-noticia-1722812",
+      "why_it_matters": "Es un hecho de interés general sobre la gestión patrimonial de una de las figuras financieras más importantes a nivel global."
+    },
+    {
+      "category": "services",
+      "id": "d85ae6ee09adf7eb1619",
+      "priority": 40,
+      "published_at": "2026-12-14T18:41:28Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Un músico y activista escocés relata que fue infectado con VIH a los 7 años mediante una transfusión de sangre en un hospital y que le quedan pocas semanas de vida.",
+      "title": "Me infectaron con VIH en el hospital cuando tenía 7 años y ahora me quedan semanas de vida",
+      "url": "https://www.bbc.com/mundo/articles/cky86z246d6go?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Evidencia fallas históricas graves en los sistemas de salud y el impacto a largo plazo de negligencias médicas."
+    },
+    {
+      "category": "economy",
+      "id": "9b6a586704a392446d6e",
+      "priority": 40,
+      "published_at": "2026-12-14T12:28:23Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Un informe de la BBC muestra que la cantidad de argentinos que viven en Brasil se duplicó durante el gobierno de Javier Milei.",
+      "title": "Los gráficos que muestran cómo el número de argentinos que viven en Brasil se duplicó durante el gobierno de Javier Milei",
+      "url": "https://www.bbc.com/mundo/articles/c9vg2jgrj4l6o?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Refleja los cambios migratorios y económicos en la región sudamericana debido al deterioro del mercado laboral argentino."
+    },
+    {
       "category": "environment",
       "id": "e46984fa2c3285fe48d8",
       "priority": 40,
@@ -9191,6 +9719,18 @@
       "title": "Fabián Bustos confirma las bajas de Lapadula y Polo para la final ante Alianza: \"Nunca fue una posibilidad\"",
       "url": "https://rpp.pe/futbol/descentralizado/alianza-lima-vs-universitario-fabian-bustos-dice-que-no-habia-posibilidad-que-esten-lapadula-y-polo-noticia-1722624",
       "why_it_matters": "Es de interés para los seguidores del fútbol peruano y el torneo local."
+    },
+    {
+      "category": "other",
+      "id": "3768cf361532f0accce5",
+      "priority": 40,
+      "published_at": "2026-12-13T18:11:56Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "John McCarthy acuñó el término inteligencia artificial hace más de 70 años y predijo su impacto actual.",
+      "title": "John McCarthy, el científico estadounidense que hace más de 70 años acuñó el término \"inteligencia artificial\" y predijo la actual revolución de la IA",
+      "url": "https://www.bbc.com/mundo/articles/cqm2dml7xv2wo?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Permite comprender los orígenes conceptuales de la tecnología que actualmente transforma la sociedad global."
     },
     {
       "category": "alert",
@@ -12397,6 +12937,90 @@
       "why_it_matters": "Refleja el auge de los movimientos de extrema derecha y su discurso sobre inmigración en la política europea actual."
     },
     {
+      "category": "security",
+      "id": "3985e1f213d90ca5c02b",
+      "priority": 30,
+      "published_at": "2026-12-15T01:04:10Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Emilie Keuning, esposa del guitarrista de The Killers, saltó por una ventana con su bebé para escapar de un asalto en su hogar.",
+      "title": "Esposa de Dave Keuning, guitarrista de The Killers, saltó de una ventana con su bebé para escapar de ladrones",
+      "url": "https://rpp.pe/famosos/celebridades/esposa-de-dave-keuning-guitarrista-de-the-killers-salto-de-una-ventana-con-su-bebe-para-escapar-de-ladrones-noticia-1722810",
+      "why_it_matters": "Muestra un incidente de inseguridad ciudadana que afectó a un personaje vinculado al entretenimiento internacional."
+    },
+    {
+      "category": "other",
+      "id": "181c0feb1cdb5b10a63f",
+      "priority": 30,
+      "published_at": "2026-12-15T01:03:13Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Deportivo Wanka y Olva Latino compiten por la permanencia en la Liga Peruana de Vóley.",
+      "title": "Deportivo Wanka y Olva Latino y la pelea por mantenerse en la Liga Peruana de Vóley: ¿qué resultados necesitan para seguir en la LPV?",
+      "url": "https://rpp.pe/voley/mas-voley/liga-peruana-de-voley-que-resultados-necesita-deportivo-wanka-y-oiva-latino-para-seguir-en-el-torneo-lpv-noticia-1722807",
+      "why_it_matters": "Mantiene el interés de los aficionados al deporte local sobre el futuro de los equipos en la liga."
+    },
+    {
+      "category": "other",
+      "id": "39c197c80d6fc8a642e3",
+      "priority": 30,
+      "published_at": "2026-12-14T23:34:07Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "La UCV recibió un reconocimiento internacional de Moodle por su innovación en educación virtual a través de la plataforma Clementina.",
+      "title": "UCV recibe reconocimiento internacional de Moodle por su innovación en educación virtual",
+      "url": "https://rpp.pe/campanas/publirreportaje/ucv-recibe-reconocimiento-internacional-de-moodle-por-su-innovacion-en-educacion-virtual-noticia-1722801",
+      "why_it_matters": "Destaca el avance tecnológico y la educación virtual peruana en el ámbito internacional."
+    },
+    {
+      "category": "other",
+      "id": "390dd94f4ee957af8799",
+      "priority": 30,
+      "published_at": "2026-12-14T22:25:36Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El volante chileno Esteban Pavez confirmó que continuará jugando una temporada más en Alianza Lima tras cumplir cláusulas.",
+      "title": "Esteban Pavez confirmó su continuidad en Alianza Lima: \"Me quedo un año más\"",
+      "url": "https://rpp.pe/futbol/descentralizado/alianza-lima-esteban-pavez-confirmo-su-continuidad-me-quedo-un-ano-mas-liga-1-noticia-1722783",
+      "why_it_matters": "Interesa a los seguidores del fútbol peruano y la planificación deportiva del club Alianza Lima."
+    },
+    {
+      "category": "other",
+      "id": "6896c1ac58131392e98d",
+      "priority": 30,
+      "published_at": "2026-12-14T22:23:31Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Ana Paula Consorte expresó su emoción por el campeonato de Alianza Lima obtenido por Paolo Guerrero en la Liga 1 2026.",
+      "title": "Ana Paula Consorte llora por triunfo de Paolo Guerrero con Alianza: \"Es lindo verlo disfrutar su sueño\"",
+      "url": "https://rpp.pe/famosos/farandula/ana-paula-consorte-llora-por-triunfo-de-paolo-guerrero-con-alianza-es-lindo-verlo-disfrutar-su-sueno-noticia-1722789",
+      "why_it_matters": "Es un suceso de interés para el ámbito del espectáculo y deportivo local, sin mayor impacto político o económico."
+    },
+    {
+      "category": "other",
+      "id": "9f5c214962dbbaae6730",
+      "priority": 30,
+      "published_at": "2026-12-14T12:40:38Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Una periodista de la BBC intentó reducir su edad biológica mediante cambios de hábitos y tratamientos durante 10 semanas.",
+      "title": "Intenté reducir 10 años de mi edad biológica en 10 semanas: esto fue lo que pasó",
+      "url": "https://www.bbc.com/mundo/articles/cm752gw3n0wno?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Muestra de forma práctica los alcances y limitaciones de las tendencias actuales en longevidad y salud."
+    },
+    {
+      "category": "economy",
+      "id": "09d2e58859819d031594",
+      "priority": 30,
+      "published_at": "2026-12-14T10:59:39Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Se reportó la cotización del dólar blue en Argentina para este lunes 14 de diciembre, ubicándose en 1680 para la compra y 1700 para la venta.",
+      "title": "Argentina: dólar blue hoy a cuánto cotiza este lunes 14 de diciembre",
+      "url": "https://rpp.pe/mundo/argentina/argentina-dolar-blue-hoy-a-cuanto-cotiza-este-lunes-14-de-diciembre-noticia-1722695",
+      "why_it_matters": "Es información económica internacional de un país vecino, de interés general pero no directamente local."
+    },
+    {
       "category": "other",
       "id": "4412fb70032d2f049898",
       "priority": 30,
@@ -12527,6 +13151,18 @@
       "title": "'Sonic 4' rompe récords con su primer tráiler: el más visto de una película de videojuegos",
       "url": "https://rpp.pe/cine/internacional/sonic-4-rompe-records-con-su-primer-trailer-el-mas-visto-de-una-pelicula-de-videojuegos-noticia-1722627",
       "why_it_matters": "Muestra el gran impacto de las adaptaciones de videojuegos en la cultura pop global."
+    },
+    {
+      "category": "other",
+      "id": "07ee7dcdedde5481a9de",
+      "priority": 30,
+      "published_at": "2026-12-13T11:04:09Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Una mujer relata su proceso para eliminar cientos de tatuajes impuestos por una expareja abusiva.",
+      "title": "\"Me estoy borrando uno a uno los 250 tatuajes que mi abusiva expareja me hizo en todo el cuerpo\"",
+      "url": "https://www.bbc.com/mundo/articles/c3qj51nw5k4jo?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Aborda temas de superación personal y violencia de género."
     },
     {
       "category": "other",
@@ -14882,6 +15518,42 @@
     },
     {
       "category": "other",
+      "id": "2f3edc8443894a005c26",
+      "priority": 20,
+      "published_at": "2026-12-15T00:02:39Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Se dio a conocer la programación de los partidos y horarios para la fecha 11 de la Fase 1 de la Liga Peruana de Vóley.",
+      "title": "Con el San Martín vs Universitario: conoce la programación de la fecha 11 de la Fase 1 de la Liga Peruana de Vóley",
+      "url": "https://rpp.pe/voley/mas-voley/programacion-de-la-fecha-11-de-la-etapa-1-de-liga-peruana-de-voley-2026-2027-en-vivo-partidos-fechas-y-horarios-alianza-lima-universitario-san-martin-regatas-lima-noticia-1722806",
+      "why_it_matters": "Es relevante para los seguidores del voleibol nacional y la actualidad deportiva local."
+    },
+    {
+      "category": "other",
+      "id": "69a2278debb96856f53c",
+      "priority": 20,
+      "published_at": "2026-12-14T22:10:00Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Espanyol y Celta empataron 1-1 en un partido de LaLiga EA Sports.",
+      "title": "LaLiga EA Sports: Espanyol y Celta se reparten los puntos y empatan 1-1",
+      "url": "https://rpp.pe/futbol/ligas-internacionales/laliga-ea-sports-celta-quiere-cortar-su-racha-negativa-frente-a-espanyol-noticia-1722571",
+      "why_it_matters": "Resultado del fútbol de la primera división de España de interés deportivo general."
+    },
+    {
+      "category": "other",
+      "id": "a81853ee061ef56c30ec",
+      "priority": 20,
+      "published_at": "2026-12-14T22:05:03Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Hull City venció 2-0 a Tottenham en la Premier League.",
+      "title": "Premier League: Hull City dominó a Tottenham con un 2-0 en un partido electrizante",
+      "url": "https://rpp.pe/futbol/ligas-internacionales/premier-league-hull-city-y-tottenham-se-encuentran-en-la-fecha-15-noticia-1722570",
+      "why_it_matters": "Resultado del fútbol de la liga inglesa de interés deportivo general."
+    },
+    {
+      "category": "other",
       "id": "b60dcd8e67e62eeabda1",
       "priority": 20,
       "published_at": "2026-12-13T21:50:01Z",
@@ -14903,6 +15575,18 @@
       "title": "Serie A: Empate a uno entre Napoli y Milan",
       "url": "https://rpp.pe/futbol/ligas-internacionales/serie-a-milan-va-en-busca-de-un-triunfo-ante-napoli-para-trepar-a-la-punta-noticia-1722455",
       "why_it_matters": "Actualiza el desarrollo del torneo de fútbol italiano."
+    },
+    {
+      "category": "other",
+      "id": "09cb891b1259f4413b1e",
+      "priority": 20,
+      "published_at": "2026-12-13T16:30:21Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "La BBC publica su selección de las 26 mejores películas del año 2026 elegidas por sus críticos.",
+      "title": "De \"El gran debut\" a \"La bola negra\": las 26 mejores películas de 2026, según los críticos de la BBC",
+      "url": "https://www.bbc.com/mundo/articles/c6j9mg9ermrdo?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Ofrece una guía cultural sobre las producciones cinematográficas más destacadas a nivel global."
     },
     {
       "category": "other",
@@ -15962,6 +16646,18 @@
     },
     {
       "category": "other",
+      "id": "ec8f15f1222cd2ebacc0",
+      "priority": 15,
+      "published_at": "2026-12-13T12:03:36Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Artículo de análisis sobre la xenía, el concepto griego de hospitalidad y su contraste con la xenofobia.",
+      "title": "Qué era la xenía, la obligación griega de tratar bien a los extraños que se contrapone a la xenofobia",
+      "url": "https://www.bbc.com/mundo/articles/c7839k9rydpo?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Examina un concepto histórico y filosófico relevante para entender las normas sociales sobre los extranjeros."
+    },
+    {
+      "category": "other",
       "id": "7b23da4c664b825a0906",
       "priority": 15,
       "published_at": "2026-12-10T22:10:01Z",
@@ -16477,7 +17173,7 @@
       "why_it_matters": "Ofrece una perspectiva humana sobre condiciones médicas poco habladas y la salud mental."
     }
   ],
-  "generated_at": "2026-12-14T02:16:16.226353Z",
+  "generated_at": "2026-12-15T08:08:07.844610Z",
   "schema_version": 1,
   "source_failures": []
 }
