@@ -25,6 +25,30 @@
       "why_it_matters": "Mantiene informada a la población sobre eventos sísmicos recientes y zonas afectadas."
     },
     {
+      "category": "security",
+      "id": "6be9ec8f4eff38b7fb72",
+      "priority": 90,
+      "published_at": "2026-12-16T16:45:47Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El gobierno ordena la expulsión de Óscar Cruz Basilio a una cárcel en Lima tras su detención en Chile.",
+      "title": "Gobierno gestiona que 'Óscar Pulpo' sea expulsado de Chile para trasladarlo a una cárcel en Lima",
+      "url": "https://rpp.pe/politica/estado/gobierno-gestiona-que-oscar-pulpo-sea-expulsado-de-chile-para-que-sea-trasladado-a-una-carcel-en-lima-noticia-1723053",
+      "why_it_matters": "Refuerza la cooperación internacional y la seguridad interna."
+    },
+    {
+      "category": "economy",
+      "id": "d82e67756fff0a32d600",
+      "priority": 90,
+      "published_at": "2026-12-16T11:05:39Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El tipo de cambio del dólar en el Perú se sitúa en S/ 3.48 según el Banco Central de Reserva.",
+      "title": "Precio del dólar Perú y tipo de cambio hoy 16 de diciembre del 2026",
+      "url": "https://rpp.pe/economia/economia/precio-del-dolar-peru-y-tipo-de-cambio-hoy-16-de-diciembre-del-2026-noticia-1723006",
+      "why_it_matters": "El precio del dólar impacta de forma directa en la economía local, importaciones y finanzas cotidianas."
+    },
+    {
       "category": "economy",
       "id": "c225fe55e36c1c592359",
       "priority": 90,
@@ -299,6 +323,54 @@
       "title": "Corte de agua en Lima hoy 20 de noviembre: Distritos y horarios afectados",
       "url": "https://rpp.pe/lima/obras/corte-de-agua-en-lima-hoy-20-de-noviembre-distritos-y-horarios-afectados-noticia-1718717",
       "why_it_matters": "Es fundamental para que los ciudadanos de las zonas afectadas tomen precauciones y almacenen agua."
+    },
+    {
+      "category": "services",
+      "id": "a595fb4a91a042c32772",
+      "priority": 85,
+      "published_at": "2026-12-16T19:44:09Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Más de 200 familias en Piura viven entre aguas residuales tras el colapso del alcantarillado y la inoperatividad de una cámara de bombeo.",
+      "title": "Piura: más de 200 familias viven entre aguas residuales hace más de 15 días y temen que la situación empeore con las lluvias",
+      "url": "https://rpp.pe/peru/piura/piura-mas-de-200-familias-viven-entre-aguas-residuales-hace-mas-de-15-dias-y-temen-que-la-situacion-empeore-con-las-lluvias-noticia-1723092",
+      "why_it_matters": "Representa un grave riesgo sanitario para los vecinos ante la inminencia de nuevas lluvias."
+    },
+    {
+      "category": "services",
+      "id": "8bf1b0febca70a9f7d52",
+      "priority": 85,
+      "published_at": "2026-12-16T18:48:47Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Madre denuncia que su hija murió tras no recibir atención oportuna por falta de camas y demora médica en un hospital de EsSalud en Piura.",
+      "title": "“Nadie se movió”: madre denuncia que su hija murió por no recibir atención oportuna en hospital de EsSalud en Piura",
+      "url": "https://rpp.pe/peru/piura/nadie-se-movio-madre-denuncia-que-su-hija-murio-por-no-recibir-atencion-oportuna-en-hospital-de-essalud-en-piura-noticia-1723085",
+      "why_it_matters": "Evidencia graves deficiencias en la atención de salud pública y los servicios de emergencia en el país."
+    },
+    {
+      "category": "environment",
+      "id": "5fc723d6f347a478c92a",
+      "priority": 85,
+      "published_at": "2026-12-16T18:20:05Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Más de 9 millones de peruanos están expuestos a un riesgo alto y muy alto de inundaciones a nivel nacional entre diciembre y febrero, según el Cenepred.",
+      "title": "Más de 9 millones de habitantes están expuestos a niveles de riesgo alto y muy alto por inundaciones a nivel nacional",
+      "url": "https://rpp.pe/peru/actualidad/mas-de-9-millones-de-habitantes-estan-expuestos-a-niveles-de-riesgo-alto-y-muy-alto-por-inundaciones-a-nivel-nacional-noticia-1722781",
+      "why_it_matters": "Permite tomar medidas preventivas frente a posibles desastres naturales en diversas regiones del país."
+    },
+    {
+      "category": "politics",
+      "id": "71c0943c49b378b4cf62",
+      "priority": 85,
+      "published_at": "2026-12-16T17:57:59Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El JNE declaró concluidas las Elecciones Municipales 2026 y solicitó convocar comicios complementarios en 14 distritos.",
+      "title": "JNE declara concluidas las Elecciones Municipales 2026: ¿qué pasará en los 14 distritos sin nuevas autoridades?",
+      "url": "https://rpp.pe/politica/elecciones/elecciones-municipales-2027-estos-son-los-14-distritos-del-peru-que-deberan-volver-a-las-urnas-segun-el-jne-noticia-1723050",
+      "why_it_matters": "Define la situación política y administrativa de 14 jurisdicciones del país que aún no tienen nuevas autoridades."
     },
     {
       "category": "services",
@@ -1358,6 +1430,78 @@
     },
     {
       "category": "economy",
+      "id": "8d659bb72c7d28985b24",
+      "priority": 80,
+      "published_at": "2026-12-16T19:52:10Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Argentina entra en recesión técnica en 2026 según datos oficiales.",
+      "title": "Cómo la Argentina de Milei acabó entrando en recesión en medio de una economía \"a dos velocidades\"",
+      "url": "https://www.bbc.com/mundo/articles/cmy49x9py384o?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Impacta la estabilidad económica y las expectativas de 2027."
+    },
+    {
+      "category": "politics",
+      "id": "3152ab54fb3c20f1c1e7",
+      "priority": 80,
+      "published_at": "2026-12-16T18:53:33Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El peruano Carlo Angeles ha sido nominado al Premio Nobel de la Paz 2027 por su labor en defensa de la naturaleza.",
+      "title": "Peruano Carlo Angeles es nominado al Premio Nobel de la Paz 2027",
+      "url": "https://rpp.pe/peru/actualidad/peruano-carlo-angeles-es-nominado-al-premio-nobel-de-la-paz-2027-noticia-1723082",
+      "why_it_matters": "Representa un reconocimiento internacional destacado para un investigador peruano en el ámbito ambiental."
+    },
+    {
+      "category": "security",
+      "id": "ffe796e72325a003f66d",
+      "priority": 80,
+      "published_at": "2026-12-16T18:25:53Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Delincuentes bajo la modalidad de 'marcas' robaron 350 mil soles a un empresario tras interceptarlo en su vivienda en Chiclayo.",
+      "title": "Chiclayo: 'Marcas' roban unos 350 mil a empresario tras retirar dinero del banco",
+      "url": "https://rpp.pe/peru/lambayeque/chiclayo-marcas-roban-unos-350-mil-a-empresario-tras-retirar-dinero-del-banco-noticia-1723061",
+      "why_it_matters": "Refleja la persistente problemática de la inseguridad ciudadana y el crimen organizado en las regiones del Perú."
+    },
+    {
+      "category": "alert",
+      "id": "f9e3ebc381464e3887fc",
+      "priority": 80,
+      "published_at": "2026-12-16T17:46:45Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Un choque entre dos motos en Puno deja a un adolescente muerto y a dos adultos heridos.",
+      "title": "Puno: adolescente falleció tras choque de dos motos en la vía a Umachiri",
+      "url": "https://rpp.pe/peru/puno/puno-adolescente-fallecio-tras-choque-entre-dos-motos-en-la-via-a-umachiri-noticia-1723067",
+      "why_it_matters": "Incidencia en la seguridad vial y la necesidad de medidas preventivas."
+    },
+    {
+      "category": "alert",
+      "id": "6c182fa63f9b1cc0ecb8",
+      "priority": 80,
+      "published_at": "2026-12-16T17:27:32Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Una familia en Piura solicita ayuda para ubicar a tres pescadores desaparecidos hace nueve días en la embarcación Deryck Leandro.",
+      "title": "Piura: familia pide ayuda para encontrar a tres pescadores desaparecidos desde hace nueve días",
+      "url": "https://rpp.pe/rotafono/servicios-a-la-comunidad/piura-familia-pide-ayuda-para-encontrar-a-tres-pescadores-desaparecidos-desde-hace-nueve-dias-noticia-1723064",
+      "why_it_matters": "Involucra la búsqueda urgente de personas desaparecidas en altamar."
+    },
+    {
+      "category": "other",
+      "id": "2d7762db410915afe2be",
+      "priority": 80,
+      "published_at": "2026-12-16T15:26:43Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "RPP obtendrá derechos de transmisión de los partidos de la Selección Peruana hasta el Mundial 2030.",
+      "title": "RPP transmitirá los partidos de la Selección Peruana rumbo al Mundial 2030 tras firmar una alianza con la FPF",
+      "url": "https://rpp.pe/futbol/seleccion-peruana/rpp-transmitira-por-radio-los-partidos-de-la-seleccion-peruana-rumbo-al-mundial-2030-tras-firmar-una-alianza-con-la-fpf-noticia-1723031",
+      "why_it_matters": "Permite a los peruanos seguir a su equipo en vivo y fortalece la cobertura deportiva nacional."
+    },
+    {
+      "category": "economy",
       "id": "2f5033a7de8b4214bc9a",
       "priority": 80,
       "published_at": "2026-12-16T00:07:42Z",
@@ -2411,6 +2555,42 @@
       "title": "Corte de agua en Lima hoy 19 de noviembre: Distritos y horarios afectados",
       "url": "https://rpp.pe/lima/obras/corte-de-agua-en-lima-hoy-19-de-noviembre-distritos-y-horarios-afectados-noticia-1718505",
       "why_it_matters": "Es fundamental para que los afectados tomen precauciones y almacenen agua adecuadamente."
+    },
+    {
+      "category": "economy",
+      "id": "f487ce8263abf20e3bc2",
+      "priority": 75,
+      "published_at": "2026-12-16T18:29:35Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Analistas señalan que el éxito del cierre del Reinfo depende de reglas claras, un reglamento predecible y la presencia estatal en las regiones.",
+      "title": "Reglas claras para cerrar el Reinfo",
+      "url": "https://rpp.pe/columnistas/nicolaszevallos/reglas-claras-para-cerrar-el-reinfo-noticia-1723079",
+      "why_it_matters": "Es un tema clave para la formalización de la minería y la seguridad jurídica en el país."
+    },
+    {
+      "category": "security",
+      "id": "f63a6193820a2f90b14d",
+      "priority": 75,
+      "published_at": "2026-12-16T17:36:33Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Hallaron un hombre muerto y otro semiinconsciente en una losa deportiva en San Juan de Lurigancho, presumiblemente víctimas de la modalidad de robo conocida como pepeo.",
+      "title": "Hallan hombre muerto y otro semiinconsciente en losa deportiva de SJL: habrían sido pepeados, según vecinos",
+      "url": "https://rpp.pe/lima/policiales/hallan-hombre-muerto-y-otro-semiinconsciente-en-losa-deportiva-de-sjl-habrian-sido-pepeados-segun-vecinos-noticia-1723060",
+      "why_it_matters": "Evidencia la constante inseguridad ciudadana y el uso de sustancias para robar en zonas urbanas de Lima."
+    },
+    {
+      "category": "security",
+      "id": "eb2b672a55872a2f505b",
+      "priority": 75,
+      "published_at": "2026-12-16T14:53:16Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Cuatro cascos azules murieron cuando fuego israelí impactó un puesto de la ONU en el sur de Siria.",
+      "title": "Four peacekeepers killed as Israeli fire hits UN post in Syria",
+      "url": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria?traffic_source=rss",
+      "why_it_matters": "Es una escalada grave en un conflicto internacional y afecta las operaciones de mantenimiento de la paz de la ONU."
     },
     {
       "category": "politics",
@@ -3611,6 +3791,66 @@
       "title": "México, EE.UU. y Bolivia pierden su estatus de países libres de sarampión tras registrar miles de casos y decenas de muertes",
       "url": "https://www.bbc.com/mundo/articles/cq2e8xemzgpro?at_medium=RSS&at_campaign=rss",
       "why_it_matters": "Advierte sobre el resurgimiento de enfermedades prevenibles en la región americana, lo que podría representar un riesgo sanitario general."
+    },
+    {
+      "category": "security",
+      "id": "2c972bc110f1b54c52e1",
+      "priority": 70,
+      "published_at": "2026-12-16T18:53:17Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Gemelos siameses palestinos fallecieron en Gaza tras retrasarse su traslado al extranjero para una cirugía de separación debido a restricciones israelíes.",
+      "title": "Conjoined babies die as Israeli restrictions delay Gaza evacuation",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/aje-onl-nf_conjoined-twins-die-israel-blocks-gaza-evacuation-161226?traffic_source=rss",
+      "why_it_matters": "Evidencia el impacto humanitario severo de los bloqueos y restricciones en zonas de conflicto sobre casos médicos críticos."
+    },
+    {
+      "category": "services",
+      "id": "7908b8e87cb324c094ed",
+      "priority": 70,
+      "published_at": "2026-12-16T18:30:39Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "La ATU habilitó la recarga de tarjetas del Metropolitano mediante billeteras digitales con código QR en seis estaciones principales.",
+      "title": "ATU: usuarios del Metropolitano ya pueden recargar sus tarjetas con billeteras digitales en seis estaciones [FOTOS]",
+      "url": "https://rpp.pe/lima/actualidad/atu-usuarios-del-metropolitano-ya-pueden-recargar-sus-tarjetas-con-billeteras-digitales-en-seis-estaciones-fotos-noticia-1723084",
+      "why_it_matters": "Facilita el acceso al transporte público y moderniza los métodos de pago para miles de usuarios diarios en Lima."
+    },
+    {
+      "category": "services",
+      "id": "277dd4d825cbfe3434d4",
+      "priority": 70,
+      "published_at": "2026-12-16T18:09:44Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El Gobierno anunció que el año escolar 2027 iniciará el 8 de marzo e incrementó los días lectivos.",
+      "title": "Año escolar 2027: clases iniciarán el próximo 8 de marzo y gobierno aumentó los días lectivos",
+      "url": "https://rpp.pe/peru/actualidad/ano-escolar-2027-clases-iniciaran-el-proximo-8-de-marzo-y-gobierno-aumento-los-dias-lectivos-noticia-1723080",
+      "why_it_matters": "Afecta directamente la planificación familiar y el calendario educativo a nivel nacional."
+    },
+    {
+      "category": "environment",
+      "id": "dee37dc8d66849315667",
+      "priority": 70,
+      "published_at": "2026-12-16T16:59:51Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Se presenta una tecnología que interrumpe la reproducción del Aedes aegypti, vector del dengue.",
+      "title": "Desarrollan tecnología para interrumpir la reproducción del zancudo transmisor del dengue",
+      "url": "https://rpp.pe/peru/actualidad/desarrollan-tecnologia-para-interrumpir-la-reproduccion-del-zancudo-transmisor-del-dengue-noticia-1723042",
+      "why_it_matters": "Contribuye a la prevención del dengue y mejora la salud pública."
+    },
+    {
+      "category": "services",
+      "id": "04ee07fd95a8f441e868",
+      "priority": 70,
+      "published_at": "2026-12-16T10:00:38Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Corte de agua programado por Sedapal en Lima, con horarios y distritos afectados.",
+      "title": "Corte de agua en Lima hoy 16 de diciembre: Distritos y horarios afectados",
+      "url": "https://rpp.pe/lima/obras/corte-de-agua-en-lima-hoy-16-de-diciembre-distritos-y-horarios-afectados-noticia-1723001",
+      "why_it_matters": "Impacta el suministro de agua para residentes y negocios."
     },
     {
       "category": "security",
@@ -5689,6 +5929,114 @@
       "why_it_matters": "Mantiene informada a la ciudadanía sobre la actividad sísmica reciente en el país."
     },
     {
+      "category": "politics",
+      "id": "7bb99dd418a6786fa109",
+      "priority": 60,
+      "published_at": "2026-12-16T19:49:10Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "El presidente ucraniano Volodímir Zelenski expresa su disposición para negociar la paz con Putin y exige un alto al fuego total.",
+      "title": "Zelenski está dispuesto a reunirse con Putin para negociar la paz y exige alto al fuego total",
+      "url": "https://rpp.pe/mundo/actualidad/zelenski-esta-dispuesto-a-reunirse-con-putin-para-negociar-la-paz-y-exige-alto-al-fuego-total-noticia-1723089",
+      "why_it_matters": "El conflicto geopolítico internacional impacta la estabilidad global y la economía mundial."
+    },
+    {
+      "category": "politics",
+      "id": "3251afe19fa0e9c031aa",
+      "priority": 60,
+      "published_at": "2026-12-16T19:24:52Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "La fiscalía de Nueva York investiga lo que la junta y líderes de Nvidia sabían sobre los asuntos extramatrimoniales del CEO Jensen Huang.",
+      "title": "New York AG probes Nvidia board on CEO’s affair",
+      "url": "https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair?traffic_source=rss",
+      "why_it_matters": "Muestra la supervisión gubernamental sobre grandes corporaciones tecnológicas y su impacto en la confianza del mercado."
+    },
+    {
+      "category": "politics",
+      "id": "6210cf4498a3872566fa",
+      "priority": 60,
+      "published_at": "2026-12-16T18:46:44Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Donald Trump enfrenta un plazo límite para firmar, vetar o dejar que se promulgue automáticamente una nueva legislación sobre los documentos de Epstein.",
+      "title": "Veto, sign or stay silent? Trump faces deadline on new Epstein legislation",
+      "url": "https://www.aljazeera.com/news/2026/12/16/veto-sign-or-stay-silent-trump-faces-deadline-on-new-epstein-legislation?traffic_source=rss",
+      "why_it_matters": "Podría derivar en la revelación pública de más información sobre el caso Epstein, con repercusiones políticas en Estados Unidos."
+    },
+    {
+      "category": "environment",
+      "id": "2b14cc83ae91aa75b88b",
+      "priority": 60,
+      "published_at": "2026-12-16T18:41:59Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "La Organización Mundial de la Salud expresó su preocupación por el impacto del fenómeno de El Niño en la propagación del dengue.",
+      "title": "La OMS reconoce que hay preocupación por el impacto de 'El Niño' en propagación del dengue",
+      "url": "https://rpp.pe/mundo/actualidad/la-oms-reconoce-que-hay-preocupacion-por-el-impacto-de-el-nino-en-propagacion-del-dengue-noticia-1723083",
+      "why_it_matters": "La alerta internacional es relevante para la prevención de epidemias a nivel global y regional."
+    },
+    {
+      "category": "alert",
+      "id": "f692b06ec2f09d7826cf",
+      "priority": 60,
+      "published_at": "2026-12-16T18:22:32Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "El secretario general de la ONU lamentó la muerte de dos cascos azules nepalíes por fuego israelí.",
+      "title": "UN Chief Guterres mourns two peacekeepers killed by Israeli fire",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/un-chief-guterres-mourns-two-peacekeepers-killed-by-israeli-fire?traffic_source=rss",
+      "why_it_matters": "Involucra la seguridad del personal de las Naciones Unidas en zonas de conflicto internacional."
+    },
+    {
+      "category": "services",
+      "id": "e5f59680eaa61897356c",
+      "priority": 60,
+      "published_at": "2026-12-16T18:13:02Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Intervinieron a más de 50 conductores por invadir el carril exclusivo del Metropolitano en Lima, una falta sancionada con multa y puntos en el récord.",
+      "title": "La de siempre: intervienen a más de 50 conductores por invadir el carril exclusivo del Metropolitano [FOTOS]",
+      "url": "https://rpp.pe/lima/actualidad/atu-intervino-mas-de-50-conductores-que-por-invadir-el-carril-exclusivo-del-metropolitano-fotos-noticia-1723081",
+      "why_it_matters": "Evidencia problemas de congestión y fiscalización del transporte público urbano en la capital."
+    },
+    {
+      "category": "other",
+      "id": "cf490796fef05e09ec29",
+      "priority": 60,
+      "published_at": "2026-12-16T17:26:46Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Se lleva a cabo el sorteo de la fase previa de la Copa Libertadores 2027, donde los equipos peruanos FBC Melgar y Sport Huancayo conocerán a sus rivales.",
+      "title": "Sorteo de la fase previa de la Copa Libertadores 2027 EN VIVO: ¿a qué hora empieza y dónde la ceremonia de Conmebol?",
+      "url": "https://rpp.pe/futbol/copa-libertadores/sorteo-fase-previa-copa-libertadores-2027-en-vivo-a-que-hora-y-donde-ver-evento-de-conmebol-fbc-melgar-sport-huancayo-noticia-1723055",
+      "why_it_matters": "Define el camino inicial de los clubes peruanos en el torneo de clubes más importante de Sudamérica."
+    },
+    {
+      "category": "other",
+      "id": "67f16d067ec7cf15310a",
+      "priority": 60,
+      "published_at": "2026-12-16T10:54:25Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Psicoanalista propone normalizar la infidelidad en relaciones.",
+      "title": "\"Apología de la traición\": el psicoanalista que normaliza el deseo de ser infiel a nuestra pareja",
+      "url": "https://www.bbc.com/mundo/articles/c6jd74052jkgo?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Desafía normas sociales y afecta dinámicas de pareja."
+    },
+    {
+      "category": "services",
+      "id": "7f733aec7f35bbdbe6ca",
+      "priority": 60,
+      "published_at": "2026-12-16T09:00:45Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "SENAMHI publica el pronóstico del clima para Lima y diversas ciudades del Perú, incluyendo temperatura y radiación UV.",
+      "title": "SENAMHI: Pronóstico del clima hoy miércoles 16 de diciembre 2026",
+      "url": "https://rpp.pe/peru/actualidad/senamhi-pronostico-del-clima-hoy-miercoles-16-de-diciembre-2026-noticia-1722999",
+      "why_it_matters": "Permite a la ciudadanía tomar precauciones diarias sobre las condiciones meteorológicas en el país."
+    },
+    {
       "category": "security",
       "id": "00865b050c8d61ac88f7",
       "priority": 60,
@@ -7741,6 +8089,30 @@
       "why_it_matters": "Ilustra las tragedias humanas y las dificultades de identificación tras desastres naturales graves en la región."
     },
     {
+      "category": "security",
+      "id": "b032ba71f7aaf3243870",
+      "priority": 55,
+      "published_at": "2026-12-16T14:25:59Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Imagenes satelitales revelan que los huties cavan trincheras alrededor de Bab al-Mandeb en Yemen.",
+      "title": "Satellite images show Houthis digging ‘trenches’ around Bab al-Mandeb",
+      "url": "https://www.aljazeera.com/news/2026/12/16/satellite-images-show-houthis-digging-trenches-around-bab-al-mandeb?traffic_source=rss",
+      "why_it_matters": "Amenaza directa a una ruta maritima clave para el comercio global y la seguridad maritima."
+    },
+    {
+      "category": "other",
+      "id": "0455a95b58cb4fc15486",
+      "priority": 55,
+      "published_at": "2026-12-16T11:54:40Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Crítica de BBC a 'Avengers Doomsday' destaca su falta de innovación.",
+      "title": "\"Avengers Doomsday es una película perezosa, pero ofrece a los fans justo lo que quieren\": la crítica de la BBC sobre la nueva entrega de Marvel",
+      "url": "https://www.bbc.com/mundo/articles/cmrlgywpr3rxo?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Influye la percepción de la franquicia y decisiones de compra."
+    },
+    {
       "category": "politics",
       "id": "cbd937108e84294c53ac",
       "priority": 55,
@@ -7849,6 +8221,126 @@
       "why_it_matters": "Analiza las dinámicas de poder global entre las principales potencias mundiales."
     },
     {
+      "category": "economy",
+      "id": "38fd7942d482b83b19d8",
+      "priority": 50,
+      "published_at": "2026-12-16T18:31:27Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Ciudadanos británicos muestran preocupación ante el inminente plan de diez años del primer ministro centrado fuertemente en la inteligencia artificial en un contexto de costos al alza.",
+      "title": "As costs rise, Britons worry Burnham’s 10-year-plan to focus heavily on AI",
+      "url": "https://www.aljazeera.com/news/2026/12/16/as-costs-rise-britons-worry-burnhams-10-year-plan-will-focus-on-ai?traffic_source=rss",
+      "why_it_matters": "Refleja las tensiones públicas sobre las prioridades presupuestarias y tecnológicas de los gobiernos frente a crisis económicas locales."
+    },
+    {
+      "category": "security",
+      "id": "bd898594949495c26f39",
+      "priority": 50,
+      "published_at": "2026-12-16T18:30:20Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "El Pentágono evalúa enviar más militares a la Bahía de Guantánamo para ejercicios de entrenamiento.",
+      "title": "Pentagon declines to deny reports of troop buildup at Guantanamo Bay",
+      "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-declines-to-deny-reports-of-troop-buildup-at-guantanamo-bay?traffic_source=rss",
+      "why_it_matters": "Refleja los movimientos geopolíticos y militares de Estados Unidos en la región del Caribe."
+    },
+    {
+      "category": "other",
+      "id": "d78f895bc2b2786a516e",
+      "priority": 50,
+      "published_at": "2026-12-16T17:50:50Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Jorge Gutiérrez, lateral panameño, deja Universitario tras cuatro meses y siete partidos.",
+      "title": "Universitario anunció la salida de Jorge Gutiérrez: el panameño deja el club tras solo cuatro meses",
+      "url": "https://rpp.pe/futbol/descentralizado/universitario-anuncio-la-salida-de-jorge-gutierrez-el-panameno-deja-el-club-tras-solo-cuatro-meses-noticia-1723068",
+      "why_it_matters": "Impacta la plantilla y la estrategia del club en la temporada."
+    },
+    {
+      "category": "other",
+      "id": "bce56574568f2d98ea6a",
+      "priority": 50,
+      "published_at": "2026-12-16T17:39:11Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Héctor Fértoli se despide de Universitario tras no lograr el título de la Liga1.",
+      "title": "Héctor Fértoli se despidió de todo Universitario y lamentó no lograr \"el objetivo\" de ser campeón de la Liga1",
+      "url": "https://rpp.pe/futbol/descentralizado/universitario-hector-fertoli-se-despidio-del-club-y-lamento-no-ser-campeon-de-la-liga1-noticia-1723059",
+      "why_it_matters": "Refleja la presión y expectativas en el fútbol peruano."
+    },
+    {
+      "category": "security",
+      "id": "1720dd99a7f35d68586d",
+      "priority": 50,
+      "published_at": "2026-12-16T17:32:16Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "La madre de una adolescente asesinada por un chico de 14 años en Malasia busca justicia tras la absolución del joven por problemas de salud mental.",
+      "title": "\"Un chico de 14 años mató a mi hija y fue absuelto por problemas de salud mental. Ahora lucho por conseguir justicia\"",
+      "url": "https://www.bbc.com/mundo/articles/cqgm3020y14do?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Destaca la problemática de la responsabilidad penal de menores y la protección de víctimas en Malasia."
+    },
+    {
+      "category": "security",
+      "id": "102841698b83feafbd7c",
+      "priority": 50,
+      "published_at": "2026-12-16T16:20:50Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Un ataque israelí contra una posición de la ONU en Siria deja cuatro pacificadores muertos.",
+      "title": "Live: Israeli shelling of UN position in Syria kills four peacekeepers",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss",
+      "why_it_matters": "Involucra bajas del personal de la ONU y eleva las tensiones geopolíticas internacionales."
+    },
+    {
+      "category": "security",
+      "id": "8bdbdb3584f657dec519",
+      "priority": 50,
+      "published_at": "2026-12-16T14:55:08Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Manifestantes papúes se enfrentaron a la policía de Indonesia tras protestas que exigían la independencia.",
+      "title": "Papuan protesters clash with Indonesian police after deadly riots",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/papuan-protesters-clash-with-indonesian-police-after-deadly-riots?traffic_source=rss",
+      "why_it_matters": "Evidencia tensiones sociales y políticas prolongadas en la región de Papúa."
+    },
+    {
+      "category": "economy",
+      "id": "53863b5ae4c16d5cfaa1",
+      "priority": 50,
+      "published_at": "2026-12-16T14:34:41Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Australia vendió la mitad de sus reservas de oro, reasignando 4.670 millones de dólares para fortalecer sus reservas monetarias.",
+      "title": "Why has Australia sold half of its gold reserves?",
+      "url": "https://www.aljazeera.com/news/2026/12/16/why-has-australia-sold-half-of-its-gold-reserves?traffic_source=rss",
+      "why_it_matters": "Refleja estrategias de los bancos centrales frente a la gestión de divisas y activos de reserva globales."
+    },
+    {
+      "category": "other",
+      "id": "f3a14a82ca40a9c61eb6",
+      "priority": 50,
+      "published_at": "2026-12-16T12:22:28Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "La colombiana Melisa Gaona, que sufre de endometriosis, pidió la eutanasia tras 20 años de dolor que los médicos consideraron exagerado.",
+      "title": "Llegué a tener tanto dolor por mi endometriosis que pedí la eutanasia en Colombia",
+      "url": "https://www.bbc.com/mundo/articles/cr1ewj62n0eeo?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Ilustra la lucha de pacientes con dolor crónico y la controversia sobre la eutanasia en Colombia."
+    },
+    {
+      "category": "security",
+      "id": "864823e61bf36d41cc03",
+      "priority": 50,
+      "published_at": "2026-12-16T10:43:30Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Un agente de la Patrulla Fronteriza de EE.UU., Jesús Ochoa, enfrenta cargos de homicidio por la muerte a tiros del enfermero Alex Pretti en Mineápolis.",
+      "title": "Acusan de homicidio a un agente de inmigración de EE.UU. por la muerte a tiros del enfermero Alex Pretti en Mineápolis",
+      "url": "https://www.bbc.com/mundo/articles/cv5y1nx4801lo?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Relevante para la seguridad fronteriza y la responsabilidad de agentes de inmigración en EE.UU."
+    },
+    {
       "category": "security",
       "id": "17eaf884db4c46ef9480",
       "priority": 50,
@@ -7919,6 +8411,18 @@
       "title": "Por qué la deuda de México alcanzó su mayor nivel en décadas y cómo se compara con otros países de América Latina",
       "url": "https://www.bbc.com/mundo/articles/cq0k6lx8nl1ro?at_medium=RSS&at_campaign=rss",
       "why_it_matters": "Permite entender las tendencias macroeconómicas y compararlas con el contexto de América Latina."
+    },
+    {
+      "category": "other",
+      "id": "3253783d4c3a2c21ef8b",
+      "priority": 50,
+      "published_at": "2026-12-15T11:02:03Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "La nueva serie de Netflix enfrenta críticas por reescribir personajes, alejándose de la versión original.",
+      "title": "Cómo la nueva serie de \"Orgullo y prejuicio\" reinventa la obra clásica y por qué divide a los fans",
+      "url": "https://www.bbc.com/mundo/articles/crkgvw180qw5o?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Refleja la evolución de adaptaciones de clásicos y la reacción del público."
     },
     {
       "category": "environment",
@@ -8015,6 +8519,18 @@
       "title": "El jefe de Anthropic dice que \"no sabemos cómo funcionan\" los modelos de IA",
       "url": "https://www.bbc.com/mundo/articles/c6074lld43xgo?at_medium=RSS&at_campaign=rss",
       "why_it_matters": "Refleja los desafíos actuales en la seguridad y desarrollo de la inteligencia artificial."
+    },
+    {
+      "category": "other",
+      "id": "d093b349a2b0d630f62d",
+      "priority": 50,
+      "published_at": "2026-12-14T10:47:59Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "En Japón, sentirse bienvenido en un restaurante cuando se acude sin compañía suele empezar en la puerta.",
+      "title": "Ohitorisama: el arte japonés de comer a solas y por qué es algo que merece la pena disfrutar",
+      "url": "https://www.bbc.com/mundo/articles/c6z74g1850q2o?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Ilustra cómo la cultura japonesa valora la experiencia gastronómica individual, ofreciendo perspectiva cultural."
     },
     {
       "category": "environment",
@@ -9698,15 +10214,27 @@
     },
     {
       "category": "security",
-      "id": "d9cb54ceb7bbd9015884",
-      "priority": 50,
-      "published_at": "2026-11-16T11:09:57Z",
+      "id": "c49cca36730b7abf8818",
+      "priority": 45,
+      "published_at": "2026-12-16T16:15:23Z",
       "region": "world",
-      "source": "BBC Mundo",
-      "summary": "Falleció a los 80 años Miguel Ángel Félix Gallardo, conocido como el \"Jefe de Jefes\", quien revolucionó el narcotráfico en México.",
-      "title": "Muere a los 80 años Miguel Ángel Félix Gallardo, el \"Jefe de Jefes\" que revolucionó el narcotráfico en México al aliarse con carteles de Colombia",
-      "url": "https://www.bbc.com/mundo/articles/c65y172egk2qo?at_medium=RSS&at_campaign=rss",
-      "why_it_matters": "Marca el fin de una era para la historia criminal de la región latinoamericana."
+      "source": "Al Jazeera",
+      "summary": "Un ataque israelí impactó cerca de una escuela de niñas y una cocina benéfica en Gaza.",
+      "title": "Jerusalem Daily: Israel strikes near Gaza girls’ school",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/jerusalem-daily-israel-strikes-near-gaza-girls-school?traffic_source=rss",
+      "why_it_matters": "Evidencia el continuo impacto en áreas civiles y educativas durante el conflicto."
+    },
+    {
+      "category": "security",
+      "id": "beac2a2389fe7ca8bed3",
+      "priority": 45,
+      "published_at": "2026-12-16T14:58:11Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "El activista británico de extrema derecha Tommy Robinson recibió una pena de prisión suspendida de 12 meses.",
+      "title": "UK far-right activist Tommy Robinson handed suspended 12-month prison term",
+      "url": "https://www.aljazeera.com/news/2026/12/16/uk-far-right-activist-tommy-robinson-handed-suspended-12-month-prison-term?traffic_source=rss",
+      "why_it_matters": "Muestra acciones legales contra el acoso a periodistas en el Reino Unido."
     },
     {
       "category": "politics",
@@ -10079,6 +10607,78 @@
       "title": "Quiénes son los 7 fundadores de Anthropic que están a punto de convertirse en multimillonarios",
       "url": "https://www.bbc.com/mundo/articles/cm98x39221yro?at_medium=RSS&at_campaign=rss",
       "why_it_matters": "Destaca el crecimiento financiero y el impacto global de la industria de la inteligencia artificial."
+    },
+    {
+      "category": "other",
+      "id": "81c2b794ef6909bb6902",
+      "priority": 40,
+      "published_at": "2026-12-16T19:38:44Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Se realiza el sorteo de la primera fase de la Copa Sudamericana 2027, donde los equipos peruanos conocerán a sus rivales.",
+      "title": "Sorteo de la primera fase de la Copa Sudamericana 2027 EN VIVO: ¿a qué hora es y dónde ver la ceremonia de Conmebol?",
+      "url": "https://rpp.pe/futbol/copa-sudamericana/sorteo-fase-previa-copa-sudamericana-2027-en-vivo-a-que-hora-inicia-y-donde-ver-por-tv-bombos-sporting-cristal-cienciano-cusco-fc-deportivo-garcilaso-noticia-1723070",
+      "why_it_matters": "Es de interés directo para los hinchas del fútbol peruano que participan en torneos internacionales."
+    },
+    {
+      "category": "security",
+      "id": "4f216db02505664f70a4",
+      "priority": 40,
+      "published_at": "2026-12-16T17:52:13Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Gemelos unidos palestinos mueren en Gaza debido a la escasez de suministros médicos y la falta de traslado.",
+      "title": "Palestinian conjoined twins die in Gaza amid shortage of medical supplies",
+      "url": "https://www.aljazeera.com/news/2026/12/16/palestinian-conjoined-twins-die-in-gaza-amid-shortage-of-medical-supplies?traffic_source=rss",
+      "why_it_matters": "Refleja la crisis humanitaria y el colapso del sistema de salud en la región."
+    },
+    {
+      "category": "economy",
+      "id": "090b94aeffdf7c32a9e4",
+      "priority": 40,
+      "published_at": "2026-12-16T15:55:41Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Cuatro estados de EE. UU. presentaron una demanda contra importantes empresas de inteligencia artificial para buscar una moratoria en el desarrollo de IA sin salvaguardas.",
+      "title": "US states seek moratorium on AI development without safeguards",
+      "url": "https://www.aljazeera.com/news/2026/12/16/us-states-seek-moratorium-on-ai-development-without-safeguards?traffic_source=rss",
+      "why_it_matters": "Marca un precedente legal importante en la regulación del desarrollo tecnológico y la seguridad de la inteligencia artificial a nivel global."
+    },
+    {
+      "category": "other",
+      "id": "15b71c5880556d9f4e4c",
+      "priority": 40,
+      "published_at": "2026-12-16T15:25:20Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Imane Khelif inspira y empodera a una nueva generación de mujeres boxeadoras a nivel internacional.",
+      "title": "Khelif empowering a new generation of female boxers",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/khelif-empowering-a-new-generation-of-female-boxers?traffic_source=rss",
+      "why_it_matters": "Destaca el impacto cultural y deportivo de figuras destacadas en el boxeo femenino mundial."
+    },
+    {
+      "category": "politics",
+      "id": "800a00feb0a965f04492",
+      "priority": 40,
+      "published_at": "2026-12-16T14:50:41Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Cuba anunció el indulto de 709 prisioneros antes de Navidad, considerando salud, conducta y tipo de delito.",
+      "title": "Cuba announces pardons for 709 prisoners ahead of Christmas",
+      "url": "https://www.aljazeera.com/news/2026/12/16/cuba-announces-pardons-for-709-prisoners-ahead-of-christmas?traffic_source=rss",
+      "why_it_matters": "Muestra una medida de gracia por parte del gobierno cubano en un contexto de crisis carcelaria y social."
+    },
+    {
+      "category": "economy",
+      "id": "a4fc3bdb4ce50f1c3cdc",
+      "priority": 40,
+      "published_at": "2026-12-16T10:59:39Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Se reporta la cotización de compra y venta del dólar blue en Argentina para este 16 de diciembre.",
+      "title": "Argentina: dólar blue hoy a cuánto cotiza este miércoles 16 de diciembre",
+      "url": "https://rpp.pe/mundo/argentina/argentina-dolar-blue-hoy-a-cuanto-cotiza-este-miercoles-16-de-diciembre-noticia-1723004",
+      "why_it_matters": "Muestra información cambiaria de referencia en el mercado argentino."
     },
     {
       "category": "security",
@@ -13309,6 +13909,18 @@
       "why_it_matters": "Refleja el debate ético global sobre el uso de la tecnología militar y la inteligencia artificial en conflictos modernos."
     },
     {
+      "category": "security",
+      "id": "82aabc1acd6e92dcc309",
+      "priority": 35,
+      "published_at": "2026-12-16T16:07:43Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Fuerzas israelíes realizaron una redada en la escuela secundaria de al-Mughayyir en Cisjordania ocupada, deteniendo a varios estudiantes y profesores.",
+      "title": "Israeli forces raid school, detain students in occupied West Bank",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-forces-raid-school-detain-students-in-occupied-west-bank?traffic_source=rss",
+      "why_it_matters": "Evidencia la continua tensión y las acciones militares en la región de Cisjordania que afectan a civiles y espacios educativos."
+    },
+    {
       "category": "other",
       "id": "307ec93f0cab1979f172",
       "priority": 35,
@@ -13514,6 +14126,54 @@
     },
     {
       "category": "other",
+      "id": "13c6d30b8e65f4615c2c",
+      "priority": 30,
+      "published_at": "2026-12-16T19:51:54Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Reseña de la nueva película de Marvel en cines peruanos, destacando momentos entretenidos pero con limitaciones visuales.",
+      "title": "'Avengers: Doomsday': Un regreso ambicioso y oscuro con Robert Downey Jr. [RESEÑA]",
+      "url": "https://rpp.pe/cine/internacional/avengers-doomsday-un-regreso-ambicioso-y-oscuro-con-robert-downey-jr-resena-noticia-1723077",
+      "why_it_matters": "Es relevante para los aficionados al cine y la cultura pop en el país."
+    },
+    {
+      "category": "other",
+      "id": "c535ca6b3df5a6244af4",
+      "priority": 30,
+      "published_at": "2026-12-16T19:30:43Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Bayern Munich y Barcelona se enfrentan en la Champions League Femenina por la fase liga.",
+      "title": "Bayern Munich vs Barcelona EN VIVO vía ESPN: juegan en el FC Bayern Campus por la fase liga de la Champions League Femenina",
+      "url": "https://rpp.pe/futbol/futbol-mundial/barcelona-vs-bayern-munich-en-vivo-a-que-hora-juegan-y-donde-ver-fecha-6-champions-league-femenina-via-espn-y-disney-partidos-de-hoy-noticia-1722923",
+      "why_it_matters": "Es un encuentro deportivo internacional de interés para los aficionados al fútbol."
+    },
+    {
+      "category": "other",
+      "id": "ba0e327ee79336ecc6ec",
+      "priority": 30,
+      "published_at": "2026-12-16T17:30:08Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Medios españoles informan que el fondo de inversión Apollo no tendría la intención de renovar el contrato del técnico Diego Simeone en el Atlético de Madrid.",
+      "title": "¿Se acaba la era Simeone en el Atlético de Madrid? Apollo no tendría intención de renovar su contrato, según prensa española",
+      "url": "https://rpp.pe/futbol/futbol-mundial/el-fin-de-diego-simeone-en-el-atletico-de-madrid-apollo-no-renovaria-su-contrato-segun-prensa-espanola-noticia-1723063",
+      "why_it_matters": "Es de interés para los seguidores del fútbol internacional y la actualidad de uno de los clubes principales de Europa."
+    },
+    {
+      "category": "politics",
+      "id": "c3008c1672e01f1ad714",
+      "priority": 30,
+      "published_at": "2026-12-16T16:14:11Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Una coalición internacional que incluye a más de 2.600 sacerdotes católicos pidió a los líderes religiosos actuar sobre Palestina y apoyar un embargo de armas a Israel.",
+      "title": "International coalition appeals to church leaders to act on Palestine",
+      "url": "https://www.aljazeera.com/news/2026/12/16/international-coalition-appeals-to-church-leaders-to-act-on-palestine?traffic_source=rss",
+      "why_it_matters": "Refleja la presión de sectores religiosos en la geopolítica internacional sobre el conflicto en Medio Oriente."
+    },
+    {
+      "category": "other",
       "id": "d7eb1eba3fd79fae75f7",
       "priority": 30,
       "published_at": "2026-12-16T03:24:06Z",
@@ -13715,6 +14375,18 @@
       "title": "Intenté reducir 10 años de mi edad biológica en 10 semanas: esto fue lo que pasó",
       "url": "https://www.bbc.com/mundo/articles/cm752gw3n0wno?at_medium=RSS&at_campaign=rss",
       "why_it_matters": "Muestra de forma práctica los alcances y limitaciones de las tendencias actuales en longevidad y salud."
+    },
+    {
+      "category": "other",
+      "id": "5de518d54dc58d293316",
+      "priority": 30,
+      "published_at": "2026-12-14T12:02:04Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Películas que se estrenan hoy en Perú en plataformas de streaming como Netflix, Amazon Prime, Disney+ y Max.",
+      "title": "Estrenos de Películas hoy 16 de diciembre del 2026",
+      "url": "https://rpp.pe/cine/cartelera/estrenos-de-peliculas-hoy-14-de-diciembre-del-2026-noticia-1722699",
+      "why_it_matters": "Información útil para planificar ocio y elegir contenido."
     },
     {
       "category": "economy",
@@ -16238,6 +16910,42 @@
     },
     {
       "category": "other",
+      "id": "c8a23e6cbfdb0440a92e",
+      "priority": 20,
+      "published_at": "2026-12-16T19:39:01Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Real Madrid debuta en los dieciseisavos de final de la Copa del Rey 2026 visitando al Real Ávila.",
+      "title": "Real Madrid vs Real Ávila: ¿a qué hora juegan y dónde ver por 16avos de final de la Copa del Rey 2026?",
+      "url": "https://rpp.pe/futbol/futbol-mundial/real-madrid-vs-real-avila-en-vivo-donde-ver-en-directo-y-a-que-hora-juegan-espn-transmision-tv-por-16avos-copa-del-rey-2026-partidos-de-hoy-noticia-1723091",
+      "why_it_matters": "Es de interés para los seguidores del fútbol español e internacional."
+    },
+    {
+      "category": "other",
+      "id": "d3fdea4f48f63e3f7709",
+      "priority": 20,
+      "published_at": "2026-12-16T19:30:50Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Real Madrid y Roma se enfrentan por la fecha 6 de la Champions League Femenina en el estadio Tre Fontane.",
+      "title": "Real Madrid vs Roma EN VIVO vía ESPN: juegan en el Tre Fontane por la fecha 6 de la Champions League Femenina",
+      "url": "https://rpp.pe/futbol/champions-league/real-madrid-vs-roma-en-vivo-a-que-hora-juegan-y-donde-ver-fecha-6-champions-league-femenina-via-espn-y-disney-partidos-de-hoy-noticia-1722931",
+      "why_it_matters": "Permite seguir los resultados del fútbol internacional femenino."
+    },
+    {
+      "category": "other",
+      "id": "2fa1d1be6fc6f665318d",
+      "priority": 20,
+      "published_at": "2026-12-16T17:56:27Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "El Newcastle United planea construir un nuevo estadio y dejar el histórico St. James' Park.",
+      "title": "Adiós a St. James' Park: Newcastle planea mudarse de estadio para sus partidos de local",
+      "url": "https://rpp.pe/futbol/futbol-mundial/newcastle-planea-mudarse-de-stjames-park-a-un-nuevo-estadio-noticia-1723069",
+      "why_it_matters": "Es información de interés deportivo internacional."
+    },
+    {
+      "category": "other",
       "id": "4f4767db554e6044aba4",
       "priority": 20,
       "published_at": "2026-12-16T03:21:48Z",
@@ -17927,21 +18635,9 @@
       "title": "Liga MX: Se enfrentan Santos Laguna y León por la fecha 17",
       "url": "https://rpp.pe/futbol/ligas-internacionales/liga-mx-se-enfrentan-santos-laguna-y-leon-por-la-fecha-17-noticia-1718833",
       "why_it_matters": "Es un evento deportivo internacional de fútbol mexicano de interés general pero de baja relevancia directa para la agenda local peruana."
-    },
-    {
-      "category": "other",
-      "id": "cc06e30a3a78ba7c9327",
-      "priority": 10,
-      "published_at": "2026-11-16T12:49:59Z",
-      "region": "world",
-      "source": "BBC Mundo",
-      "summary": "Una joven de 23 años comparte su experiencia ocultando una deformidad física congénita llamada pectus excavatum y el impacto emocional que le causó.",
-      "title": "Tengo una deformidad física congénita que escondí de mis padres y compañeros de escuela",
-      "url": "https://www.bbc.com/mundo/articles/cr15e9qjnxdgo?at_medium=RSS&at_campaign=rss",
-      "why_it_matters": "Ofrece una perspectiva humana sobre condiciones médicas poco habladas y la salud mental."
     }
   ],
-  "generated_at": "2026-12-16T04:55:57.357856Z",
+  "generated_at": "2026-12-16T20:07:32.601926Z",
   "schema_version": 1,
   "source_failures": []
 }
