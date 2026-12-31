@@ -85,6 +85,30 @@
       "why_it_matters": "Mantiene informada a la población sobre eventos sísmicos recientes y zonas afectadas."
     },
     {
+      "category": "services",
+      "id": "aca634110b3825f17f6a",
+      "priority": 90,
+      "published_at": "2026-12-31T14:00:38Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Sedapal anuncia cortes de agua programados en distritos de Lima para este 31 de diciembre.",
+      "title": "Corte de agua en Lima hoy 31 de diciembre: Distritos y horarios afectados",
+      "url": "https://rpp.pe/lima/obras/corte-de-agua-en-lima-hoy-31-de-diciembre-distritos-y-horarios-afectados-noticia-1725124",
+      "why_it_matters": "Es de interés directo para los residentes afectados en Lima para tomar precauciones."
+    },
+    {
+      "category": "alert",
+      "id": "a9f4aa05c08ed58b3380",
+      "priority": 90,
+      "published_at": "2026-12-31T11:31:55Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El río Pachitea se desbordó en Huánuco y un huaico destruyó el puente Cahua en Cajatambo; Piura enfrenta lluvias superiores a 100 mm.",
+      "title": "Emergencia por El Niño: desbordes de ríos, activaciones de quebradas y fuertes lluvias golpean distintas regiones [EN VIVO]",
+      "url": "https://rpp.pe/peru/actualidad/fenomeno-el-nino-desbordes-de-rios-activaciones-de-quebradas-y-fuertes-lluvias-golpean-distintas-regiones-del-pais-live-3785",
+      "why_it_matters": "Afecta la seguridad y la infraestructura de comunidades costarricidas, riesgo de inundaciones y daños."
+    },
+    {
       "category": "economy",
       "id": "4d4121aabb4fb759d2e7",
       "priority": 90,
@@ -563,6 +587,54 @@
       "title": "Iran threatens Gulf oil exports as Trump says he’s not looking for a deal",
       "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal?traffic_source=rss",
       "why_it_matters": "Una posible escasez de petróleo puede elevar los precios del crudo, afectando la economía peruana y el costo de vida."
+    },
+    {
+      "category": "environment",
+      "id": "7e1ba8a9a47a63a201d9",
+      "priority": 85,
+      "published_at": "2026-12-31T18:12:20Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Decenas de casas y calles en Piura llevan más de una semana inundadas tras intensas lluvias, y los vecinos exigen mayor apoyo estatal.",
+      "title": "Inundaciones en Piura: casas y calles inundadas desde hace varios días tras intensas lluvias [VIDEO]",
+      "url": "https://rpp.pe/rotafono/emergencias/inundaciones-en-piura-casas-y-calles-inundadas-desde-hace-varios-dias-tras-intensas-lluvias-fenomeno-el-nino-video-noticia-1725167",
+      "why_it_matters": "Afecta directamente la seguridad y el bienestar de los habitantes de la zona, requiriendo atención urgente de las autoridades."
+    },
+    {
+      "category": "environment",
+      "id": "e39129b618b01483980d",
+      "priority": 85,
+      "published_at": "2026-12-31T15:50:13Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "La iniciativa Hombro a Hombro solicita donaciones y apoyo logístico para los damnificados por el Fenómeno El Niño.",
+      "title": "Hombro a Hombro solicita donaciones y apoyo logístico para atender a damnificados por Fenómeno El Niño",
+      "url": "https://rpp.pe/peru/actualidad/hombro-a-hombro-solicita-donaciones-y-apoyo-logistico-para-atender-a-damnificados-por-fenomeno-el-nino-noticia-1725147",
+      "why_it_matters": "Es crucial para coordinar la ayuda humanitaria y la respuesta ante emergencias climáticas en el país."
+    },
+    {
+      "category": "services",
+      "id": "1c5bb222f43d8c7b651c",
+      "priority": 85,
+      "published_at": "2026-12-31T15:00:28Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "La ATU anunció horarios especiales para el Metropolitano, Metro de Lima y corredores durante las celebraciones de Año Nuevo 2027.",
+      "title": "Año Nuevo 2027: conoce los horarios especiales del Metropolitano, Metro, corredores y otros servicios",
+      "url": "https://rpp.pe/lima/actualidad/ano-nuevo-2027-conoce-los-horarios-especiales-del-metropolitano-metro-corredores-y-otros-servicios-noticia-1725001",
+      "why_it_matters": "Permite a los ciudadanos planificar sus traslados y evitar inconvenientes en Lima durante el fin de año."
+    },
+    {
+      "category": "services",
+      "id": "43863025d14ad678d109",
+      "priority": 85,
+      "published_at": "2026-12-31T14:15:02Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El gobierno oficializa nuevo horario laboral de 7 a.m. a 3 p.m. para el sector público entre enero y marzo de 2027 en 14 regiones, incluyendo Lima y Callao.",
+      "title": "Gobierno oficializa nuevo horario laboral y programar vacaciones en el sector público: rige en 14 regiones incluido Lima y Callao",
+      "url": "https://rpp.pe/economia/economia/gobierno-oficializa-nuevo-horario-laboral-de-7-am-a-3-pm-y-programar-vacaciones-en-el-sector-publico-entre-enero-y-marzo-rige-en-14-regiones-incluido-lima-y-callao-noticia-1725128",
+      "why_it_matters": "Afecta la organizaci3n y rutina de los trabajadores estatales en gran parte del país durante la temporada de lluvias intensas."
     },
     {
       "category": "services",
@@ -1945,6 +2017,66 @@
       "why_it_matters": "Muestra los desafíos urgentes que las nuevas autoridades regionales deberán atender al asumir sus cargos."
     },
     {
+      "category": "security",
+      "id": "6cd6249475142800f9c4",
+      "priority": 80,
+      "published_at": "2026-12-31T18:00:35Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Milton Rojas advirtió sobre la fácil accesibilidad del fentanilo en farmacias y boticas del Perú, a pesar de requerir receta especial.",
+      "title": "Milton Rojas advierte sobre la disponibilidad de fentanilo en Perú y pide una reingeniería del sistema de medicamentos",
+      "url": "https://rpp.pe/peru/actualidad/cedro-milton-rojas-sobre-el-acceso-al-fentanilo-el-acceso-a-medicamentos-necesita-una-reingenieria-en-el-peru-noticia-1725152",
+      "why_it_matters": "Plantea un riesgo grave de salud pública y seguridad que exige una reingeniería urgente en el control de medicamentos."
+    },
+    {
+      "category": "politics",
+      "id": "67de468ce0cddc2364e2",
+      "priority": 80,
+      "published_at": "2026-12-31T17:06:28Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "El año 2026 estuvo marcado por conflictos como la incursión estadounidense en Venezuela, el ataque a Cuba, la guerra con Irán, el genocidio en Gaza y la crisis en Ucrania.",
+      "title": "2026 in review: Wars, elections and the year’s biggest stories",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss",
+      "why_it_matters": "Resalta la inestabilidad geopolítica y sus consecuencias humanitarias y de seguridad internacional."
+    },
+    {
+      "category": "economy",
+      "id": "1ae661057f446207e667",
+      "priority": 80,
+      "published_at": "2026-12-31T17:00:00Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "El shock petrolero histórico y el auge de la IA moldearon 2026, mientras los crecientes costos de vida y la deuda amenazan el 2027.",
+      "title": "What’s next for the global economy in 2027?",
+      "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
+      "why_it_matters": "Impacta las perspectivas económicas y la estabilidad financiera mundial, afectando inversiones y precios en Perú."
+    },
+    {
+      "category": "economy",
+      "id": "c9e246656fd5fafd977e",
+      "priority": 80,
+      "published_at": "2026-12-31T16:06:39Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El Midis publicó el cronograma de pagos del Bono FEN de S/200 a través de Yape e Interbank para zonas vulnerables.",
+      "title": "Midis publica cronograma de pagos del Bono FEN de S/200 por Yape e Interbank: ¿quiénes cobran y cuándo?",
+      "url": "https://rpp.pe/economia/economia/bono-fen-de-s-200-midis-publica-cronograma-de-pagos-por-yape-e-interbank-quienes-cobran-y-cuando-noticia-1725150",
+      "why_it_matters": "Es información económica clave para las personas en situación de pobreza en los distritos priorizados por El Niño."
+    },
+    {
+      "category": "economy",
+      "id": "52082ab85276e3cb003a",
+      "priority": 80,
+      "published_at": "2026-12-31T14:29:16Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "La Sunat estableció el cronograma de vencimiento para la presentación de la declaración anual del Impuesto a la Renta 2026 y pago de tributos en 2027.",
+      "title": "Impuesto a la Renta 2026: Sunat fija fechas para presentar la declaración anual y pagar tributos en 2027",
+      "url": "https://rpp.pe/economia/economia/impuesto-a-la-renta-2026-sunat-fija-fechas-para-presentar-la-declaracion-anual-y-pagar-tributos-en-2027-noticia-1725130",
+      "why_it_matters": "Es información fiscal indispensable para personas naturales y empresas en el Perú para evitar multas."
+    },
+    {
       "category": "environment",
       "id": "6804f1af289cbd1cd3fb",
       "priority": 80,
@@ -3290,15 +3422,27 @@
     },
     {
       "category": "security",
-      "id": "fb388aa15ecb802f0458",
-      "priority": 80,
-      "published_at": "2026-12-01T12:22:30Z",
-      "region": "world",
-      "source": "BBC Mundo",
-      "summary": "Rihanna comenta su experiencia tras el ataque a tiros en su casa en Los Ángeles, donde se sintió aterrada y preocupada por la seguridad de sus hijos.",
-      "title": "\"Fue aterrador, no sabía si mis hijos estaban heridos\": la cantante Rihanna habla por primera vez sobre el ataque a tiros contra su casa en Los Ángeles",
-      "url": "https://www.bbc.com/mundo/articles/ck4gn5l77q52o?at_medium=RSS&at_campaign=rss",
-      "why_it_matters": "Destaca la vulnerabilidad de figuras públicas y la necesidad de medidas de seguridad."
+      "id": "3414c3dbddd966fe7263",
+      "priority": 75,
+      "published_at": "2026-12-31T17:55:17Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "La fiscal María Arango informó que los delitos informáticos aumentaron en el país, superando las 46 000 denuncias hasta noviembre de 2026 en comparación con el año anterior.",
+      "title": "Delitos informáticos aumentaron en 2026: ¿cómo protegerse de ser víctimas de ciberdelincuentes?",
+      "url": "https://rpp.pe/lima/actualidad/delitos-informaticos-aumentaron-en-2026-como-protegerse-de-ser-vicimas-de-ciberdelincuentes-noticia-1725141",
+      "why_it_matters": "Es fundamental para que los ciudadanos adopten medidas de prevención y ciberseguridad ante el incremento de estafas y fraudes digitales."
+    },
+    {
+      "category": "alert",
+      "id": "246e7edb45805a863cc1",
+      "priority": 75,
+      "published_at": "2026-12-31T00:03:58Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Reporte en vivo y actualización de los últimos sismos ocurridos en el Perú según los datos oficiales del Instituto Geofísico del Perú (IGP).",
+      "title": "Temblor en Perú, hoy 31 de diciembre: magnitud y epicentro del sismo según IGP",
+      "url": "https://rpp.pe/lima/desastres-naturales/temblor-en-peru-hoy-30-de-diciembre-magnitud-y-epicentro-del-sismo-segun-igp-live-3783",
+      "why_it_matters": "Mantiene informada a la población sobre la actividad sísmica en un país altamente vulnerable a temblores."
     },
     {
       "category": "security",
@@ -4717,28 +4861,40 @@
       "why_it_matters": "Refleja el dinamismo del comercio exterior y la demanda interna de cara a las celebraciones de fin de año en el país."
     },
     {
-      "category": "alert",
-      "id": "d6e15380fa92b3000a25",
-      "priority": 75,
-      "published_at": "2026-12-01T11:27:14Z",
-      "region": "world",
-      "source": "BBC Mundo",
-      "summary": "Las nuevas infecciones por VIH aumentaron un 25% en América Latina entre 2010 y 2025 debido a una menor prevención.",
-      "title": "\"Pensamos que el VIH es una epidemia del pasado y por eso bajamos la guardia\": por qué aumentan las nuevas infecciones del virus en América Latina",
-      "url": "https://www.bbc.com/mundo/articles/ck987ley4vd0o?at_medium=RSS&at_campaign=rss",
-      "why_it_matters": "Alerta sobre la necesidad de reforzar las políticas de salud pública y educación sexual en la región."
-    },
-    {
-      "category": "alert",
-      "id": "8350e5c0913bca729f5b",
-      "priority": 75,
-      "published_at": "2026-12-01T00:33:58Z",
+      "category": "environment",
+      "id": "1c362b17c09d7283f6e0",
+      "priority": 70,
+      "published_at": "2026-12-31T17:45:16Z",
       "region": "peru",
       "source": "RPP Noticias",
-      "summary": "Reporte actualizado y en vivo de la magnitud y epicentro de los sismos ocurridos en el país según el IGP.",
-      "title": "Temblor en Perú, hoy 1 de diciembre: magnitud y epicentro del sismo según IGP",
-      "url": "https://rpp.pe/lima/desastres-naturales/temblor-en-peru-hoy-30-de-noviembre-magnitud-y-epicentro-del-sismo-segun-igp-live-3737",
-      "why_it_matters": "Permite a la ciudadanía mantenerse informada sobre la actividad sísmica nacional y tomar precauciones oportunas."
+      "summary": "Calles de Breña, Ate y San Martín de Porres en Lima están cubiertas de basura.",
+      "title": "Varios distritos de Lima pasarán Año Nuevo entre montículos de basura",
+      "url": "https://rpp.pe/videos/encendidos/varios-distritos-de-lima-pasaran-ano-nuevo-entre-monticulos-de-basura-noticia-1725168",
+      "why_it_matters": "Pone en riesgo la salud pública y la imagen de la ciudad."
+    },
+    {
+      "category": "economy",
+      "id": "40d388bfd2c4e97bc2d0",
+      "priority": 70,
+      "published_at": "2026-12-31T16:45:13Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El titular del Minem, Guillermo Shinno, indicó que las distribuidoras eléctricas deben justificar cualquier gasto extraordinario por transformadores recalentados.",
+      "title": "Shinno identifica transformadores eléctricos recalentados en tres distritos: \"Si (distribuidoras) plantean un costo adicional, tendrá que pasar por muchas instancias\"",
+      "url": "https://rpp.pe/economia/economia/shinno-identifica-transformadores-electricos-recalentados-en-tres-distritos-si-distribuidoras-plantean-un-costo-adicional-tendra-que-pasar-por-muchas-instancias-noticia-1725145",
+      "why_it_matters": "Afecta directamente la regulación del servicio eléctrico y las tarifas para los usuarios en los distritos afectados."
+    },
+    {
+      "category": "security",
+      "id": "9f76e976b846c688a995",
+      "priority": 70,
+      "published_at": "2026-12-31T16:33:09Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Exiliados costarricenses temen la persecución de críticos nicaragüenses que buscan refugio.",
+      "title": "Across the border in Costa Rica, exiled dissidents fear Nicaragua’s reach",
+      "url": "https://www.aljazeera.com/features/longform/2026/12/31/across-the-border-in-costa-rica-exiled-dissidents-fear-nicaraguas-reach?traffic_source=rss",
+      "why_it_matters": "Refleja la amenaza a la libertad política y la estabilidad regional."
     },
     {
       "category": "security",
@@ -4787,6 +4943,18 @@
       "title": "Trump envía una carta al Congreso para notificar el ataque a Cuba del pasado lunes",
       "url": "https://rpp.pe/mundo/estados-unidos/trump-envia-una-carta-al-congreso-para-notificar-el-ataque-a-cuba-del-pasado-lunes-noticia-1725041",
       "why_it_matters": "Informa sobre tensiones geopolíticas en la región que afectan la estabilidad internacional."
+    },
+    {
+      "category": "other",
+      "id": "8827202d50bbf67b2cdf",
+      "priority": 70,
+      "published_at": "2026-12-30T11:23:58Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "El documental 'Puedes verlo todo' sobre la estafadora Elizabeth Holmes, dirigido por Nathan Fielder y Lance Oppenheim, se ha convertido en el tema más comentado del año.",
+      "title": "6 teorías sobre \"Puedes verlo todo\", el documental sobre Elizabeth Holmes que se convirtió en el fenómeno cinematográfico de 2026",
+      "url": "https://www.bbc.com/mundo/articles/cm9335e50djvo?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Ilustra la fascinación pública por los escándalos corporativos y su impacto en la percepción de la ética empresarial."
     },
     {
       "category": "environment",
@@ -7033,30 +7201,6 @@
       "why_it_matters": "Su legado transformó el mundo de las inversiones globales y la filantropía corporativa."
     },
     {
-      "category": "politics",
-      "id": "76ec7d224e659dee3348",
-      "priority": 70,
-      "published_at": "2026-12-01T13:30:29Z",
-      "region": "world",
-      "source": "BBC Mundo",
-      "summary": "La destitución de 144 policías en Guatemala se relaciona con casos de corrupción tras el asesinato del exfiscal anticorrupción Solórzano Foppa.",
-      "title": "Guatemala destituye a 144 policías en medio del escándalo por el asesinato del exfiscal anticorrupción Solórzano Foppa",
-      "url": "https://www.bbc.com/mundo/articles/cqj9myj09e3ro?at_medium=RSS&at_campaign=rss",
-      "why_it_matters": "Refleja la gravedad de la corrupción policial y su impacto en la confianza pública."
-    },
-    {
-      "category": "security",
-      "id": "6b7180f3aab8f4317887",
-      "priority": 70,
-      "published_at": "2026-11-30T23:33:53Z",
-      "region": "world",
-      "source": "RPP Noticias",
-      "summary": "Irán advirtió a Estados Unidos y a sus aliados sobre una potencial crisis económica global si se reanuda el conflicto, mientras se prepara para romper el bloqueo marítimo en su contra.",
-      "title": "Irán advierte a EE. UU. y a sus aliados de que provocará la \"mayor crisis económica del siglo\" si Washington reanuda la guerra",
-      "url": "https://rpp.pe/mundo/actualidad/iran-advierte-a-ee-uu-y-a-sus-aliados-de-que-provocara-la-mayor-crisis-economica-del-siglo-si-washington-reanuda-la-guerra-noticia-1720589",
-      "why_it_matters": "Las tensiones geopolíticas en Medio Oriente y las rutas marítimas pueden impactar la estabilidad económica y energética a nivel internacional."
-    },
-    {
       "category": "security",
       "id": "23b5786581d52034b417",
       "priority": 65,
@@ -7379,6 +7523,78 @@
       "title": "El Agustino: Serenazgo y vecino rescatan a hombre tendido sobre rieles segundos antes del paso del tren [VIDEO]",
       "url": "https://rpp.pe/videos/actualidad/el-agustino-serenazgo-y-vecino-rescatan-a-hombre-tendido-sobre-rieles-segundos-antes-del-paso-del-tren-noticia-1720827",
       "why_it_matters": "Evitó una tragedia inminente gracias a la rápida acción conjunta y el monitoreo de cámaras."
+    },
+    {
+      "category": "other",
+      "id": "80051bdf3e61ecbf22bd",
+      "priority": 60,
+      "published_at": "2026-12-31T18:01:29Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Kiribati inaugura las celebraciones de 2027, con fuegos artificiales y música que se extienden desde el puerto de Sydney hasta Times Square en Nueva York.",
+      "title": "World welcomes 2027 with fireworks, music and traditional ceremonies",
+      "url": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies?traffic_source=rss",
+      "why_it_matters": "Muestra la unión global y la diversidad cultural al dar la bienvenida al nuevo año."
+    },
+    {
+      "category": "environment",
+      "id": "833b2dce9425a8569c12",
+      "priority": 60,
+      "published_at": "2026-12-31T17:59:52Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Un pueblo implementa un sistema de filtración de agua gris para reutilizarla en la agricultura ante la sequía.",
+      "title": "Qué es el agua gris y cómo un pueblo la está usando para evitar los peores efectos de la sequía",
+      "url": "https://www.bbc.com/mundo/articles/cm3wgzxj38wdo?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Muestra soluciones prácticas frente a la escasez hídrica y el cambio climático."
+    },
+    {
+      "category": "politics",
+      "id": "4440bd4f2988a4c66ae6",
+      "priority": 60,
+      "published_at": "2026-12-31T16:58:52Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "El ex presidente panameño Martinelli recibe 10 años por lavado de dinero tras recibir sobornos de Odebrecht.",
+      "title": "Ex-Panama president Martinelli sentenced to 10 years for money laundering",
+      "url": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering?traffic_source=rss",
+      "why_it_matters": "Ilustra la lucha contra la corrupción en América Latina y su repercusión en la gobernabilidad regional."
+    },
+    {
+      "category": "environment",
+      "id": "a58a729be4c86f19d63e",
+      "priority": 60,
+      "published_at": "2026-12-31T16:44:46Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Un alud de nieve en la aldea de Gund Gul Sheikh, en la Cachemira india, dejó más de 65 muertos.",
+      "title": "Más de 65 muertos en una aldea de la Cachemira india arrasada por un alud de nieve",
+      "url": "https://rpp.pe/mundo/asia/mas-de-65-muertos-en-una-aldea-de-la-cachemira-india-arrasada-por-un-alud-de-nieve-noticia-1725153",
+      "why_it_matters": "Constituye un desastre natural grave con una alta pérdida de vidas humanas a nivel internacional."
+    },
+    {
+      "category": "politics",
+      "id": "fb76e75ec3e74138f450",
+      "priority": 60,
+      "published_at": "2026-12-31T14:45:49Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Xi Jinping destacó en su discurso de fin de año la cumbre con Donald Trump y Vladímir Putin, enfocada en reducir riesgos nucleares y garantizar el suministro energético.",
+      "title": "Xi Jinping reivindica la \"histórica\" cumbre con Donald Trump y Vladímir Putin en su discurso de fin de año",
+      "url": "https://rpp.pe/mundo/china/xi-jinping-reivindica-la-historica-cumbre-con-donald-trump-y-vladimir-putin-en-su-discurso-de-fin-de-ano-noticia-1725121",
+      "why_it_matters": "Los acuerdos entre potencias mundiales impactan la estabilidad geopolítica y la economía global, afectando indirectamente al Perú."
+    },
+    {
+      "category": "services",
+      "id": "27dd17ba051abef8d3bd",
+      "priority": 60,
+      "published_at": "2026-12-31T09:00:45Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El SENAMHI publicó el pronóstico oficial del clima para Lima y diversas ciudades del Perú, detallando la temperatura, radiación UV y probabilidad de lluvias.",
+      "title": "SENAMHI: Pronóstico del clima hoy jueves 31 de diciembre 2026",
+      "url": "https://rpp.pe/peru/actualidad/senamhi-pronostico-del-clima-hoy-jueves-31-de-diciembre-2026-noticia-1725095",
+      "why_it_matters": "Ayuda a la población a planificar sus actividades diarias y tomar precauciones ante los niveles de radiación o cambios climáticos."
     },
     {
       "category": "security",
@@ -9589,30 +9805,6 @@
       "why_it_matters": "Involucra decisiones de funcionarios p3blicos y contratos estatales en el Per3."
     },
     {
-      "category": "services",
-      "id": "30802d2022023354f1f2",
-      "priority": 60,
-      "published_at": "2026-12-01T09:00:45Z",
-      "region": "peru",
-      "source": "RPP Noticias",
-      "summary": "El SENAMHI presentó el pronóstico oficial del clima para Lima y diversas ciudades del Perú, incluyendo temperatura y radiación UV.",
-      "title": "SENAMHI: Pronóstico del clima hoy martes 01 de diciembre 2026",
-      "url": "https://rpp.pe/peru/actualidad/senamhi-pronostico-del-clima-hoy-martes-01-de-diciembre-2026-noticia-1720629",
-      "why_it_matters": "Es información de utilidad diaria para la ciudadanía en la planificación de sus actividades y prevención ante la radiación."
-    },
-    {
-      "category": "economy",
-      "id": "03c17a647735ce7056d4",
-      "priority": 60,
-      "published_at": "2026-11-30T23:18:44Z",
-      "region": "peru",
-      "source": "RPP Noticias",
-      "summary": "Se proyecta que los peruanos consuman más de 35 millones de panetones este año, diversificando su producción con insumos nacionales y extendiendo sus ventas más allá de la temporada navideña.",
-      "title": "Peruanos consumirán más de 35 millones de panetones este año: ventas ya no se concentran solo en Navidad",
-      "url": "https://rpp.pe/economia/economia/peruanos-consumiran-mas-de-35-millones-de-panetones-este-ano-ventas-ya-no-se-concentran-solo-en-navidad-noticia-1720591",
-      "why_it_matters": "Refleja el dinamismo del sector panadero y la evolución del consumo estacional en el mercado peruano."
-    },
-    {
       "category": "economy",
       "id": "3d1f5a5a5457f914493a",
       "priority": 55,
@@ -9731,6 +9923,42 @@
       "title": "\"El gobierno está apoyando el terrorismo judío\": los exgenerales israelíes que protegen a los palestinos en Cisjordania de los ataques de colonos",
       "url": "https://www.bbc.com/mundo/articles/cxzd9gpg204qo?at_medium=RSS&at_campaign=rss",
       "why_it_matters": "Evidencia las tensiones internas y la protección civil en medio del incremento de la violencia en la región."
+    },
+    {
+      "category": "security",
+      "id": "6dbeace4fd83ddef6b42",
+      "priority": 50,
+      "published_at": "2026-12-31T16:05:31Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Rusia y Ucrania se acusan mutuamente de violar la tregua mientras realizan un intercambio de 700 prisioneros.",
+      "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
+      "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
+      "why_it_matters": "Refleja la situación actual del conflicto a pesar de los esfuerzos de intercambio humanitario."
+    },
+    {
+      "category": "security",
+      "id": "8d27ab363d58d524faba",
+      "priority": 50,
+      "published_at": "2026-12-31T16:03:24Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Rusia y Ucrania completaron un importante intercambio de prisioneros de guerra con la liberación de 700 militares en dos días.",
+      "title": "700 prisoners freed in final Russia-Ukraine exchange of 2026",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/700-prisoners-freed-in-final-russia-ukraine-exchange-of-2026?traffic_source=rss",
+      "why_it_matters": "Representa el último gran intercambio humanitario entre ambos países en el año 2026."
+    },
+    {
+      "category": "security",
+      "id": "7248b99864a42eed8db4",
+      "priority": 50,
+      "published_at": "2026-12-31T13:19:06Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Residentes del barrio Casablanca en La Habana expresan temor y desconcierto tras una campaña de bombardeos de EE.UU. en un sitio cercano.",
+      "title": "‘I just want it to end’: Cubans reflect on the US strikes in Havana",
+      "url": "https://www.aljazeera.com/features/longform/2026/12/31/i-just-want-it-to-end-cubans-reflect-on-the-us-strikes-in-havana?traffic_source=rss",
+      "why_it_matters": "Evidencia una escalada en las tensiones geopolíticas y de seguridad en la región caribeña."
     },
     {
       "category": "environment",
@@ -11785,28 +12013,16 @@
       "why_it_matters": "Involucra a una de las empresas tecnológicas más influyentes del mundo y su escrutinio regulatorio."
     },
     {
-      "category": "politics",
-      "id": "fd2ddd7d650fe04691a0",
-      "priority": 50,
-      "published_at": "2026-12-01T12:52:35Z",
+      "category": "security",
+      "id": "e15bfebd5e36f7ecca9a",
+      "priority": 45,
+      "published_at": "2026-12-31T11:01:45Z",
       "region": "world",
-      "source": "BBC Mundo",
-      "summary": "El resultado de las elecciones en España confirma un giro ideol3gico en Europa.",
-      "title": "¿Qué consecuencias puede tener en el resto de Europa el resultado de las elecciones en España?",
-      "url": "https://www.bbc.com/mundo/articles/cm1dvz7qk7k4o?at_medium=RSS&at_campaign=rss",
-      "why_it_matters": "Permite entender las tendencias pol3ticas actuales en el continente europeo."
-    },
-    {
-      "category": "environment",
-      "id": "1fd33b289eea0626c25f",
-      "priority": 50,
-      "published_at": "2026-12-01T00:54:11Z",
-      "region": "world",
-      "source": "BBC Mundo",
-      "summary": "En Quebec, un anillo de agua rodea las montañas del cráter de Manicouagan, creando un \"ojo\" visible desde el espacio.",
-      "title": "La maravilla de la naturaleza creada por el impacto de un meteorito gigante en Canadá",
-      "url": "https://www.bbc.com/mundo/articles/cwvg27rm3ez8o?at_medium=RSS&at_campaign=rss",
-      "why_it_matters": "Ilustra la belleza y la historia geológica del planeta, inspirando la ciencia y el turismo."
+      "source": "Al Jazeera",
+      "summary": "AJLabs analiza cómo el año 2026, que algunos líderes esperaban fuera de pacificación, se convirtió en un año de conflictos.",
+      "title": "What happened to the year of peacemaking?",
+      "url": "https://www.aljazeera.com/video/by-the-numbers-3/2026/12/31/what-happened-to-the-year-of-peacemaking?traffic_source=rss",
+      "why_it_matters": "Ofrece una perspectiva global sobre la estabilidad internacional y los conflictos bélicos recientes."
     },
     {
       "category": "politics",
@@ -12107,6 +12323,150 @@
       "title": "La Tigresa del Oriente llega al cine: Tondero presenta el primer teaser de su película biográfica",
       "url": "https://rpp.pe/cine/peru/la-tigresa-del-oriente-llega-al-cine-tondero-presenta-el-primer-teaser-de-su-pelicula-biografica-noticia-1720926",
       "why_it_matters": "Es un acontecimiento relevante para la cultura pop y la industria cinematográfica nacional."
+    },
+    {
+      "category": "other",
+      "id": "7e7842f18fe18920a7d8",
+      "priority": 40,
+      "published_at": "2026-12-31T17:50:53Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El joven futbolista peruano JJ Gabriel deja el Manchester United para fichar por el Real Madrid a los 16 años.",
+      "title": "Se terminó la novela: JJ Gabriel es nuevo jugador del Real Madrid",
+      "url": "https://rpp.pe/futbol/futbol-mundial/jj-gabriel-es-nuevo-jugador-del-real-madrid-noticia-1725165",
+      "why_it_matters": "Representa un hito importante para el talento futbolístico peruano en el ámbito internacional."
+    },
+    {
+      "category": "other",
+      "id": "8b764816281fc955e274",
+      "priority": 40,
+      "published_at": "2026-12-31T16:50:33Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Conciertos, fiestas y diversas actividades programadas en Lima para recibir el Año Nuevo 2027.",
+      "title": "Año Nuevo 2027 en Lima: conciertos, fiestas y actividades este 31 de diciembre y 1 de enero",
+      "url": "https://rpp.pe/musica/conciertos/ano-nuevo-2027-en-lima-conciertos-fiestas-horarios-y-donde-comprar-entradas-este-31-de-diciembre-y-1-de-enero-noticia-1725140",
+      "why_it_matters": "Informa sobre las opciones de entretenimiento y eventos festivos disponibles en la capital."
+    },
+    {
+      "category": "other",
+      "id": "94e48b16ab39c8b54c07",
+      "priority": 40,
+      "published_at": "2026-12-31T16:18:13Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "India inaugurará en 2027 la primera fase de su gran museo civilizacional para narrar 5.000 años de historia.",
+      "title": "La historia de 1.500 millones de personas: cómo es el museo más grande del mundo que inaugura India",
+      "url": "https://www.bbc.com/mundo/articles/c6d914vv78dyo?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Representa un proyecto arquitectónico y cultural masivo a nivel global."
+    },
+    {
+      "category": "security",
+      "id": "5c449ffa24ec9c62a58c",
+      "priority": 40,
+      "published_at": "2026-12-31T16:12:15Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Personal de Al Jazeera rindió homenaje al camarógrafo Eltayib Hassan, fallecido en un ataque con dron en un hotel en Gedaref.",
+      "title": "Al Jazeera staff honour colleague killed in Sudan drone strike",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss",
+      "why_it_matters": "Destaca los peligros que enfrentan los trabajadores de los medios en zonas de conflicto activo."
+    },
+    {
+      "category": "politics",
+      "id": "69bd13006637181e59b6",
+      "priority": 40,
+      "published_at": "2026-12-31T15:49:08Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "La presidenta de MSF Francia calificó de inaceptable la designación de Israel en la junta de UNICEF.",
+      "title": "MSF France president calls Israel’s UNICEF board seat ‘unacceptable’",
+      "url": "https://www.aljazeera.com/news/2026/12/31/msf-france-president-calls-israels-unicef-board-seat-unacceptable?traffic_source=rss",
+      "why_it_matters": "Plantea debates sobre la coherencia institucional en los organismos de las Naciones Unidas."
+    },
+    {
+      "category": "other",
+      "id": "0e5f3ac8a5c20cab1a85",
+      "priority": 40,
+      "published_at": "2026-12-31T14:55:32Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Sídney dio la bienvenida al año 2027 con un impresionante espectáculo de fuegos artificiales en su famosa bahía.",
+      "title": "Año Nuevo en Australia: el cielo de Sídney se iluminó con impresionante show de fuegos artificiales [VIDEO]",
+      "url": "https://rpp.pe/videos/mundo/ano-nuevo-en-australia-el-cielo-de-sidney-se-ilumino-con-impresionante-show-de-fuegos-artificiales-video-noticia-1725138",
+      "why_it_matters": "Muestra cómo el mundo comienza a recibir el Año Nuevo en los primeros grandes escenarios globales."
+    },
+    {
+      "category": "other",
+      "id": "14d1a993e8401d3e38bb",
+      "priority": 40,
+      "published_at": "2026-12-31T14:40:40Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "A partir de 2027, el campeón de la Copa de la Liga obtendrá un cupo para disputar los playoffs de la Copa Sudamericana en lugar de puntos para la Liga1.",
+      "title": "Copa de la Liga cambiará su premio para 2027: el campeón clasificará a los playoffs de la Copa Sudamericana",
+      "url": "https://rpp.pe/futbol/descentralizado/copa-de-la-liga-2027-el-nuevo-premio-que-recibira-el-equipo-campeon-noticia-1725129",
+      "why_it_matters": "Modifica el sistema de incentivos y clasificación internacional para los clubes de fútbol en el ámbito local."
+    },
+    {
+      "category": "environment",
+      "id": "5eb89dd1a2801584e569",
+      "priority": 40,
+      "published_at": "2026-12-31T13:28:38Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Al menos 65 personas murieron tras una avalancha que sepultó una aldea remota en el valle de Gurez, en Cachemira.",
+      "title": "Dozens killed after avalanche buries village in Kashmir",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss",
+      "why_it_matters": "Muestra los riesgos de desastres naturales extremos en zonas vulnerables y montañosas."
+    },
+    {
+      "category": "security",
+      "id": "2a473040eea4760ddcad",
+      "priority": 40,
+      "published_at": "2026-12-31T12:59:41Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Partidos políticos yemeníes exigen acción a la ONU tras un ataque de los hutíes en Taiz que dejó dos muertos y decenas de heridos.",
+      "title": "Yemeni parties demand UN action after Houthi attack kills two in Taiz",
+      "url": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz?traffic_source=rss",
+      "why_it_matters": "Muestra la continua inestabilidad y el impacto humanitario del conflicto en Yemen."
+    },
+    {
+      "category": "security",
+      "id": "78acc065a17e0a19fb60",
+      "priority": 40,
+      "published_at": "2026-12-31T12:12:55Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Teherán denuncia el asesinato de científicos y destaca el historial de operaciones encubiertas de Israel en Irán.",
+      "title": "Tehran says scientists assassinated: Israel’s history of killings in Iran",
+      "url": "https://www.aljazeera.com/news/2026/12/31/iran-says-scientists-assassinated-how-israel-carried-out-killings-in-iran?traffic_source=rss",
+      "why_it_matters": "Evidencia las tensiones persistentes y las acciones de guerra híbrida entre Irán e Israel."
+    },
+    {
+      "category": "security",
+      "id": "d015604923b54c0b121c",
+      "priority": 40,
+      "published_at": "2026-12-31T11:28:13Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Un hombre es sospechoso de asesinar a tiros a una niña romaní de nueve años en Hungría tras haber emitido amenazas racistas en línea.",
+      "title": "Man kills 9-year-old Roma girl in Hungary after alleged racist threats",
+      "url": "https://www.aljazeera.com/news/2026/12/31/man-kills-9-year-old-roma-girl-in-hungary-after-alleged-racist-threats?traffic_source=rss",
+      "why_it_matters": "Pone de relieve problemas graves de violencia racista y seguridad pública en Europa."
+    },
+    {
+      "category": "politics",
+      "id": "5bd84d80f0744bc725e4",
+      "priority": 40,
+      "published_at": "2026-12-31T11:18:21Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "La administración Trump afirma estar en conversaciones con los líderes de Cuba, sin detallar quiénes son.",
+      "title": "From the Castros to President Diaz-Canel: Who holds power in Cuba?",
+      "url": "https://www.aljazeera.com/features/2026/12/31/from-the-castros-to-president-diaz-canel-who-holds-power-in-cuba?traffic_source=rss",
+      "why_it_matters": "Permite entender el panorama político y las relaciones diplomáticas actuales en la región caribeña."
     },
     {
       "category": "other",
@@ -15206,39 +15566,15 @@
     },
     {
       "category": "security",
-      "id": "f6f6039c4b8d0881eee5",
-      "priority": 40,
-      "published_at": "2026-12-01T17:10:56Z",
+      "id": "31392fcb92bfbedd3a90",
+      "priority": 35,
+      "published_at": "2026-12-31T15:44:30Z",
       "region": "world",
-      "source": "BBC Mundo",
-      "summary": "Extremistas israel3es incendiaron dos iglesias cristianas en Cisjordania y dejaron grafitis.",
-      "title": "Extremistas israelíes incendian dos iglesias cristianas en Cisjordania, según testigos de lo ocurrido",
-      "url": "https://www.bbc.com/mundo/articles/c6pw4krlpylpo?at_medium=RSS&at_campaign=rss",
-      "why_it_matters": "Evidencia tensiones y conflictos religiosos en la regi3n."
-    },
-    {
-      "category": "alert",
-      "id": "3df8b042f593e3d02665",
-      "priority": 40,
-      "published_at": "2026-12-01T16:09:45Z",
-      "region": "world",
-      "source": "RPP Noticias",
-      "summary": "Reporte sobre los últimos sismos registrados en Chile por el Centro Sismológico Nacional.",
-      "title": "Temblor en Chile hoy 2 de diciembre: Epicentro del sismo según CSN",
-      "url": "https://rpp.pe/mundo/chile/temblor-en-chile-hoy-1-de-diciembre-epicentro-del-sismo-segun-csn-live-3739",
-      "why_it_matters": "Mantiene informados sobre la actividad sísmica en la región vecina."
-    },
-    {
-      "category": "environment",
-      "id": "6f2a6afb1077fa2b01ac",
-      "priority": 40,
-      "published_at": "2026-11-30T23:16:51Z",
-      "region": "peru",
-      "source": "RPP Noticias",
-      "summary": "Trabajadores hallaron entierros de más de mil años de la cultura Chancay en Puente Piedra durante obras de gas natural.",
-      "title": "Puente Piedra: entierros hallados en óvalo Zapallal tienen más de mil años y pertenecen a cultura Chancay [FOTOS]",
-      "url": "https://rpp.pe/lima/actualidad/puente-piedra-entierros-hallados-en-ovalo-zapallal-tienen-mas-de-mil-anos-y-pertenecen-a-cultura-chancay-fotos-noticia-1720588",
-      "why_it_matters": "Es un descubrimiento arqueológico importante que aporta a la historia local y requiere preservación."
+      "source": "Al Jazeera",
+      "summary": "La familia de un ciudadano palestino-estadounidense detenido por Israel reportó que se encuentra en huelga de hambre.",
+      "title": "Palestinian-American detained by Israel on hunger strike, says family",
+      "url": "https://www.aljazeera.com/news/2026/12/31/palestinian-american-detained-by-israel-on-hunger-strike-says-family?traffic_source=rss",
+      "why_it_matters": "Evidencia situaciones críticas de derechos humanos y tensión diplomática en la región."
     },
     {
       "category": "other",
@@ -15503,6 +15839,126 @@
       "title": "Is the US economy too dependent on AI?",
       "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/3/is-the-us-economy-too-dependent-on-ai?traffic_source=rss",
       "why_it_matters": "Muestra la concentración del riesgo financiero en el sector tecnológico global."
+    },
+    {
+      "category": "other",
+      "id": "e39c119a6e64322b5467",
+      "priority": 30,
+      "published_at": "2026-12-31T18:01:14Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "YouTube lanzó el Recap 2026, una herramienta que permite a los usuarios ver un resumen personalizado de su actividad, estadísticas y un álbum con historial de hasta seis años.",
+      "title": "YouTube Recap 2026: cómo ver tu resumen del año y qué novedades incluye",
+      "url": "https://rpp.pe/musica/internacional/youtube-recap-2026-como-ver-tu-resumen-del-ano-y-que-novedades-incluye-noticia-1720732",
+      "why_it_matters": "Ofrece entretenimiento y curiosidades tecnológicas para los usuarios habituales de la plataforma de video y música."
+    },
+    {
+      "category": "other",
+      "id": "bb82de212898eddff050",
+      "priority": 30,
+      "published_at": "2026-12-31T17:15:40Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Resumen de las coberturas periodísticas de RPP durante el 2026, incluyendo elecciones, el Mundial, El Niño y la visita papal.",
+      "title": "Las coberturas periodísticas de RPP que marcaron el 2026",
+      "url": "https://rpp.pe/peru/actualidad/las-coberturas-periodisticas-de-rpp-que-marcaron-el-2026-noticia-1725162",
+      "why_it_matters": "Muestra los eventos de mayor impacto social, político y natural que marcaron la agenda en el Perú durante el año."
+    },
+    {
+      "category": "other",
+      "id": "32cf8910ec51d5b095b3",
+      "priority": 30,
+      "published_at": "2026-12-31T16:22:06Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Alianza Lima oficializó la salida del mediocampista Alessandro Burlamaqui con destino al SC União Torreense de Portugal tras ganar la Liga1 2026.",
+      "title": "En dirección a Portugal: Alianza Lima oficializó la salida de Alessandro Burlamaqui",
+      "url": "https://rpp.pe/futbol/descentralizado/alessandro-burlamaqui-dejo-alianza-lima-y-continuara-su-carrera-en-el-futbol-portugues-noticia-1725149",
+      "why_it_matters": "Informa sobre los movimientos de jugadores del fútbol peruano hacia el exterior."
+    },
+    {
+      "category": "economy",
+      "id": "f662daa5b363740aec70",
+      "priority": 30,
+      "published_at": "2026-12-31T15:36:57Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Las solicitudes de subsidio por desempleo en Estados Unidos aumentaron ligeramente a 188,000.",
+      "title": "US unemployment claims rise slightly as states recover from system breaches",
+      "url": "https://www.aljazeera.com/economy/2026/12/31/us-unemployment-claims-rise-slightly-as-states-recover-from-system-breaches?traffic_source=rss",
+      "why_it_matters": "Ofrece indicios sobre el comportamiento actual del mercado laboral estadounidense."
+    },
+    {
+      "category": "other",
+      "id": "2bc8edef30cabae0fcfb",
+      "priority": 30,
+      "published_at": "2026-12-31T15:09:38Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Previa del partido de la fecha 19 de la Premier League entre Leeds United y Everton en el estadio Elland Road.",
+      "title": "Premier League: Leeds United y Everton se encuentran en la fecha 19",
+      "url": "https://rpp.pe/futbol/ligas-internacionales/premier-league-leeds-united-y-everton-se-encuentran-en-la-fecha-19-noticia-1725139",
+      "why_it_matters": "Es información de interés para los seguidores del fútbol internacional."
+    },
+    {
+      "category": "other",
+      "id": "6c7b4ddd912bc6c8b1f3",
+      "priority": 30,
+      "published_at": "2026-12-31T14:38:28Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Selección de 15 imágenes impactantes de 2026, analizadas desde la perspectiva del arte y la historia.",
+      "title": "De un increíble eclipse solar a un robot atleta que se desploma: 15 de las imágenes más impactantes de 2026",
+      "url": "https://www.bbc.com/mundo/articles/cm700zjyz64wo?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Ofrece un recorrido visual por los eventos y fenómenos más destacados del año."
+    },
+    {
+      "category": "politics",
+      "id": "8d89cdfc34ed3bb5326d",
+      "priority": 30,
+      "published_at": "2026-12-31T13:28:29Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Cientos de aspirantes a maestros protestan en Prayagraj, India, por denuncias de exámenes generados por inteligencia artificial.",
+      "title": "Protests rock Indian city over ‘AI-generated exam paper’",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/protests-rock-indian-city-over-ai-generated-exam?traffic_source=rss",
+      "why_it_matters": "Refleja los crecientes conflictos éticos y de confianza en el uso de la IA en procesos educativos y gubernamentales."
+    },
+    {
+      "category": "politics",
+      "id": "d70e6dbf8aa7fa1acc1f",
+      "priority": 30,
+      "published_at": "2026-12-31T12:29:02Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Aficionados del fútbol turco se preparan para marchar en Estambul a favor de Gaza durante las celebraciones de Año Nuevo.",
+      "title": "Turkish football fans set to unite at New Year’s march for Gaza in Istanbul",
+      "url": "https://www.aljazeera.com/sports/2026/12/31/turkish-football-fans-set-to-unite-at-new-years-march-for-gaza-in-istanbul?traffic_source=rss",
+      "why_it_matters": "Refleja el activismo continuo y el apoyo público en Turquía respecto al conflicto en Gaza."
+    },
+    {
+      "category": "politics",
+      "id": "01e127ea3958ed99ce0b",
+      "priority": 30,
+      "published_at": "2026-12-31T11:29:04Z",
+      "region": "world",
+      "source": "Al Jazeera",
+      "summary": "Turquía espera su reincorporación al programa de cazas F-35 tras la retirada de los sistemas rusos S-400 y confía en el levantamiento de sanciones.",
+      "title": "Turkiye expects return to F-35 programme after removal of S-400s",
+      "url": "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s?traffic_source=rss",
+      "why_it_matters": "Afecta la geopolítica de defensa internacional y la relación bilateral entre Estados Unidos y Turquía."
+    },
+    {
+      "category": "other",
+      "id": "b1723e24f53e361c5726",
+      "priority": 30,
+      "published_at": "2026-12-31T04:58:00Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Corea del Sur cerró el año sin autorizar adopciones internacionales tras revelarse irregularidades.",
+      "title": "Por qué Corea del Sur pasó de ser un país \"exportador de bebés\" a cerrar el año sin autorizar ninguna adopción internacional",
+      "url": "https://www.bbc.com/mundo/articles/cx4gg2l635zvo?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Muestra un cambio radical en las políticas de adopción de un país con un historial significativo en el tema."
     },
     {
       "category": "other",
@@ -18073,64 +18529,16 @@
       "why_it_matters": "Es un evento de entretenimiento de gran impacto mediático global."
     },
     {
-      "category": "security",
-      "id": "2bb3bcf318d6d85d1980",
-      "priority": 30,
-      "published_at": "2026-12-01T16:35:23Z",
-      "region": "world",
-      "source": "BBC Mundo",
-      "summary": "Una periodista de la BBC investiga la muerte de sus familiares en un pueblo ucraniano ocupado por tropas rusas.",
-      "title": "\"Mi familia fue asesinada en Ucrania. Mi madre culpa a las tropas de Zelensky. La verdad es más complicada\"",
-      "url": "https://www.bbc.com/mundo/articles/cmglrz554z0ko?at_medium=RSS&at_campaign=rss",
-      "why_it_matters": "Ilustra las complejas realidades humanas y de responsabilidad en el conflicto de Ucrania."
-    },
-    {
       "category": "other",
-      "id": "0359765e8d66c86e8a9b",
-      "priority": 30,
-      "published_at": "2026-12-01T15:52:00Z",
-      "region": "world",
-      "source": "BBC Mundo",
-      "summary": "El 'estado de flujo' se estudia como un factor clave para aumentar el bienestar y reducir la depresión.",
-      "title": "Por qué el \"estado de flujo\" podría ser la clave de la felicidad (y cómo conseguirlo)",
-      "url": "https://www.bbc.com/mundo/articles/cv2d9r8dg1lwo?at_medium=RSS&at_campaign=rss",
-      "why_it_matters": "Ofrece perspectivas psicológicas sobre la salud mental y la felicidad personal."
-    },
-    {
-      "category": "politics",
-      "id": "e53716bec3da634e2712",
-      "priority": 30,
-      "published_at": "2026-12-01T13:39:25Z",
-      "region": "world",
-      "source": "BBC Mundo",
-      "summary": "La expresidenta Laura Chinchilla critic3 el veto gubernamental a la entrada de Francesca Albanese a Costa Rica.",
-      "title": "\"Negarle la entrada a Francesca Albanese rompe de manera radical con la tradición de acogida que ha tenido Costa Rica\": Laura Chinchilla",
-      "url": "https://www.bbc.com/mundo/articles/cke8967ddjdeo?at_medium=RSS&at_campaign=rss",
-      "why_it_matters": "Refleja debates sobre pol3tica exterior y libertades democr3ticas en Am3rica Latina."
-    },
-    {
-      "category": "politics",
-      "id": "f5bb528680807ce34919",
-      "priority": 30,
-      "published_at": "2026-12-01T05:02:40Z",
-      "region": "world",
-      "source": "BBC Mundo",
-      "summary": "El partido español Vox impulsa la 'remigración', una propuesta para la expulsión masiva de personas que gana fuerza en Europa.",
-      "title": "Qué es la remigración, la polémica propuesta de Vox en España que gana terreno en Europa y que plantea la expulsión de millones de personas",
-      "url": "https://www.bbc.com/mundo/articles/cq23j17yg820o?at_medium=RSS&at_campaign=rss",
-      "why_it_matters": "Refleja el debate migratorio y el auge de posturas de extrema derecha en la política europea actual."
-    },
-    {
-      "category": "other",
-      "id": "cf261c4bfec3e61662b3",
-      "priority": 30,
-      "published_at": "2026-11-30T23:32:24Z",
+      "id": "e7b07406562a116cfd0d",
+      "priority": 25,
+      "published_at": "2026-12-31T17:40:09Z",
       "region": "peru",
       "source": "RPP Noticias",
-      "summary": "Camila Domínguez, hija de figuras públicas peruanas, ganó el certamen Miss Teen Supreme International 2026 en Bogotá y recibió el premio especial Beauty Face.",
-      "title": "Camila Domínguez, hija de Christian Domínguez y Melanie Martínez, se corona Miss Teen Supreme International 2026",
-      "url": "https://rpp.pe/famosos/farandula/camila-dominguez-hija-de-christian-dominguez-y-melanie-martinez-se-corona-miss-teen-supreme-international-2026-noticia-1720587",
-      "why_it_matters": "Es de interés para la farándula nacional y el seguimiento de personalidades públicas peruanas en el extranjero."
+      "summary": "El club Santos respetará el contrato del futbolista Diógenes y continuará pagando su sueldo a su familia hasta diciembre de 2028.",
+      "title": "Santos respetará contrato de Diógenes: seguirá pagando su sueldo a la familia del futbolista",
+      "url": "https://rpp.pe/futbol/futbol-mundial/diogenes-vinicius-santos-fc-respetara-contrato-del-arquero-seguira-pagando-su-sueldo-a-la-familia-noticia-1725160",
+      "why_it_matters": "Destaca el cumplimiento de compromisos contractuales y el respaldo a la familia del jugador."
     },
     {
       "category": "other",
@@ -18347,6 +18755,42 @@
       "title": "Muere el legendario actor Michael Caine a los 93 años",
       "url": "https://www.bbc.com/mundo/articles/c6kgvzxddj7zo?at_medium=RSS&at_campaign=rss",
       "why_it_matters": "Representa la pérdida de una figura icónica y referente histórico del cine mundial."
+    },
+    {
+      "category": "other",
+      "id": "8d47bf26d22220d0c512",
+      "priority": 20,
+      "published_at": "2026-12-31T17:30:20Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El gerente deportivo de Sport Boys se pronunció sobre el posible regreso de Carlos Zambrano a Alianza Lima.",
+      "title": "Directiva de Boys sobre posible regreso de Carlos Zambrano a Alianza: \"La decisión que tome es toda de él\"",
+      "url": "https://rpp.pe/futbol/descentralizado/alianza-lima-carlos-zambrano-y-su-posible-regreso-la-decision-que-tome-es-toda-de-el-dice-directivo-de-sport-boys-noticia-1725154",
+      "why_it_matters": "Informa sobre movimientos en el mercado de fichajes del fútbol peruano."
+    },
+    {
+      "category": "other",
+      "id": "a9f2192e0bf1cf22c08d",
+      "priority": 20,
+      "published_at": "2026-12-31T16:11:38Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Bryan Reyna comentó sobre su falta de minutos en Universitario durante el año 2026 y la derrota en la final ante Alianza Lima.",
+      "title": "Fuerte y claro: Bryan Reyna habló de las pocas chances que gozó para jugar en Universitario este 2026",
+      "url": "https://rpp.pe/futbol/descentralizado/universitario-bryan-reyna-hablo-de-las-pocas-chances-que-gozo-para-jugar-en-2026-se-a-lo-que-viene-y-trabaje-para-ayudar-al-equipo-video-noticia-1725142",
+      "why_it_matters": "Detalla declaraciones de un deportista local sobre la actualidad de un club nacional."
+    },
+    {
+      "category": "other",
+      "id": "5e416492393b65192004",
+      "priority": 20,
+      "published_at": "2026-12-31T12:50:46Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Una neurocientífica comparte consejos en BBC Mundo para deshabituar el cerebro y evitar situaciones dañinas.",
+      "title": "Escucha BBC Mundo | Los consejos de una neurocientífica para \"deshabituar\" el cerebro y evitar situaciones dañinas",
+      "url": "https://www.bbc.com/mundo/watch/cr5yyjyd31w3o?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Ofrece herramientas prácticas para el bienestar personal y la toma de decisiones."
     },
     {
       "category": "other",
@@ -19490,15 +19934,27 @@
     },
     {
       "category": "other",
-      "id": "ec1e02240b3c37234cfe",
-      "priority": 20,
-      "published_at": "2026-12-01T01:49:00Z",
-      "region": "world",
-      "source": "BBC Mundo",
-      "summary": "El actor Pedro Pascal habló sobre su proceso de terapia y el duelo por la muerte de su madre.",
-      "title": "\"He estado en terapia durante la mayor parte de mi vida adulta\": Pedro Pascal habla sobre el duelo por la muerte de su madre",
-      "url": "https://www.bbc.com/mundo/articles/c6jd70gm8xg8o?at_medium=RSS&at_campaign=rss",
-      "why_it_matters": "Ofrece una perspectiva humana sobre la salud mental a través de una figura pública."
+      "id": "dba3be641b1813e1bb4d",
+      "priority": 15,
+      "published_at": "2026-12-31T17:21:08Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "Reflexiones de fin de año sobre la responsabilidad compartida y la recuperación del sentido de comunidad.",
+      "title": "Las fronteras son políticas, los problemas son comunes: reflexiones al cierre del 2026",
+      "url": "https://rpp.pe/columnistas/silvanabaldovino/las-fronteras-son-politicas-los-problemas-son-comunes-reflexiones-al-cierre-del-2026-noticia-1725169",
+      "why_it_matters": "Invita a la reflexión ciudadana al cierre del año 2026."
+    },
+    {
+      "category": "other",
+      "id": "25f1e85013c58a2442f9",
+      "priority": 15,
+      "published_at": "2026-12-31T15:40:35Z",
+      "region": "peru",
+      "source": "RPP Noticias",
+      "summary": "El Reniec reveló un listado con nombres curiosos elegidos por peruanos alusivos a las tradiciones de Año Nuevo como Brindis o Cena.",
+      "title": "‘Brindis’, ‘Uva’, ‘Cena’, ‘Tono’ y más: Reniec revela los nombres de los peruanos alusivos al Año Nuevo",
+      "url": "https://rpp.pe/lima/actualidad/reniec-revela-los-nombres-de-los-peruanos-alusivos-al-ano-nuevo-brindis-uva-cena-tono-y-mas-noticia-1725146",
+      "why_it_matters": "Muestra una tradición cultural y de registro civil anecdótica en el país."
     },
     {
       "category": "other",
@@ -19607,6 +20063,30 @@
       "title": "Gabriel salvages point at Tottenham as Arsenal stumble again in title race",
       "url": "https://www.aljazeera.com/sports/2026/12/6/gabriel-salvages-point-at-tottenham-as-arsenal-stumble-again-in-title-race?traffic_source=rss",
       "why_it_matters": "Muestra el desarrollo actual de la competición de fútbol en la Premier League."
+    },
+    {
+      "category": "other",
+      "id": "77d876fb84df689a45d6",
+      "priority": 10,
+      "published_at": "2026-12-31T17:12:19Z",
+      "region": "world",
+      "source": "RPP Noticias",
+      "summary": "Prensa canadiense reporta que Alexis Sánchez rescindió su contrato con el CF Montreal de la MLS.",
+      "title": "¿Volverá a la U de Chile? Alexis Sánchez rescindió contrato con el CF Montreal, según prensa canadiense",
+      "url": "https://rpp.pe/futbol/futbol-mundial/alexis-sanchez-rescindio-contrato-con-cf-montreal-y-podria-fichar-por-universidad-de-chile-noticia-1725148",
+      "why_it_matters": "Atrae el interés de los seguidores del fútbol internacional y sudamericano."
+    },
+    {
+      "category": "other",
+      "id": "7029f7b477ba11eef856",
+      "priority": 10,
+      "published_at": "2026-12-31T11:31:17Z",
+      "region": "world",
+      "source": "BBC Mundo",
+      "summary": "Un artículo explica la química detrás de los colores, formas y sonidos de los fuegos artificiales.",
+      "title": "Cómo funciona la química que da color a los fuegos artificiales",
+      "url": "https://www.bbc.com/mundo/articles/c6gmm8ve32r8o?at_medium=RSS&at_campaign=rss",
+      "why_it_matters": "Explica el funcionamiento científico de una tradición popular de fin de año."
     },
     {
       "category": "other",
@@ -19969,7 +20449,7 @@
       "why_it_matters": "Informa sobre un evento deportivo local de inter3s para los aficionados al v3ley peruano."
     }
   ],
-  "generated_at": "2026-12-30T23:07:47.744613Z",
+  "generated_at": "2026-12-31T18:20:20.294857Z",
   "schema_version": 1,
   "source_failures": []
 }
